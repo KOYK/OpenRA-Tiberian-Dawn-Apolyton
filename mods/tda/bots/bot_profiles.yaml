@@ -1,24 +1,24 @@
 Player:
 	ModularBot@1:
-		Name: Very Easy
+		Name: tda-bot-very-easy
 		Type: 1
 	ModularBot@2:
-		Name: Easy
+		Name: tda-bot-easy
 		Type: 2
 	ModularBot@3:
-		Name: Normal
+		Name: tda-bot-normal
 		Type: 3
 	ModularBot@4:
-		Name: Hard
+		Name: tda-bot-hard
 		Type: 4
 	ModularBot@5:
-		Name: Very Hard
+		Name: tda-bot-very-hard
 		Type: 5
 	ModularBot@6:
-		Name: Impossible
+		Name: tda-bot-impossible
 		Type: 6
 	ModularBot@7:
-		Name: Nightmare
+		Name: tda-bot-nightmare
 		Type: 7
 	GrantConditionOnBotOwner@1:
 		Condition: enable-1-bot

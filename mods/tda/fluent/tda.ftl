@@ -520,3 +520,12 @@ tda-desc-ftnkv =
 tda-desc-e6a =
     Captures ally structures and vehicles.
       Unarmed
+
+## AI difficulty names (shown in the lobby)
+tda-bot-very-easy = Very Easy
+tda-bot-easy = Easy
+tda-bot-normal = Normal
+tda-bot-hard = Hard
+tda-bot-very-hard = Very Hard
+tda-bot-impossible = Impossible
+tda-bot-nightmare = Nightmare
