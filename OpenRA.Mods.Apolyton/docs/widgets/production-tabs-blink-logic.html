@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProductionTabsBlinkLogic - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li><a href="../traits/diplomacy.html">Diplomacy</a></li><li><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li class="current"><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#pictures">Pictures</a></li><li><a href="#when-a-tab-blinks">When a tab blinks</a></li><li><a href="#art">Art</a></li></ul></div>
+<main><div class="pager"><a href="../widgets/diplomacy-logic.html">&laquo; DiplomacyLogic</a> <span></span> <a href="../glossary.html">Glossary &raquo;</a></div><h1 id="productiontabsblinklogic">ProductionTabsBlinkLogic<a class="anchor" href="#productiontabsblinklogic">&para;</a></h1>
+<p>Widget logic that picks the picture of the seven production tab buttons (Buildings, Support, Infantry, Vehicles, Aircraft, Ships, Research) in the sidebar. It goes after <code>ProductionTabsLogic</code> on the <code>ProductionTabs</code> widget and replaces its icon choice.</p>
+<pre><code>ProductionTabs@PRODUCTION_TABS:
+  Logic: ProductionTabsLogic, ProductionTabsBlinkLogic</code></pre>
+<h2 id="pictures">Pictures<a class="anchor" href="#pictures">&para;</a></h2>
+<p>The images come from the collection <code>production-icons</code> in <code>mods/tda/chrome.yaml</code>. <code>&lt;name&gt;</code> is the production group in lower case (<code>building</code>, <code>defence</code>, <code>infantry</code>, <code>vehicle</code>, <code>aircraft</code>, <code>ship</code>, <code>research</code>).</p>
+<table><thead><tr><th>Image</th><th>Shown when</th></tr></thead><tbody><tr><td><code>&lt;name&gt;</code> (green)</td><td>The tab can be used.</td></tr><tr><td><code>&lt;name&gt;-disabled</code> (red)</td><td>Nothing can be built in this group.</td></tr><tr><td><code>&lt;name&gt;-selected</code> (yellow)</td><td>This tab is the selected one.</td></tr><tr><td><code>&lt;name&gt;-blink</code> (grey)</td><td>Short flash of a green tab, see below.</td></tr></tbody></table>
+<p>Only green tabs blink. A red or a selected tab never does.</p>
+<h2 id="when-a-tab-blinks">When a tab blinks<a class="anchor" href="#when-a-tab-blinks">&para;</a></h2>
+<ul><li>A building or defence structure is finished and waits to be placed: the tab pulses without end until the player selects the tab. Selecting it counts as seen and stops the pulsing. The next finished item starts it again.</li><li>A unit is produced: the tab pulses once. Selecting the tab also clears it.</li></ul>
+<p>One pulse is grey for 0.4 seconds, then green for 0.4 seconds (<code>PulseMilliseconds</code> in <code>Widgets/ProductionTabsBlinkLogic.cs</code>).</p>
+<h2 id="art">Art<a class="anchor" href="#art">&para;</a></h2>
+<p>The grey pictures come from the row <em>Blink</em> of <code>uibits/buildmenu.png</code>. They sit in <code>gui.png</code>, <code>gui-2x.png</code> and <code>gui-3x.png</code> below the build content (see <code>temp/gui-atlas/extra.py</code>).</p><div class="pager bottom"><a href="../widgets/diplomacy-logic.html">&laquo; DiplomacyLogic</a> <span></span> <a href="../glossary.html">Glossary &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>

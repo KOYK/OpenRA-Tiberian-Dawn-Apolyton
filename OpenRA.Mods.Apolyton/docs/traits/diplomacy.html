@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diplomacy - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li class="current"><a href="../traits/diplomacy.html">Diplomacy</a></li><li><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#lobby-option-alliances">Lobby option Alliances</a></li><li><a href="#requests">Requests</a></li><li><a href="#what-happens-when-an-alliance-forms-or-ends">What happens when an alliance forms or ends</a></li><li><a href="#allied-victory">Allied victory</a></li><li><a href="#permanent-alliances">Permanent alliances</a></li><li><a href="#fluent-keys">Fluent keys</a></li><li><a href="#examples">Examples</a></li></ul></div>
+<main><div class="pager"><a href="../index.html">&laquo; Introduction</a> <span></span> <a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions &raquo;</a></div><h1 id="diplomacy">Diplomacy<a class="anchor" href="#diplomacy">&para;</a></h1>
+<p>Lets players form and break one to one alliances during the game. A player can have one living ally at a time; when that ally has lost, a new alliance is possible. Changes the engine's relationship masks of both players in the same step, so allies stop attacking each other, share vision and no longer block each other. Goes on the <code>Player</code> actor. Used by <a href="alliance-bot-module.html">AllianceBotModule</a>, <a href="diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a> and <a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a>.</p>
+<pre><code>Player:
+  Diplomacy:
+    RequestTimeoutSeconds: 120</code></pre>
+<h2 id="lobby-option-alliances">Lobby option Alliances<a class="anchor" href="#lobby-option-alliances">&para;</a></h2>
+<p class="key"><code>[Player]►Diplomacy.CheckboxEnabled:</code> <em>(boolean, default <code>false</code>)</em></p>
+<p>Adds the lobby checkbox <strong>Alliances</strong> (option id <code>alliances</code>). When it is off the Diplomacy button is hidden and every Diplomacy order is ignored, so alliances can only come from the lobby teams.</p>
+<p class="key"><code>[Player]►Diplomacy.CheckboxLabel:</code> <em>(fluent key, default <code>checkbox-alliances.label</code>)</em></p>
+<p class="key"><code>[Player]►Diplomacy.CheckboxDescription:</code> <em>(fluent key, default <code>checkbox-alliances.description</code>)</em></p>
+<p class="key"><code>[Player]►Diplomacy.CheckboxLocked:</code> <em>(boolean, default <code>false</code>)</em></p>
+<div class="desc">Prevents the host from changing the checkbox.</div>
+<p class="key"><code>[Player]►Diplomacy.CheckboxVisible:</code> <em>(boolean, default <code>true</code>)</em></p>
+<p class="key"><code>[Player]►Diplomacy.CheckboxDisplayOrder:</code> <em>(integer, default <code>9</code>)</em></p>
+<h2 id="requests">Requests<a class="anchor" href="#requests">&para;</a></h2>
+<p class="key"><code>[Player]►Diplomacy.RequestTimeoutSeconds:</code> <em>(integer, seconds of game time, default <code>120</code>)</em></p>
+<p>An unanswered request ends after this many seconds. If both players send a request to each other, it counts as accepted.</p>
+<p>A player can never be allied with every other living player. A request or an accept that would do that is ignored and the player gets a message, so the last player always stays out. The Diplomacy button of that player is greyed. The bots follow the same rule.</p>
+<p>When a player declines a request, the bot that sent it does not ask that player again (<code>HasDeclined</code>). When an alliance with a bot forms, the requests of all other bots to either side are dropped.</p>
+<p>Orders (all synced, so they work in multiplayer and replays):</p>
+<table><thead><tr><th>Order</th><th>Meaning</th></tr></thead><tbody><tr><td><code>DiplomacyRequest</code></td><td>Ask the target player for an alliance.</td></tr><tr><td><code>DiplomacyCancel</code></td><td>Take back your own request.</td></tr><tr><td><code>DiplomacyAccept</code></td><td>Accept a request you received.</td></tr><tr><td><code>DiplomacyDecline</code></td><td>Decline a request you received.</td></tr><tr><td><code>DiplomacyBreak</code></td><td>End an alliance. Refused for a permanent alliance.</td></tr><tr><td><code>DiplomacyGive</code></td><td>Give the selected own actors to an ally. Refused unless allied. Actors with a <code>BuildLimit</code> in <code>Buildable</code> (Temple of Nod, Advanced Communications Center, HQs, missile silo and so on) are skipped.</td></tr><tr><td><code>DiplomacyPermanent</code></td><td>Ask to make the alliance permanent.</td></tr><tr><td><code>DiplomacyAlliedVictory</code></td><td>Set your own Allied victory box (<code>TargetString</code> <code>true</code> or <code>false</code>).</td></tr></tbody></table>
+<p>Only players who can take part (playable, not spectating, not non-combatant) can use these orders.</p>
+<h2 id="what-happens-when-an-alliance-forms-or-ends">What happens when an alliance forms or ends<a class="anchor" href="#what-happens-when-an-alliance-forms-or-ends">&para;</a></h2>
+<ul><li>The vision of both players is removed before the change and added again after it, so shared vision starts and stops at once.</li><li>Pathfinding cells of both players are refreshed, so crushing and passing through units follows the new relationship.</li><li>When an alliance ends, units of one player riding in a transport of the other player are removed from the game.</li><li>Stance colors are refreshed.</li><li>All requests between the two players are cleared.</li></ul>
+<h2 id="allied-victory">Allied victory<a class="anchor" href="#allied-victory">&para;</a></h2>
+<p class="key"><code>[Player]►Diplomacy</code> keeps one boolean per player, shown as the checkbox <strong>Allied victory</strong> in the Diplomacy panel. It is ticked by default. <a href="diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a> reads it. The player can tick and untick it at any time, also with a permanent alliance.</p>
+<h2 id="permanent-alliances">Permanent alliances<a class="anchor" href="#permanent-alliances">&para;</a></h2>
+<p>The button <strong>Permanent</strong> in a player's row asks to make the alliance with that player permanent. Both players have to click it. Until the second click the first player's status shows <em>Permanent sent</em> and the other player's shows <em>Wants permanent</em>. After both clicked:</p>
+<ul><li>the alliance cannot be broken for the rest of the game,</li></ul>
+<p>A request that was only sent by one side is cleared when the alliance ends. A bot (<a href="alliance-bot-module.html">AllianceBotModule</a>) has Permanent clicked towards every human ally as soon as they are allied, so the alliance with a bot becomes permanent the moment the human clicks <strong>Permanent</strong>.</p>
+<h2 id="fluent-keys">Fluent keys<a class="anchor" href="#fluent-keys">&para;</a></h2>
+<p>All texts are in <code>mods/tda/fluent/chrome.ftl</code> under <code>## Diplomacy</code>: <code>button-diplomacy-*</code>, <code>label-diplomacy-*</code>, <code>notification-diplomacy-*</code>, <code>checkbox-diplomacy-allied-victory</code> and <code>checkbox-alliances</code>. The tooltip of Permanent is <code>button-diplomacy-permanent.tooltip</code>; line breaks in it are real line breaks in the <code>.ftl</code> value.</p>
+<div class="note"><strong>Note</strong><br>The Lua and engine code that reads lobby teams (team chat, the time limit result) does not follow alliances made in the game.</div>
+<h2 id="examples">Examples<a class="anchor" href="#examples">&para;</a></h2>
+<p>Default use in the mod (<code>mods/tda/rules.yaml</code>, on the <code>Player</code> actor). The lobby checkbox is off by default, so the host has to tick <strong>Alliances</strong>:</p>
+<pre><code>Player:
+  Diplomacy:
+    RequestTimeoutSeconds: 120</code></pre>
+<p>Alliances switched on by default, and the host cannot turn them off (for a mod where in-game alliances are part of the rules):</p>
+<pre><code>Player:
+  Diplomacy:
+    CheckboxEnabled: true
+    CheckboxLocked: true</code></pre>
+<p>Short timeout, a request ends after 10 seconds:</p>
+<pre><code>Player:
+  Diplomacy:
+    RequestTimeoutSeconds: 10</code></pre>
+<h3 id="walkthrough">Walkthrough<a class="anchor" href="#walkthrough">&para;</a></h3>
+<ol><li>Player A clicks <strong>Ally</strong> in the row of player B. <code>DiplomacyRequest</code> is sent, A's row shows <em>Request sent</em>, B's row shows <em>Asks for an alliance</em>.</li><li>B clicks <strong>Accept</strong>. Both players become allies in the same step, vision is shared and the selection box of each other's units turns blue.</li><li>Both click <strong>Permanent</strong>. The alliance can no longer be broken and <strong>Allied victory</strong> is locked on.</li><li>If B had clicked <strong>Decline</strong>, or nobody answered within <code>RequestTimeoutSeconds</code> seconds, the request is cleared and nothing changes.</li></ol><div class="pager bottom"><a href="../index.html">&laquo; Introduction</a> <span></span> <a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>

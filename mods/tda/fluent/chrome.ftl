@@ -314,3 +314,41 @@ checkbox-bg-advertise = Advertise Online
 label-bg-address = Address:
 
 label-bg-port = Port:
+
+## Diplomacy
+button-diplomacy-open = Diplomacy
+    .tooltip = Propose or break alliances
+button-diplomacy-give = Give selected
+button-diplomacy-propose = Ally
+button-diplomacy-cancel = Cancel
+button-diplomacy-accept = Accept
+button-diplomacy-decline = Decline
+button-diplomacy-break = Break
+button-diplomacy-close = Close
+button-diplomacy-permanent = Permanent
+    .tooltip = Clicking this will lock the alliance with that player forever.
+        They have to tick the box as well for the permanent status to take effect.
+checkbox-diplomacy-allied-victory = Allied victory
+checkbox-alliances =
+    .label = Alliances
+    .description = Players can form and break alliances during the game
+label-diplomacy-title = Diplomacy
+label-diplomacy-allied = Allied
+label-diplomacy-enemy = Enemy
+label-diplomacy-pending = Request sent
+label-diplomacy-incoming = Asks for an alliance
+label-diplomacy-permanent = Permanent
+label-diplomacy-permanent-sent = Permanent sent
+label-diplomacy-permanent-asked = Wants permanent
+
+notification-diplomacy-request-sent = Alliance request sent to { $player }.
+notification-diplomacy-request-received = { $player } asks for an alliance.
+notification-diplomacy-declined-by-you = You declined the alliance with { $player }.
+notification-diplomacy-declined = { $player } declined your alliance request.
+notification-diplomacy-last-player = You cannot ally with every player. One has to stay out.
+notification-diplomacy-allied = You are now allied with { $player }.
+notification-diplomacy-broken-by-you = You ended the alliance with { $player }.
+notification-diplomacy-broken = { $player } ended the alliance.
+notification-diplomacy-permanent-sent = You asked { $player } to make the alliance permanent.
+notification-diplomacy-permanent-asked = { $player } asks to make the alliance permanent.
+notification-diplomacy-permanent = The alliance with { $player } is now permanent.

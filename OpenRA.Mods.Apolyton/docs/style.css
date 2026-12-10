@@ -1,0 +1,21 @@
+
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 Georgia,'Times New Roman',serif;color:#222;background:#fff}
+.side{position:fixed;top:0;left:0;bottom:0;width:270px;overflow:auto;background:#1f2a1f;color:#cfe6cf;padding:16px}
+.side a{color:#9fe09f;text-decoration:none}.side a:hover{text-decoration:underline}
+.side .logo a{font:bold 22px Georgia,serif;color:#e6ffe6}.side .logo span{font-size:13px;font-weight:normal;color:#9fb99f}
+.side h3{margin:16px 0 4px;font:bold 12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#7fa07f}
+.side ul{list-style:none;margin:0;padding:0}.side li{padding:2px 0 2px 8px;font:14px Arial,sans-serif}
+.side li.current{border-left:3px solid #5fd35f;padding-left:5px;background:#2a3a2a}
+.search{margin:14px 0 4px}.search input{width:100%;padding:6px;border:1px solid #4a604a;background:#142014;color:#e6ffe6}
+#results li{padding:4px 0}#results small{display:block;color:#8fa88f}
+main{margin-left:270px;max-width:900px;padding:24px 40px 60px}
+h1{font-size:30px;border-bottom:2px solid #5a8a5a;padding-bottom:6px;margin-top:8px}h2{font-size:22px;margin-top:32px;border-bottom:1px solid #ccd;padding-bottom:3px}h3{font-size:17px}
+.anchor{visibility:hidden;margin-left:6px;color:#8a8;text-decoration:none}h1:hover .anchor,h2:hover .anchor,h3:hover .anchor{visibility:visible}
+code{font:13px Consolas,Menlo,monospace;background:#eef3ee;padding:1px 4px;border-radius:3px}
+pre{background:#f3f6f3;border:1px solid #cfdacf;padding:10px 12px;overflow:auto}pre code{background:none;padding:0;white-space:pre}
+p.key{margin:22px 0 2px;padding:6px 8px;background:#edf4ed;border-left:4px solid #5a8a5a}p.key code{background:none;font-size:14px;font-weight:bold}
+.desc{margin:0 0 8px 20px}p.version{color:#667;font-style:italic;font-size:13px}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #bcc8bc;padding:5px 10px;text-align:left;vertical-align:top}th{background:#e3ede3}
+.note{margin:14px 0;padding:8px 12px;background:#fff7dc;border-left:4px solid #d8b400}
+.pager{display:flex;justify-content:space-between;font:13px Arial,sans-serif}.pager.bottom{margin-top:40px;border-top:1px solid #ccc;padding-top:8px}
+a{color:#1a6b1a}@media(max-width:800px){.side{position:static;width:auto}main{margin-left:0;padding:16px}}

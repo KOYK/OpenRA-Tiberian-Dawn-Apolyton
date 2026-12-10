@@ -1480,22 +1480,15 @@ Container@PLAYER_WIDGETS:
 							ImageCollection: power-icons
 							ImageName: power-normal
 				MenuButton@OPTIONS_BUTTON:
-					X: 0
-					Y: 1
-					Width: 32
-					Height: 32
-					Background: transparent
-					Font: Bold
+					X: 6
+					Y: 9
+					Width: 91
+					Height: 15
+					Background: menu-button
 					Key: escape
 					TooltipText: Menu
 					TooltipContainer: TOOLTIP_CONTAINER
 					DisableWorldSounds: true
-					Children:
-						Image@ICON:
-							X: 10
-							Y: 12
-							ImageCollection: order-icons
-							ImageName: options
 				Button@REPAIR_BUTTON:
 					Logic: RepairOrderButtonLogic
 					X: 20
@@ -1736,7 +1729,7 @@ Container@PLAYER_WIDGETS:
 			HotkeyPrefix: Production
 			HotkeyCount: 24
 		ProductionTabs@PRODUCTION_TABS:
-			Logic: ProductionTabsLogic
+			Logic: ProductionTabsLogic, ProductionTabsBlinkLogic
 			PaletteWidget: PRODUCTION_PALETTE
 			TypesContainer: PRODUCTION_TYPES
 			BackgroundContainer: transparent
@@ -1746,6 +1739,96 @@ Container@PLAYER_WIDGETS:
 			Y: 280
 			Width: 194
 			Height: 24
+		Container@DIPLOMACY:
+			Logic: DiplomacyLogic
+			Children:
+				Button@DIPLOMACY_BUTTON:
+					X: WINDOW_WIDTH - 79
+					Y: 10
+					Width: 70
+					Height: 17
+					Background: alliance-button
+					TooltipText: button-diplomacy-open.tooltip
+					TooltipContainer: TOOLTIP_CONTAINER
+				Container@DIPLOMACY_PANEL:
+					X: (WINDOW_WIDTH - 297 - WIDTH) / 2
+					Y: 120
+					Width: 640
+					Height: 330
+					Children:
+						Background@BG:
+							Width: PARENT_WIDTH
+							Height: PARENT_HEIGHT
+							Background: panel-black
+						Label@TITLE:
+							Y: 10
+							Width: PARENT_WIDTH
+							Height: 25
+							Align: Center
+							Font: Bold
+							Text: label-diplomacy-title
+						ScrollPanel@PLAYER_LIST:
+							X: 15
+							Y: 45
+							Width: PARENT_WIDTH - 30
+							Height: PARENT_HEIGHT - 105
+							CollapseHiddenChildren: True
+							Children:
+								Container@ROW_TEMPLATE:
+									Width: PARENT_WIDTH - 27
+									Height: 30
+									Children:
+										Label@NAME:
+											X: 6
+											Width: 130
+											Height: 30
+										Label@STATUS:
+											X: 136
+											Width: 105
+											Height: 30
+										Button@MAIN:
+											X: 245
+											Y: 2
+											Width: 65
+											Height: 26
+											Font: TinyBold
+										Button@GIVE:
+											X: 315
+											Y: 2
+											Width: 95
+											Height: 26
+											Font: TinyBold
+											Text: button-diplomacy-give
+										Button@PERMANENT:
+											X: 415
+											Y: 2
+											Width: 90
+											Height: 26
+											Font: TinyBold
+											Text: button-diplomacy-permanent
+											TooltipText: button-diplomacy-permanent.tooltip
+											TooltipContainer: TOOLTIP_CONTAINER
+										Button@DECLINE:
+											X: 510
+											Y: 2
+											Width: 60
+											Height: 26
+											Font: TinyBold
+											Text: button-diplomacy-decline
+						Checkbox@ALLIED_VICTORY:
+							X: 20
+							Y: PARENT_HEIGHT - 45
+							Width: 200
+							Height: 20
+							Font: Regular
+							Text: checkbox-diplomacy-allied-victory
+						Button@CLOSE:
+							X: (PARENT_WIDTH - WIDTH) / 2
+							Y: PARENT_HEIGHT - 50
+							Width: 100
+							Height: 30
+							Font: Bold
+							Text: button-diplomacy-close
 
 Background@FMVPLAYER:
 	Width: WINDOW_WIDTH
