@@ -1,4 +1,8 @@
 Player:
+	AllianceBotModule:
+		RequiresCondition: enable-all-bot
+		ReactionDelay: 100
+		DistanceActors: fact
 	HarvesterBotModule:
 		RequiresCondition: enable-all-bot
 		HarvesterTypes: harv, harv_boost_on, harv_boost_off

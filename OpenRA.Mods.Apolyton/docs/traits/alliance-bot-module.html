@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AllianceBotModule - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li><a href="../traits/diplomacy.html">Diplomacy</a></li><li><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li class="current"><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#requests-of-the-bot">Requests of the bot</a></li><li><a href="#answer-rule">Answer rule</a></li><li><a href="#permanent-and-allied-victory">Permanent and Allied victory</a></li><li><a href="#keys">Keys</a></li><li><a href="#examples">Examples</a></li></ul></div>
+<main><div class="pager"><a href="../traits/diplomacy-victory-conditions.html">&laquo; DiplomacyVictoryConditions</a> <span></span> <a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations &raquo;</a></div><h1 id="alliancebotmodule">AllianceBotModule<a class="anchor" href="#alliancebotmodule">&para;</a></h1>
+<p>Lets a bot answer alliance requests from other players and send its own. Goes on the <code>Player</code> actor and needs <a href="diplomacy.html">Diplomacy</a>. It is switched on by a condition in <code>mods/tda/bots/bot_shared.yaml</code>. The bot also asks for alliances, see <a href="#requests-of-the-bot">Requests of the bot</a>.</p>
+<pre><code>Player:
+  AllianceBotModule:
+    RequiresCondition: enable-all-bot
+    ReactionDelay: 100
+    DistanceActors: fact</code></pre>
+<h2 id="requests-of-the-bot">Requests of the bot<a class="anchor" href="#requests-of-the-bot">&para;</a></h2>
+<p>A bot without a living ally asks one player at a time, the closest living player who is not its ally and has no request open towards the bot:</p>
+<ul><li>Human players are asked once <code>FirstRequestSeconds</code> (default <code>30</code>) of game time have passed.</li><li>Other bots are asked only after a human player has made an alliance with anybody. From that moment it stays unlocked, even if the human alliance ends later. Only bots without a living ally are asked, and a bot waits for the answer of a bot before it asks the next one.</li><li>After a request, the same player is not asked again for <code>RetrySeconds</code> (default <code>120</code>). An open request ends after <code>Diplomacy.RequestTimeoutSeconds</code> (default <code>120</code>).</li><li>A player who declined the bot is never asked by that bot again.</li><li>The bot never asks, and never accepts, an alliance that would make one of the two allied with every living player.</li><li>When two bots ask each other in the same moment, the alliance forms at once (a crossed request).</li><li>A player who has lost does not count as an ally, so a bot whose ally was defeated asks for a new alliance.</li></ul>
+<p class="key"><code>[Player]►AllianceBotModule.FirstRequestSeconds:</code> <em>(integer, seconds, default <code>30</code>)</em></p>
+<div class="desc">Game time before the bot sends its first request to a human.</div>
+<p class="key"><code>[Player]►AllianceBotModule.RetrySeconds:</code> <em>(integer, seconds, default <code>120</code>)</em></p>
+<div class="desc">Pause before the bot asks the same player again.</div>
+<h2 id="answer-rule">Answer rule<a class="anchor" href="#answer-rule">&para;</a></h2>
+<p>The bot works out its answer again for every request, at the moment it answers (after <code>ReactionDelay</code>). Nothing is remembered from an earlier request. It accepts only when all of these are true, otherwise it declines:</p>
+<ul><li>neither the requester nor the bot has an ally of any kind (human or bot),</li><li>the requester's score is equal to or higher than the bot's current score,</li><li>the requester is closer to the bot than every other enemy is.</li></ul>
+<p>For the distance, only living players count. A player who has lost is ignored, so a dead neighbour no longer blocks an alliance. The requester has to be strictly closer: if another enemy is as close as the requester, the bot declines.</p>
+<p>Distance between two players is the shortest distance in cells between any actor from <code>DistanceActors</code> of the one player and any of the other. A player who has no such actor cannot be measured: as a requester the bot declines, as another enemy that player is ignored. The bot needs one such actor of its own as well.</p>
+<h2 id="permanent-and-allied-victory">Permanent and Allied victory<a class="anchor" href="#permanent-and-allied-victory">&para;</a></h2>
+<p>A bot always has its <strong>Allied victory</strong> box ticked, because nobody but the player themself can change it and a bot never does. A bot also always has <strong>Permanent</strong> clicked towards every human ally: it sends the Permanent request in the same moment the alliance forms. The human then sees <em>Wants permanent</em> in the row, and the alliance is locked immediately when the human clicks <strong>Permanent</strong>.</p>
+<h2 id="keys">Keys<a class="anchor" href="#keys">&para;</a></h2>
+<p class="key"><code>[Player]►AllianceBotModule.ReactionDelay:</code> <em>(integer, ticks, default <code>100</code>)</em></p>
+<div class="desc">Time the bot waits before it answers.</div>
+<p class="key"><code>[Player]►AllianceBotModule.DistanceActors:</code> <em>(list of actor short names, default <code>fact</code>)</em></p>
+<div class="desc">Actor types used to measure the distance. <code>fact</code> is the construction yard. The names are the short names from the rules, like in <code>ConstructionYardTypes</code> of the bot modules.</div>
+<p class="key"><code>[Player]►AllianceBotModule.RequiresCondition:</code> <em>(boolean expression)</em></p>
+<div class="desc">Standard conditional trait key.</div>
+<h2 id="examples">Examples<a class="anchor" href="#examples">&para;</a></h2>
+<p>Used in <code>mods/tda/bots/bot_shared.yaml</code>. The bot trait is active whenever a bot is enabled:</p>
+<pre><code>Player:
+  AllianceBotModule:
+    RequiresCondition: enable-all-bot
+    ReactionDelay: 100
+    DistanceActors: fact</code></pre>
+<p>Measure with the base buildings of both factions, and let the bot think for 4 seconds (100 ticks):</p>
+<pre><code>Player:
+  AllianceBotModule:
+    DistanceActors: fact, fact.nod, outpost</code></pre>
+<p>A bot type that never accepts (remove the trait for it):</p>
+<pre><code>Player:
+  -AllianceBotModule:</code></pre>
+<h3 id="walkthrough">Walkthrough<a class="anchor" href="#walkthrough">&para;</a></h3>
+<p>Players A (human), B (bot), C and D (both enemies of B and A). Construction yard distances to B: A 30 cells, C 55, D 70. Scores: A 120, B 100.</p>
+<ol><li>A asks B for an alliance. B waits <code>ReactionDelay</code> ticks.</li><li>Neither has an ally, A's score 120 is not below B's 100, and A at 30 is closer than C at 55 and D at 70. B accepts.</li><li>Had A's score been 90, B declines. Had C been at 30 cells too, B declines, because A is not closer than C.</li><li>If C has lost all its units before the request, C is ignored and only D counts.</li><li>A then clicks <strong>Permanent</strong>. The bot already asked, so the alliance is locked at once.</li><li>The same player asks again after a decline: B calculates everything again from the current game state.</li><li>If B is declined by a player, B never asks that player again.</li></ol><div class="pager bottom"><a href="../traits/diplomacy-victory-conditions.html">&laquo; DiplomacyVictoryConditions</a> <span></span> <a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>
