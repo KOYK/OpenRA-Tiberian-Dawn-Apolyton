@@ -8,7 +8,7 @@ Container@MISSIONBROWSER_PANEL:
 		Label@MISSIONBROWSER_TITLE:
 			Y: 0 - 22
 			Width: PARENT_WIDTH
-			Text: Missions
+			Text: missions
 			Align: Center
 			Contrast: true
 			Font: BigBold
@@ -159,7 +159,7 @@ Container@MISSIONBROWSER_PANEL:
 									Y: 365
 									Width: 56
 									Height: 25
-									Text: Difficulty:
+									Text: difficulty:
 									Align: Right
 								DropDownButton@DIFFICULTY:
 									X: 61
@@ -176,7 +176,7 @@ Container@MISSIONBROWSER_PANEL:
 									Y: 365
 									Width: 120
 									Height: 25
-									Text: Speed:
+									Text: speed:
 									Align: Right
 								DropDownButton@GAMESPEED:
 									X: PARENT_WIDTH - WIDTH
@@ -190,7 +190,7 @@ Container@MISSIONBROWSER_PANEL:
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 			Font: Bold
 			Key: escape
 		Button@START_BRIEFING_VIDEO_BUTTON:
@@ -198,35 +198,35 @@ Container@MISSIONBROWSER_PANEL:
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Watch Briefing
+			Text: watch briefing
 			Font: Bold
 		Button@STOP_BRIEFING_VIDEO_BUTTON:
 			X: PARENT_WIDTH - 290
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Stop Briefing
+			Text: stop briefing
 			Font: Bold
 		Button@START_INFO_VIDEO_BUTTON:
 			X: PARENT_WIDTH - 440
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Watch Info Video
+			Text: watch info video
 			Font: Bold
 		Button@STOP_INFO_VIDEO_BUTTON:
 			X: PARENT_WIDTH - 440
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Stop Info Video
+			Text: stop info video
 			Font: Bold
 		Button@STARTGAME_BUTTON:
 			X: PARENT_WIDTH - 140
 			Y: 419
 			Width: 140
 			Height: 35
-			Text: Play
+			Text: play
 			Font: Bold
 		Container@MISSION_BIN:
 			Children:

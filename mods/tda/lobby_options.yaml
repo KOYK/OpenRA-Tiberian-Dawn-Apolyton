@@ -2,8 +2,8 @@
 Player:
 	LobbyPrerequisiteCheckbox@GLOBALFACTUNDEPLOY:
 		ID: factundeploy
-		Label: Redeployable MCVs
-		Description: Allow undeploying Construction Yard.
+		Label: redeployable MCVS
+		Description: allow undeploying construction yard.
 		Enabled: True
 		Visible: False
 		Locked: True
@@ -11,8 +11,8 @@ Player:
 		Prerequisites: global-factundeploy
 	LobbyPrerequisiteCheckbox@GLOBALBOUNTY:
 		ID: bounty
-		Label: Kill Bounties
-		Description: Players receive cash bonuses when killing enemy units
+		Label: kill bounties
+		Description: players receive cash bonuses when killing enemy units
 		Enabled: True
 		DisplayOrder: 6
 		Prerequisites: global-bounty
@@ -31,30 +31,30 @@ Player:
 		ExploredMapCheckboxDisplayOrder: 0
 	LobbyPrerequisiteCheckbox@HarvesterTruce:
 		ID: HarvesterTruce
-		Label: Harvester Truce
-		Description: Harvesters Won't die (Do Not Use with Short Game Off)
+		Label: harvester truce
+		Description: harvesters won't die DO not use with short game off)
 		Enabled: False
 		DisplayOrder: 10
 		Prerequisites: HarvesterTruce
 	LobbyPrerequisiteCheckbox@MAPEFFECTS:
 		ID: mapeffects
-		Label: Map Effects
-		Description: Show day/night cycle and weather effects on the maps
+		Label: map effects
+		Description: show day/night cycle and weather effects on the maps
 		Enabled: True
 		DisplayOrder: 10
 		Prerequisites: MapEffects
 	LobbyPrerequisiteCheckbox@OUTPOST:
 		ID: outpost
-		Label: Outpost
-		Description: Enables the Outpost unit, best used with "Limit Build Area" ON
+		Label: outpost
+		Description: enables the outpost unit, best used with "limit build area" ON
 		Enabled: True
 		Visible: False
 		DisplayOrder: 10
 		Prerequisites: outpost_on
 	LobbyPrerequisiteCheckbox@TURBO_TIBERIUM:
 		ID: turbo_tiberium
-		Label: Turbo Tiberium
-		Description: Boost tiberium growth and also enables the Tiberium Growth Decelerator building
+		Label: turbo tiberium
+		Description: boost tiberium growth and also enables the tiberium growth decelerator building
 		Enabled: False
 		Visible: True
 		Locked: False
@@ -62,8 +62,8 @@ Player:
 		Prerequisites: turbo_tiberium
 	LobbyPrerequisiteCheckbox@ORIGINAL_RULES_OR_COOP:
 		ID: original_rules_or_coop
-		Label: Original rules or coop
-		Description: This must be enabled for any single\coop mission that use the original rules
+		Label: original rules or coop
+		Description: this must be enabled for any single\coop mission that use the original rules
 		Enabled: False
 		DisplayOrder: 10
 		Prerequisites: original_rules_or_coop
@@ -71,8 +71,8 @@ Player:
 		Locked: True
 	LobbyPrerequisiteCheckbox@APRILFOOLS:
 		ID: aprilfools
-		Label: April Fools?
-		Description: Enable April Fools Units
+		Label: april fools?
+		Description: enable april fools units
 		Enabled: False
 		DisplayOrder: 10
 		Prerequisites: aprilfools

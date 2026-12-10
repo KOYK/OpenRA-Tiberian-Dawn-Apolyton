@@ -11,7 +11,7 @@ Container@REPLAYBROWSER_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Replay Viewer
+			Text: replay viewer
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: PARENT_HEIGHT
@@ -31,106 +31,106 @@ Container@REPLAYBROWSER_PANEL:
 									X: 85
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Font: Bold
+									Font: BigBold
 									Align: Center
-									Text: Filter
+									Text: filter
 								Label@FLT_GAMETYPE_DESC:
 									X: 0
 									Y: 30
 									Width: 80
 									Height: 25
-									Text: Type:
+									Text: type:
 									Align: Right
 								DropDownButton@FLT_GAMETYPE_DROPDOWNBUTTON:
 									X: 85
 									Y: 30
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Label@FLT_DATE_DESC:
 									X: 0
 									Y: 60
 									Width: 80
 									Height: 25
-									Text: Date:
+									Text: date:
 									Align: Right
 								DropDownButton@FLT_DATE_DROPDOWNBUTTON:
 									X: 85
 									Y: 60
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Label@FLT_DURATION_DESC:
 									X: 0
 									Y: 90
 									Width: 80
 									Height: 25
-									Text: Duration:
+									Text: duration:
 									Align: Right
 								DropDownButton@FLT_DURATION_DROPDOWNBUTTON:
 									X: 85
 									Y: 90
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Label@FLT_MAPNAME_DESC:
 									X: 0
 									Y: 120
 									Width: 80
 									Height: 25
-									Text: Map:
+									Text: map:
 									Align: Right
 								DropDownButton@FLT_MAPNAME_DROPDOWNBUTTON:
 									X: 85
 									Y: 120
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Label@FLT_PLAYER_DESC:
 									X: 0
 									Y: 150
 									Width: 80
 									Height: 25
-									Text: Player:
+									Text: player:
 									Align: Right
 								DropDownButton@FLT_PLAYER_DROPDOWNBUTTON:
 									X: 85
 									Y: 150
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Anyone
+									Text: anyone
 								Label@FLT_OUTCOME_DESC:
 									X: 0
 									Y: 180
 									Width: 80
 									Height: 25
-									Text: Outcome:
+									Text: outcome:
 									Align: Right
 								DropDownButton@FLT_OUTCOME_DROPDOWNBUTTON:
 									X: 85
 									Y: 180
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Label@FLT_FACTION_DESC:
 									X: 0
 									Y: 210
 									Width: 80
 									Height: 25
-									Text: Faction:
+									Text: faction:
 									Align: Right
 								DropDownButton@FLT_FACTION_DROPDOWNBUTTON:
 									X: 85
 									Y: 210
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Any
+									Text: any
 								Button@FLT_RESET_BUTTON:
 									X: 85
 									Y: 250
 									Width: PARENT_WIDTH - 85
 									Height: 25
-									Text: Reset Filters
+									Text: reset filters
 									Font: Bold
 						Container@MANAGEMENT:
 							X: 85
@@ -142,28 +142,28 @@ Container@REPLAYBROWSER_PANEL:
 									Y: 1
 									Width: PARENT_WIDTH
 									Height: 25
-									Font: Bold
+									Font: BigBold
 									Align: Center
-									Text: Manage
+									Text: manage
 								Button@MNG_RENSEL_BUTTON:
 									Y: 30
 									Width: PARENT_WIDTH
 									Height: 25
-									Text: Rename
+									Text: rename
 									Font: Bold
 									Key: F2
 								Button@MNG_DELSEL_BUTTON:
 									Y: 60
 									Width: PARENT_WIDTH
 									Height: 25
-									Text: Delete
+									Text: delete
 									Font: Bold
 									Key: Delete
 								Button@MNG_DELALL_BUTTON:
 									Y: 90
 									Width: PARENT_WIDTH
 									Height: 25
-									Text: Delete All
+									Text: delete all
 									Font: Bold
 				Container@REPLAY_LIST_CONTAINER:
 					X: 310
@@ -175,9 +175,9 @@ Container@REPLAYBROWSER_PANEL:
 							Y: 1
 							Width: PARENT_WIDTH
 							Height: 25
-							Text: Choose Replay
+							Text: choose replay
 							Align: Center
-							Font: Bold
+							Font: BigBold
 						ScrollPanel@REPLAY_LIST:
 							X: 0
 							Y: 30
@@ -260,12 +260,12 @@ Container@REPLAYBROWSER_PANEL:
 					Y: PARENT_HEIGHT - 1
 					Width: 140
 					Height: 35
-					Text: Back
+					Text: back
 				Button@WATCH_BUTTON:
 					Key: return
 					X: PARENT_WIDTH - 140
 					Y: PARENT_HEIGHT - 1
 					Width: 140
 					Height: 35
-					Text: Watch
+					Text: watch
 				TooltipContainer@TOOLTIP_CONTAINER:

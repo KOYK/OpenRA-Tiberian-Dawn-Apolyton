@@ -171,7 +171,7 @@ ChromeLayout:
 	tda|chrome/assetbrowser.yaml
 	tda|chrome/missionbrowser.yaml
 	tda|chrome/editor.yaml
-	common|chrome/text-notifications.yaml
+	tda|chrome/text-notifications.yaml
 
 Voices:
 	tda|audio/voices.yaml
@@ -187,6 +187,7 @@ FluentMessages:
 	common|fluent/chrome.ftl
 	common|fluent/hotkeys.ftl
 	common|fluent/rules.ftl
+	tda|fluent/common.ftl
 	tda|fluent/tda.ftl
 	tda|fluent/chrome.ftl
 	tda|fluent/hotkeys.ftl
@@ -261,6 +262,10 @@ Fonts:
 	CashSmall:
 		Font: tda|data/fonts/cash.ttf
 		Size:12
+		Ascender: 8
+	Normal:
+		Font: tda|data/fonts/smallfont.ttf
+		Size:17
 		Ascender: 8
 
 MapGrid:

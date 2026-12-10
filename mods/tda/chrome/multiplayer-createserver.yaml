@@ -11,7 +11,7 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Create Server
+			Text: create server
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: PARENT_HEIGHT - 35
@@ -22,20 +22,20 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 					Width: 105
 					Height: 25
 					Align: Right
-					Text: Server Name:
+					Text: server name:
 				TextField@SERVER_NAME:
 					X: 110
 					Y: 15
 					Width: 215
 					MaxLength: 50
 					Height: 25
-					Text: My OpenRA Server
+					Text: my openra server
 				Label@PASSWORD_LABEL:
 					Y: 49
 					Width: 105
 					Height: 25
 					Align: Right
-					Text: Password:
+					Text: password:
 				PasswordField@PASSWORD:
 					X: 110
 					Y: 50
@@ -54,14 +54,14 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 					Width: 105
 					Height: 25
 					Align: Right
-					Text: Port:
+					Text: port:
 				TextField@LISTEN_PORT:
 					X: 110
 					Y: 85
 					Width: 50
 					Height: 25
 					MaxLength: 5
-					Text: 1234
+					Text: 
 					Type: Integer
 				Checkbox@ADVERTISE_CHECKBOX:
 					X: 180
@@ -69,7 +69,7 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 					Width: 150
 					Height: 20
 					Font: Regular
-					Text: Advertise Online
+					Text: advertise online
 				Label@NOTICES_HEADER_A:
 					X: 15
 					Y: 125
@@ -99,21 +99,21 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - Game will be advertised to the Local Area Network only.
+							Text: - game will be advertised to the local area network only.
 						Label@FIREWALL:
 							Y: 12
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You must manually configure your firewall to allow connections.
+							Text: - you must manually configure your firewall to allow connections.
 						Label@PORTFORWARD_A:
 							Y: 24
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - Players can connect using Direct IP from the Internet if you
+							Text: - players can connect using direct IP from the internet if you
 						Label@PORTFORWARD_B:
 							X: 7
 							Y: 36
@@ -133,21 +133,21 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - Game will be advertised to the Local Area Network and Internet.
+							Text: - game will be advertised to the local area network and internet.
 						Label@FIREWALL:
 							Y: 12
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You must manually configure your firewall to allow connections.
+							Text: - you must manually configure your firewall to allow connections.
 						Label@PORTFORWARD_A:
 							Y: 24
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You must manually configure your router to allow and forward
+							Text: - you must manually configure your router to allow and forward
 						Label@PORTFORWARD_B:
 							X: 7
 							Y: 36
@@ -155,14 +155,14 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: connections to your local IP and Port.
+							Text: connections to your local IP and port.
 						Label@SETTINGS_A:
 							Y: 48
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You can enable UPnP (if supported by your router) in the
+							Text: - you can enable UPNP (if supported by your router) in the
 						Label@SETTINGS_B:
 							X: 7
 							Y: 60
@@ -170,7 +170,7 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: Advanced tab of the OpenRA settings menu.
+							Text: advanced tab of the openra settings menu.
 				Container@NOTICES_UPNP:
 					X: 20
 					Y: 145
@@ -182,28 +182,28 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - Game will be advertised to the Local Area Network and Internet.
+							Text: - game will be advertised to the local area network and internet.
 						Label@FIREWALL:
 							Y: 12
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You must manually configure your firewall to allow connections.
+							Text: - you must manually configure your firewall to allow connections.
 						Label@PORTFORWARD_A:
 							Y: 24
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - OpenRA will use UPnP to automaticaly configure port forwarding.
+							Text: - openra will use UPNP to automaticaly configure port forwarding.
 						Label@SETTINGS_A:
 							Y: 36
 							Width: 305
 							Height: 25
 							Font: Tiny
 							Align: Left
-							Text: - You can disable UPnP in the OpenRA settings menu.
+							Text: - you can disable UPNP in the openra settings menu.
 				Container@MAP_PREVIEW_ROOT:
 					X: PARENT_WIDTH - 189
 					Y: 15
@@ -250,18 +250,18 @@ Container@MULTIPLAYER_CREATESERVER_PANEL:
 			Y: PARENT_HEIGHT - 36
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 		Button@MAP_BUTTON:
 			X: PARENT_WIDTH - WIDTH - 150
 			Y: PARENT_HEIGHT - 36
 			Width: 140
 			Height: 35
-			Text: Change Map
+			Text: change map
 		Button@CREATE_BUTTON:
 			Key: return
 			X: PARENT_WIDTH - WIDTH
 			Y: PARENT_HEIGHT - 36
 			Width: 140
 			Height: 35
-			Text: Create
+			Text: create
 		TooltipContainer@TOOLTIP_CONTAINER:

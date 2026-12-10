@@ -51,7 +51,7 @@ BRIK.bot:
 		BuildPaletteOrder: 30
 		Prerequisites: ~BotOwner
 		Queue: Defence.GDI, Defence.Nod, Defence.Nodda
-		Description: <<< BotOwner >>>
+		Description: <<< botowner >>>
 VGATE.bot:
 	Inherits: VGATE
 	RenderSprites:
@@ -64,7 +64,7 @@ VGATE.bot:
 		BuildPaletteOrder: 30
 		Prerequisites: ~BotOwner
 		Queue: Defence.GDI, Defence.Nod, Defence.Nodda
-		Description: <<< BotOwner >>>
+		Description: <<< botowner >>>
 HGATE.bot:
 	Inherits: HGATE
 	RenderSprites:
@@ -77,7 +77,7 @@ HGATE.bot:
 		BuildPaletteOrder: 30
 		Prerequisites: ~BotOwner
 		Queue: Defence.GDI, Defence.Nod, Defence.Nodda
-		Description: <<< BotOwner >>>
+		Description: <<< botowner >>>
 
 	#Below is the old Doctrine logic I used in this mod, I keep this as a reminder of the past.
 	#RESEARCH_HEAVY_WEAPONS_NOD:

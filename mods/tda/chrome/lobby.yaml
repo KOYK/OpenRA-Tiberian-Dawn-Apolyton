@@ -33,7 +33,7 @@ Container@SERVER_LOBBY:
 					Y: 254
 					Width: 182
 					Height: 25
-					Text: Slot Admin
+					Text: slot admin
 				Container@SKIRMISH_TABS:
 					Visible: False
 					Children:
@@ -42,19 +42,19 @@ Container@SERVER_LOBBY:
 							Y: 248
 							Width: 129
 							Height: 31
-							Text: Players
+							Text: players
 						Button@OPTIONS_TAB:
 							X: 336
 							Y: 248
 							Width: 128
 							Height: 31
-							Text: Options
+							Text: options
 						Button@MUSIC_TAB:
 							X: 469
 							Y: 248
 							Width: 128
 							Height: 31
-							Text: Music
+							Text: music
 				Container@MULTIPLAYER_TABS:
 					Visible: False
 					Children:
@@ -63,31 +63,31 @@ Container@SERVER_LOBBY:
 							Y: 248
 							Width: 95
 							Height: 31
-							Text: Players
+							Text: players
 						Button@OPTIONS_TAB:
 							X: 302
 							Y: 248
 							Width: 95
 							Height: 31
-							Text: Options
+							Text: options
 						Button@MUSIC_TAB:
 							X: 402
 							Y: 248
 							Width: 95
 							Height: 31
-							Text: Music
+							Text: music
 						Button@SERVERS_TAB:
 							X: 502
 							Y: 248
 							Width: 95
 							Height: 31
-							Text: Servers
+							Text: servers
 				Button@CHANGEMAP_BUTTON:
 					X: PARENT_WIDTH - WIDTH - 15
 					Y: 254
 					Width: 174
 					Height: 25
-					Text: Change Map
+					Text: change map
 				Container@TOP_PANELS_ROOT:
 					X: 15
 					Y: 30
@@ -108,7 +108,7 @@ Container@SERVER_LOBBY:
 							Y: PARENT_HEIGHT - HEIGHT
 							Width: 50
 							Height: 25
-							Text: Team
+							Text: team
 							Font: Bold
 						TextField@CHAT_TEXTFIELD:
 							X: 55
@@ -119,12 +119,12 @@ Container@SERVER_LOBBY:
 			Y: PARENT_HEIGHT - 36
 			Width: 140
 			Height: 35
-			Text: Leave Game
+			Text: leave game
 		Button@START_GAME_BUTTON:
 			X: PARENT_WIDTH - WIDTH
 			Y: PARENT_HEIGHT - 36
 			Width: 140
 			Height: 35
-			Text: Start Game
+			Text: start game
 		Container@FACTION_DROPDOWN_PANEL_ROOT:
 		TooltipContainer@TOOLTIP_CONTAINER:

@@ -12,7 +12,7 @@ Container@ASSETBROWSER_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Asset Browser
+			Text: asset browser
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: 435
@@ -25,14 +25,14 @@ Container@ASSETBROWSER_PANEL:
 					Height: 25
 					Font: TinyBold
 					Align: Center
-					Text: Select asset source
+					Text: select asset source
 				DropDownButton@SOURCE_SELECTOR:
 					X: 15
 					Y: 35
 					Width: 160
 					Height: 25
 					Font: Bold
-					Text: Folders
+					Text: folders
 				ScrollPanel@ASSET_LIST:
 					X: 15
 					Y: 65
@@ -61,7 +61,7 @@ Container@ASSETBROWSER_PANEL:
 					Height: 25
 					Font: TinyBold
 					Align: Center
-					Text: Filter by name
+					Text: filter by name
 				TextField@FILENAME_INPUT:
 					X: 15
 					Y: 365
@@ -75,7 +75,7 @@ Container@ASSETBROWSER_PANEL:
 					Height: 25
 					Font: Bold
 					Align: Right
-					Text: Palette:
+					Text: palette:
 				DropDownButton@PALETTE_SELECTOR:
 					X: PARENT_WIDTH - WIDTH - 110
 					Y: 30
@@ -113,7 +113,7 @@ Container@ASSETBROWSER_PANEL:
 							Height: 325
 							Align: Center
 							Visible: false
-							Text: Error displaying file. See assetbrowser.log for details.
+							Text: error displaying file. see assetbrowser.log for details.
 				Container@FRAME_SELECTOR:
 					X: 190
 					Y: 395
@@ -201,5 +201,5 @@ Container@ASSETBROWSER_PANEL:
 			Y: 434
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 		TooltipContainer@TOOLTIP_CONTAINER:

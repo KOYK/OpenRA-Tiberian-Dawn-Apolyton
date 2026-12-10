@@ -11,26 +11,26 @@ Container@LOBBY_SERVERS_BIN:
 					X: 5
 					Width: 255
 					Height: 25
-					Text: Server
+					Text: server
 					Align: Center
 					Font: Bold
 				Label@PLAYERS:
 					X: 290
 					Width: 85
 					Height: 25
-					Text: Players
+					Text: players
 					Font: Bold
 				Label@LOCATION:
 					X: 380
 					Width: 110
 					Height: 25
-					Text: Location
+					Text: location
 					Font: Bold
 				Label@STATUS:
 					X: 495
 					Width: 50
 					Height: 25
-					Text: Status
+					Text: status
 					Font: Bold
 		LogicTicker@NOTICE_WATCHER:
 		Container@NOTICE_CONTAINER:
@@ -47,21 +47,21 @@ Container@LOBBY_SERVERS_BIN:
 							Width: PARENT_WIDTH - 10
 							Height: 18
 							Align: Center
-							Text: You are running an outdated version of OpenRA. Download the latest version from www.openra.net
+							Text: you are running an outdated version of OPENRA download the latest version from www.openra.net
 							Font: TinyBold
 						Label@UNKNOWN_VERSION_LABEL:
 							X: 5
 							Width: PARENT_WIDTH - 10
 							Height: 18
 							Align: Center
-							Text: You are running an unrecognized version of OpenRA. Download the latest version from www.openra.net
+							Text: you are running an unrecognized version of OPENRA download the latest version from www.openra.net
 							Font: TinyBold
 						Label@PLAYTEST_AVAILABLE_LABEL:
 							X: 5
 							Width: PARENT_WIDTH - 10
 							Height: 18
 							Align: Center
-							Text: A preview of the next OpenRA release is available for testing. Download the playtest from www.openra.net
+							Text: A preview of the next openra release is available for testing. download the playtest from www.openra.net
 							Font: TinyBold
 		ScrollPanel@SERVER_LIST:
 			Width: PARENT_WIDTH
@@ -99,7 +99,7 @@ Container@LOBBY_SERVERS_BIN:
 							ImageCollection: lobby-bits
 							TooltipContainer: TOOLTIP_CONTAINER
 							TooltipTemplate: SIMPLE_TOOLTIP
-							TooltipText: Requires Password
+							TooltipText: requires password
 						Image@REQUIRES_AUTHENTICATION:
 							X: 272
 							Y: 6
@@ -108,7 +108,7 @@ Container@LOBBY_SERVERS_BIN:
 							ImageCollection: lobby-bits
 							TooltipContainer: TOOLTIP_CONTAINER
 							TooltipTemplate: SIMPLE_TOOLTIP
-							TooltipText: Requires OpenRA forum account
+							TooltipText: requires openra forum account
 						LabelWithTooltip@PLAYERS:
 							X: 290
 							Width: 85
@@ -134,7 +134,7 @@ Container@LOBBY_SERVERS_BIN:
 			Y: PARENT_HEIGHT + 5
 			Width: 151
 			Height: 25
-			Text: Filter Games
+			Text: filter games
 			Font: Bold
 		Button@RELOAD_BUTTON:
 			X: 156

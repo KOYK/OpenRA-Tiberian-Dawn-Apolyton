@@ -5,8 +5,8 @@ Container@DEBUG_PANEL:
 	Children:
 		Label@TITLE:
 			Y: 26
-			Font: Bold
-			Text: Debug Options
+			Font: BigBold
+			Text: debug options
 			Align: Center
 			Width: PARENT_WIDTH
 		Checkbox@INSTANT_BUILD:
@@ -15,70 +15,70 @@ Container@DEBUG_PANEL:
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Instant Build Speed
+			Text: instant build speed
 		Checkbox@ENABLE_TECH:
 			X: 45
 			Y: 75
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Build Everything
+			Text: build everything
 		Checkbox@BUILD_ANYWHERE:
 			X: 45
 			Y: 105
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Build Anywhere
+			Text: build anywhere
 		Checkbox@UNLIMITED_POWER:
 			X: 290
 			Y: 45
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Unlimited Power
+			Text: unlimited power
 		Checkbox@INSTANT_CHARGE:
 			X: 290
 			Y: 75
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Instant Charge Time
+			Text: instant charge time
 		Checkbox@DISABLE_VISIBILITY_CHECKS:
 			X: 290
 			Y: 105
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Disable Visibility Checks
+			Text: disable visibility checks
 		Button@GIVE_CASH:
 			X: 90
 			Y: 145
 			Width: 140
 			Height: 35
-			Text: Give $20,000
+			Text: give 
 		Button@GROW_RESOURCES:
 			X: 271
 			Y: 145
 			Width: 140
 			Height: 35
-			Text: Grow Resources
+			Text: grow resources
 		Button@GIVE_EXPLORATION:
 			X: 90
 			Y: 195
 			Width: 140
 			Height: 35
-			Text: Clear Shroud
+			Text: clear shroud
 		Button@RESET_EXPLORATION:
 			X: 271
 			Y: 195
 			Width: 140
 			Height: 35
-			Text: Reset Shroud
+			Text: reset shroud
 		Label@VISUALIZATIONS_TITLE:
 			Y: 256
-			Font: Bold
-			Text: Visualizations
+			Font: BigBold
+			Text: visualizations
 			Align: Center
 			Width: PARENT_WIDTH
 		Checkbox@SHOW_UNIT_PATHS:
@@ -87,46 +87,46 @@ Container@DEBUG_PANEL:
 			Width: 200
 			Height: 20
 			Font: Regular
-			Text: Show Unit Paths
+			Text: show unit paths
 		Checkbox@SHOW_CUSTOMTERRAIN_OVERLAY:
 			X: 45
 			Y: 305
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Custom Terrain
+			Text: show custom terrain
 		Checkbox@SHOW_ACTOR_TAGS:
 			X: 45
 			Y: 335
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Actor Tags
+			Text: show actor tags
 		Checkbox@SHOW_COMBATOVERLAY:
 			X: 290
 			Y: 275
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Combat Geometry
+			Text: show combat geometry
 		Checkbox@SHOW_GEOMETRY:
 			X: 290
 			Y: 305
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Render Geometry
+			Text: show render geometry
 		Checkbox@SHOW_TERRAIN_OVERLAY:
 			X: 290
 			Y: 335
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Terrain Geometry
+			Text: show terrain geometry
 		Checkbox@SHOW_SCREENMAP:
 			X: 290
 			Y: 365
 			Height: 20
 			Width: 200
 			Font: Regular
-			Text: Show Screen Map
+			Text: show screen map

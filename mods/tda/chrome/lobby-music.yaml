@@ -11,20 +11,20 @@ Container@LOBBY_MUSIC_BIN:
 				Label@MUSIC:
 					Width: 308
 					Height: 25
-					Text: Music
+					Text: music
 					Align: Center
 					Font: Bold
 				Label@TITLE:
 					X: 317
 					Width: 230
 					Height: 25
-					Text: Track
-					Font: Bold
+					Text: track
+					Font: BigBold
 				Label@TYPE:
 					X: PARENT_WIDTH - 63
 					Height: 25
 					Width: 50
-					Text: Length
+					Text: length
 					Font: Bold
 		Background@CONTROLS:
 			Background: panel-transparent
@@ -42,7 +42,7 @@ Container@LOBBY_MUSIC_BIN:
 					Width: PARENT_WIDTH
 					Height: 25
 					Align: Center
-					Font: Bold
+					Font: BigBold
 				Label@TIME_LABEL:
 					Y: 65
 					Width: PARENT_WIDTH
@@ -124,20 +124,20 @@ Container@LOBBY_MUSIC_BIN:
 					Width: 85
 					Height: 20
 					Font: Regular
-					Text: Shuffle
+					Text: shuffle
 				Checkbox@REPEAT:
 					X: PARENT_WIDTH - 15 - WIDTH
 					Y: 150
 					Width: 70
 					Height: 20
 					Font: Regular
-					Text: Loop
+					Text: loop
 				Label@VOLUME_LABEL:
 					Y: 182
 					Width: 65
 					Height: 25
 					Align: Right
-					Text: Volume:
+					Text: volume:
 				ExponentialSlider@MUSIC_SLIDER:
 					X: 70
 					Y: 186
@@ -176,18 +176,18 @@ Container@LOBBY_MUSIC_BIN:
 					Y: 75
 					Width: PARENT_WIDTH - 24
 					Height: 25
-					Font: Bold
+					Font: BigBold
 					Align: Center
-					Text: Music Not Installed
+					Text: music not installed
 				Label@DESCA:
 					Y: 95
 					Width: PARENT_WIDTH - 24
 					Height: 25
 					Align: Center
-					Text: The game music can be installed
+					Text: the game music can be installed
 				Label@DESCB:
 					Y: 115
 					Width: PARENT_WIDTH - 24
 					Height: 25
 					Align: Center
-					Text: from the "Manage Content" menu.
+					Text: from the "manage content" menu.

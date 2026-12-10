@@ -36,33 +36,33 @@ Container@SETTINGS_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Settings
+			Text: settings
 		Container@TAB_CONTAINER:
 			Children:
 				Button@DISPLAY_TAB:
 					Width: 110
 					Height: 35
-					Text: Display
+					Text: display
 				Button@AUDIO_TAB:
 					X: WIDTH + 10
 					Width: 110
 					Height: 35
-					Text: Audio
+					Text: audio
 				Button@INPUT_TAB:
 					X: 2 * (WIDTH + 10)
 					Width: 110
 					Height: 35
-					Text: Input
+					Text: input
 				Button@HOTKEYS_TAB:
 					X: 3 * (WIDTH + 10)
 					Width: 110
 					Height: 35
-					Text: Hotkeys
+					Text: hotkeys
 				Button@ADVANCED_TAB:
 					X: 4 * (WIDTH + 10)
 					Width: 110
 					Height: 35
-					Text: Advanced
+					Text: advanced
 		Background@bg:
 			Y: 34
 			Width: 590
@@ -76,18 +76,18 @@ Container@SETTINGS_PANEL:
 						Label@VIDEO_TITLE:
 							Y: 21
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Display
+							Font: BigBold
+							Text: display
 							Align: Center
 						Label@PLAYER:
-							Text: Player Name:
+							Text: player name:
 							X: 15
 							Y: 40
 							Width: 120
 							Height: 25
 							Align: Right
 						TextField@PLAYERNAME:
-							Text: Name
+							Text: name
 							X: 140
 							Y: 40
 							Width: 160
@@ -98,7 +98,7 @@ Container@SETTINGS_PANEL:
 							Y: 40
 							Width: 145
 							Height: 25
-							Text: Preferred Color:
+							Text: preferred color:
 							Align: Right
 						DropDownButton@PLAYERCOLOR:
 							X: 415
@@ -118,7 +118,7 @@ Container@SETTINGS_PANEL:
 							Y: 70
 							Width: 120
 							Height: 25
-							Text: Battlefield Camera:
+							Text: battlefield camera:
 							Align: Right
 						DropDownButton@BATTLEFIELD_CAMERA_DROPDOWN:
 							X: 140
@@ -131,7 +131,7 @@ Container@SETTINGS_PANEL:
 							Y: 70
 							Width: 145
 							Height: 25
-							Text: Target Lines:
+							Text: target lines:
 							Align: Right
 						DropDownButton@TARGET_LINES_DROPDOWN:
 							X: 415
@@ -144,7 +144,7 @@ Container@SETTINGS_PANEL:
 							Y: 100
 							Width: 120
 							Height: 25
-							Text: UI Scale:
+							Text: UI scale:
 							Align: Right
 						DropDownButton@UI_SCALE_DROPDOWN:
 							X: 140
@@ -157,7 +157,7 @@ Container@SETTINGS_PANEL:
 							Y: 100
 							Width: 145
 							Height: 25
-							Text: Status Bars:
+							Text: status bars:
 							Align: Right
 						DropDownButton@STATUS_BAR_DROPDOWN:
 							X: 415
@@ -171,19 +171,19 @@ Container@SETTINGS_PANEL:
 							Width: 200
 							Height: 20
 							Font: Regular
-							Text: Increase Cursor Size
+							Text: increase cursor size
 						Checkbox@PLAYER_STANCE_COLORS_CHECKBOX:
 							X: 310
 							Y: 133
 							Width: 200
 							Height: 20
 							Font: Regular
-							Text: Player Stance Colors
+							Text: player stance colors
 						Label@VIDEO_TITLE:
 							Y: 190
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Video
+							Font: BigBold
+							Text: video
 							Align: Center
 						Label@VIDEO_MODE:
 							X: 15
@@ -191,14 +191,14 @@ Container@SETTINGS_PANEL:
 							Width: 120
 							Height: 25
 							Align: Right
-							Text: Video Mode:
+							Text: video mode:
 						DropDownButton@MODE_DROPDOWN:
 							X: 140
 							Y: 210
 							Width: 160
 							Height: 25
 							Font: Regular
-							Text: Windowed
+							Text: windowed
 						Container@WINDOW_RESOLUTION:
 							Y: 240
 							Children:
@@ -207,7 +207,7 @@ Container@SETTINGS_PANEL:
 									Height: 25
 									Width: 120
 									Align: Right
-									Text: Window Size:
+									Text: window size:
 								TextField@WINDOW_WIDTH:
 									X: 140
 									Width: 55
@@ -235,7 +235,7 @@ Container@SETTINGS_PANEL:
 									Height: 25
 									Width: 120
 									Align: Right
-									Text: Select Display:
+									Text: select display:
 								DropDownButton@DISPLAY_SELECTION_DROPDOWN:
 									X: 140
 									Width: 160
@@ -247,14 +247,14 @@ Container@SETTINGS_PANEL:
 							Width: 200
 							Height: 20
 							Font: Regular
-							Text: Enable VSync
+							Text: enable vsync
 						Checkbox@FRAME_LIMIT_CHECKBOX:
 							X: 310
 							Y: 243
 							Width: 200
 							Height: 20
 							Font: Regular
-							Text: Enable Frame Limiter
+							Text: enable frame limiter
 						Slider@FRAME_LIMIT_SLIDER:
 							X: 340
 							Y: 265
@@ -269,7 +269,7 @@ Container@SETTINGS_PANEL:
 							Width: 120
 							Height: 25
 							Align: Right
-							Text: OpenGL Profile:
+							Text: opengl profile:
 						DropDownButton@GL_PROFILE_DROPDOWN:
 							X: 140
 							Y: 270
@@ -282,7 +282,7 @@ Container@SETTINGS_PANEL:
 							Width: PARENT_RIGHT - 300
 							Height: 15
 							Font: TinyBold
-							Text: Display and OpenGL changes require restart
+							Text: display and opengl changes require restart
 							Align: Center
 				Container@AUDIO_PANEL:
 					Width: PARENT_RIGHT
@@ -291,14 +291,14 @@ Container@SETTINGS_PANEL:
 						Label@AUDIO_TITLE:
 							Y: 21
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Audio
+							Font: BigBold
+							Text: audio
 							Align: Center
 						Label@NO_AUDIO_DEVICE:
 							Y: 50
 							Width: PARENT_RIGHT
 							Align: Center
-							Text: Audio controls require an active sound device
+							Text: audio controls require an active sound device
 						Container@AUDIO_CONTROLS:
 							Width: PARENT_RIGHT
 							Height: PARENT_BOTTOM
@@ -309,28 +309,28 @@ Container@SETTINGS_PANEL:
 									Width: 200
 									Height: 20
 									Font: Regular
-									Text: Cash Ticks
+									Text: cash ticks
 								Checkbox@MUTE_SOUND:
 									X: 15
 									Y: 73
 									Width: 200
 									Height: 20
 									Font: Regular
-									Text: Mute Sound
+									Text: mute sound
 								Checkbox@MUTE_BACKGROUND_MUSIC:
 									X: 15
 									Y: 103
 									Width: 200
 									Height: 20
 									Font: Regular
-									Text: Mute Background Music
+									Text: mute background music
 								Label@SOUND_LABEL:
 									X: PARENT_RIGHT - WIDTH - 270
 									Y: 40
 									Width: 95
 									Height: 25
 									Align: Right
-									Text: Sound Volume:
+									Text: sound volume:
 								ExponentialSlider@SOUND_VOLUME:
 									X: PARENT_RIGHT - WIDTH - 15
 									Y: 45
@@ -343,7 +343,7 @@ Container@SETTINGS_PANEL:
 									Width: 95
 									Height: 25
 									Align: Right
-									Text: Music Volume:
+									Text: music volume:
 								ExponentialSlider@MUSIC_VOLUME:
 									X: PARENT_RIGHT - WIDTH - 15
 									Y: 75
@@ -356,7 +356,7 @@ Container@SETTINGS_PANEL:
 									Width: 95
 									Height: 25
 									Align: Right
-									Text: Video Volume:
+									Text: video volume:
 								ExponentialSlider@VIDEO_VOLUME:
 									X: PARENT_RIGHT - WIDTH - 15
 									Y: 105
@@ -369,7 +369,7 @@ Container@SETTINGS_PANEL:
 							Width: 75
 							Height: 25
 							Align: Right
-							Text: Audio Device:
+							Text: audio device:
 						DropDownButton@AUDIO_DEVICE:
 							X: 190
 							Y: 240
@@ -381,7 +381,7 @@ Container@SETTINGS_PANEL:
 							Height: 25
 							Font: Tiny
 							Align: Center
-							Text: Device changes will be applied after the game is restarted
+							Text: device changes will be applied after the game is restarted
 				Container@INPUT_PANEL:
 					Width: PARENT_RIGHT
 					Height: PARENT_BOTTOM
@@ -389,8 +389,8 @@ Container@SETTINGS_PANEL:
 						Label@INPUT_TITLE:
 							Y: 21
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Input
+							Font: BigBold
+							Text: input
 							Align: Center
 						Label@MOUSE_CONTROL_LABEL:
 							X: 15
@@ -398,7 +398,7 @@ Container@SETTINGS_PANEL:
 							Width: 110
 							Height: 25
 							Font: Regular
-							Text: Control Scheme:
+							Text: control scheme:
 							Align: Right
 						DropDownButton@MOUSE_CONTROL_DROPDOWN:
 							X: 130
@@ -414,42 +414,42 @@ Container@SETTINGS_PANEL:
 								LabelWithHighlight@DESC_SELECTION:
 									Height: 16
 									Font: Small
-									Text: - Select units using the {Left} mouse button
+									Text: - select units using the {Left} mouse button
 								LabelWithHighlight@DESC_COMMANDS:
 									Y: 17
 									Height: 16
 									Font: Small
-									Text: - Command units using the {Left} mouse button
+									Text: - command units using the {Left} mouse button
 								LabelWithHighlight@DESC_BUILDIGS:
 									Y: 34
 									Height: 16
 									Font: Small
-									Text: - Place structures using the {Left} mouse button
+									Text: - place structures using the {Left} mouse button
 								LabelWithHighlight@DESC_SUPPORT:
 									Y: 51
 									Height: 16
 									Font: Small
-									Text: - Target support powers using the {Left} mouse button
+									Text: - target support powers using the {Left} mouse button
 								LabelWithHighlight@DESC_ZOOM:
 									Y: 68
 									Height: 16
 									Font: Small
-									Text: - Zoom the battlefield using the {Scroll Wheel}
+									Text: - zoom the battlefield using the {Scroll Wheel}
 								LabelWithHighlight@DESC_ZOOM_MODIFIER:
 									Y: 68
 									Height: 16
 									Font: Small
-									Text: - Zoom the battlefield using {MODIFIER + Scroll Wheel}
+									Text: - zoom the battlefield using {MODIFIER + Scroll Wheel}
 								LabelWithHighlight@DESC_SCROLL_RIGHT:
 									Y: 85
 									Height: 16
 									Font: Small
-									Text: - Pan the battlefield using the {Right} mouse button
+									Text: - pan the battlefield using the {Right} mouse button
 								LabelWithHighlight@DESC_SCROLL_MIDDLE:
 									Y: 85
 									Height: 16
 									Font: Small
-									Text: - Pan the battlefield using the {Middle} mouse button
+									Text: - pan the battlefield using the {Middle} mouse button
 								Label@DESC_EDGESCROLL:
 									X: 9
 									Y: 102
@@ -464,42 +464,42 @@ Container@SETTINGS_PANEL:
 								LabelWithHighlight@DESC_SELECTION:
 									Height: 16
 									Font: Small
-									Text: - Select units using the {Left} mouse button
+									Text: - select units using the {Left} mouse button
 								LabelWithHighlight@DESC_COMMANDS:
 									Y: 17
 									Height: 16
 									Font: Small
-									Text: - Command units using the {Right} mouse button
+									Text: - command units using the {Right} mouse button
 								LabelWithHighlight@DESC_BUILDIGS:
 									Y: 34
 									Height: 16
 									Font: Small
-									Text: - Place structures using the {Left} mouse button
+									Text: - place structures using the {Left} mouse button
 								LabelWithHighlight@DESC_SUPPORT:
 									Y: 51
 									Height: 16
 									Font: Small
-									Text: - Target support powers using the {Left} mouse button
+									Text: - target support powers using the {Left} mouse button
 								LabelWithHighlight@DESC_ZOOM:
 									Y: 68
 									Height: 16
 									Font: Small
-									Text: - Zoom the battlefield using the {Scroll Wheel}
+									Text: - zoom the battlefield using the {Scroll Wheel}
 								LabelWithHighlight@DESC_ZOOM_MODIFIER:
 									Y: 68
 									Height: 16
 									Font: Small
-									Text: - Zoom the battlefield using {MODIFIER + Scroll Wheel}
+									Text: - zoom the battlefield using {MODIFIER + Scroll Wheel}
 								LabelWithHighlight@DESC_SCROLL_RIGHT:
 									Y: 85
 									Height: 16
 									Font: Small
-									Text: - Pan the battlefield using the {Right} mouse button
+									Text: - pan the battlefield using the {Right} mouse button
 								LabelWithHighlight@DESC_SCROLL_MIDDLE:
 									Y: 85
 									Height: 16
 									Font: Small
-									Text: - Pan the battlefield using the {Middle} mouse button
+									Text: - pan the battlefield using the {Middle} mouse button
 								Label@DESC_EDGESCROLL:
 									X: 9
 									Y: 102
@@ -512,7 +512,7 @@ Container@SETTINGS_PANEL:
 							Width: 110
 							Height: 25
 							Font: Regular
-							Text: Pan Behaviour:
+							Text: pan behaviour:
 							Align: Right
 						DropDownButton@MOUSE_SCROLL_TYPE_DROPDOWN:
 							X: 130
@@ -526,14 +526,14 @@ Container@SETTINGS_PANEL:
 							Width: 190
 							Height: 20
 							Font: Regular
-							Text: Lock Mouse to Window
+							Text: lock mouse to window
 						Label@ZOOM_MODIFIER_LABEL:
 							X: 350
 							Y: 70
 							Width: 70
 							Height: 25
 							Font: Regular
-							Text: Zoom Modifier:
+							Text: zoom modifier:
 							Align: Right
 						DropDownButton@ZOOM_MODIFIER:
 							X: 425
@@ -547,20 +547,20 @@ Container@SETTINGS_PANEL:
 							Width: 180
 							Height: 20
 							Font: Regular
-							Text: Screen Edge Panning
+							Text: screen edge panning
 						Checkbox@ALTERNATE_SCROLL_CHECKBOX:
 							X: 360
 							Y: 133
 							Width: 180
 							Height: 20
 							Font: Regular
-							Text: Alternate Mouse Panning
+							Text: alternate mouse panning
 						Label@SCROLL_SPEED_LABEL:
 							X: 310
 							Y: 210
 							Width: 100
 							Height: 25
-							Text: Pan Speed:
+							Text: pan speed:
 							Align: Right
 						Slider@SCROLLSPEED_SLIDER:
 							X: 415
@@ -575,7 +575,7 @@ Container@SETTINGS_PANEL:
 							Y: 240
 							Width: 100
 							Height: 25
-							Text: Zoom Speed:
+							Text: zoom speed:
 							Align: Right
 						ExponentialSlider@ZOOMSPEED_SLIDER:
 							X: 415
@@ -590,7 +590,7 @@ Container@SETTINGS_PANEL:
 							Y: 270
 							Width: 100
 							Height: 25
-							Text: UI Scroll Speed:
+							Text: UI scroll speed:
 							Align: Right
 						Slider@UI_SCROLLSPEED_SLIDER:
 							X: 415
@@ -607,8 +607,8 @@ Container@SETTINGS_PANEL:
 						Label@HOTKEY_TITLE:
 							Y: 21
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Hotkeys
+							Font: BigBold
+							Text: hotkeys
 							Align: Center
 						ScrollPanel@HOTKEY_LIST:
 							X: 15
@@ -692,31 +692,31 @@ Container@SETTINGS_PANEL:
 											Height: PARENT_BOTTOM
 											Font: Tiny
 											Align: Left
-											Text: This is the default
+											Text: this is the default
 										Label@ORIGINAL_NOTICE:
 											Width: PARENT_RIGHT
 											Height: PARENT_BOTTOM
 											Font: Tiny
 											Align: Left
-											Text: The default is "{0}"
+											Text: the default is "{0}"
 										Label@DUPLICATE_NOTICE:
 											Width: PARENT_RIGHT
 											Height: PARENT_BOTTOM
 											Font: Tiny
 											Align: Left
-											Text: This is already used for "{0}"
+											Text: this is already used for "{0}"
 								Button@OVERRIDE_HOTKEY_BUTTON:
 									X: PARENT_RIGHT - 50 - 15 - WIDTH - 20
 									Y: 20
 									Width: 70
 									Height: 25
-									Text: Override
+									Text: override
 								Button@CLEAR_HOTKEY_BUTTON:
 									X: PARENT_RIGHT - 25 - 15 - WIDTH - 10
 									Y: 20
 									Width: 25
 									Height: 25
-									TooltipText: Unbind the hotkey
+									TooltipText: unbind the hotkey
 									TooltipContainer: SETTINGS_TOOLTIP_CONTAINER
 									TooltipTemplate: SIMPLE_TOOLTIP
 									Children:
@@ -731,7 +731,7 @@ Container@SETTINGS_PANEL:
 									Y: 20
 									Width: 25
 									Height: 25
-									TooltipText: Reset to default
+									TooltipText: reset to default
 									TooltipContainer: SETTINGS_TOOLTIP_CONTAINER
 									TooltipTemplate: SIMPLE_TOOLTIP
 									Children:
@@ -750,8 +750,8 @@ Container@SETTINGS_PANEL:
 						Label@ADVANCED_TITLE:
 							Y: 21
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Advanced
+							Font: BigBold
+							Text: advanced
 							Align: Center
 						Checkbox@NAT_DISCOVERY:
 							X: 15
@@ -759,42 +759,42 @@ Container@SETTINGS_PANEL:
 							Width: 200
 							Height: 20
 							Font: Regular
-							Text: Enable Network Discovery (UPnP)
+							Text: enable network discovery UPNP
 						Checkbox@PERFTEXT_CHECKBOX:
 							X: 15
 							Y: 73
 							Width: 300
 							Height: 20
 							Font: Regular
-							Text: Show Performance Text
+							Text: show performance text
 						Checkbox@PERFGRAPH_CHECKBOX:
 							X: 15
 							Y: 103
 							Width: 300
 							Height: 20
 							Font: Regular
-							Text: Show Performance Graph
+							Text: show performance graph
 						Checkbox@FETCH_NEWS_CHECKBOX:
 							X: 310
 							Y: 43
 							Width: 300
 							Height: 20
 							Font: Regular
-							Text: Fetch Community News
+							Text: fetch community news
 						Checkbox@CHECK_VERSION_CHECKBOX:
 							X: 310
 							Y: 73
 							Width: 300
 							Height: 20
 							Font: Regular
-							Text: Check for Updates
+							Text: check for updates
 						Checkbox@SENDSYSINFO_CHECKBOX:
 							X: 310
 							Y: 103
 							Width: 300
 							Height: 20
 							Font: Regular
-							Text: Send System Information
+							Text: send system information
 						Label@SENDSYSINFO_DESC:
 							X: 310
 							Y: 118
@@ -802,12 +802,12 @@ Container@SETTINGS_PANEL:
 							Height: 30
 							Font: Tiny
 							WordWrap: True
-							Text: Your Operating System, OpenGL and .NET runtime versions, and language settings will be sent along with an anonymous ID to help prioritize future development.
+							Text: your operating system, opengl and NET runtime versions, and language settings will be sent along with an anonymous ID to help prioritize future development.
 						Label@DEBUG_TITLE:
 							Y: 190
 							Width: PARENT_RIGHT
-							Font: Bold
-							Text: Developer
+							Font: BigBold
+							Text: developer
 							Align: Center
 						Container@DEBUG_HIDDEN_LABEL:
 							Y: 245
@@ -817,14 +817,14 @@ Container@SETTINGS_PANEL:
 									Width: PARENT_RIGHT
 									Height: 20
 									Font: Regular
-									Text: Additional developer-specific options can be enabled via the
+									Text: additional developer-specific options can be enabled via the
 									Align: Center
 								Label@B:
 									Y: 20
 									Width: PARENT_RIGHT
 									Height: 20
 									Font: Regular
-									Text: Debug.DisplayDeveloperSettings setting or launch flag
+									Text: debug.displaydevelopersettings setting or launch flag
 									Align: Center
 						Container@DEBUG_OPTIONS:
 							Width: PARENT_RIGHT
@@ -836,45 +836,45 @@ Container@SETTINGS_PANEL:
 									Width: 300
 									Height: 20
 									Font: Regular
-									Text: Show Bot Debug Messages
+									Text: show bot debug messages
 								Checkbox@CHECKUNSYNCED_CHECKBOX:
 									X: 15
 									Y: 243
 									Width: 300
 									Height: 20
 									Font: Regular
-									Text: Check Sync around Unsynced Code
+									Text: check sync around unsynced code
 								Checkbox@CHECKBOTSYNC_CHECKBOX:
 									X: 15
 									Y: 273
 									Width: 300
 									Height: 20
 									Font: Regular
-									Text: Check Sync around BotModule Code
+									Text: check sync around botmodule code
 								Checkbox@LUADEBUG_CHECKBOX:
 									X: 310
 									Y: 213
 									Width: 300
 									Height: 20
 									Font: Regular
-									Text: Show Map Debug Messages
+									Text: show map debug messages
 								Checkbox@REPLAY_COMMANDS_CHECKBOX:
 									X: 310
 									Y: 243
 									Width: 300
 									Height: 20
 									Font: Regular
-									Text: Enable Debug Commands in Replays
+									Text: enable debug commands in replays
 		Button@BACK_BUTTON:
 			Key: escape
 			Y: 343
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 		Button@RESET_BUTTON:
 			X: 150
 			Y: 343
 			Width: 140
 			Height: 35
-			Text: Reset
+			Text: reset
 		TooltipContainer@SETTINGS_TOOLTIP_CONTAINER:

@@ -1,354 +1,354 @@
 ## TDA chrome strings (button and tooltip texts used by tda|chrome/*.yaml)
 
 ## Added for the release-20250330 engine. Messages used by the engine chrome layouts.
-label-assetbrowser-panel-title = Asset Browser
+label-assetbrowser-panel-title = asset browser
 
-label-bg-source-selector-desc = Select asset source
+label-bg-source-selector-desc = select asset source
 
-dropdownbutton-bg-source-selector = Folders
+dropdownbutton-bg-source-selector = folders
 
-dropdownbutton-bg-asset-types-dropdown = Asset types
+dropdownbutton-bg-asset-types-dropdown = asset types
 
-label-bg-filename-desc = Filter by name
+label-bg-filename-desc = filter by name
 
-label-bg-sprite-scale = Scale:
+label-bg-sprite-scale = scale:
 
-label-bg-palette-desc = Palette:
+label-bg-palette-desc = palette:
 
-label-sprite-bg-error = Error displaying file. See assetbrowser.log for details.
+label-sprite-bg-error = error displaying file. see assetbrowser.log for details.
 
-label-bg-connecting-desc = Connecting...
+label-bg-connecting-desc = connecting...
 
-label-connection-background-connecting-desc = Failed to connect
+label-connection-background-connecting-desc = failed to connect
 
-label-connection-background-password = Password:
+label-connection-background-password = password:
 
-label-connection-background-desc = This server is running a different mod:
+label-connection-background-desc = this server is running a different mod:
 
-label-connection-background-desc2 = Switch mods and join server?
+label-connection-background-desc2 = switch mods and join server?
 
-label-bg-tileset = Tileset:
+label-bg-tileset = tileset:
 
-label-bg-width = Width:
+label-bg-width = width:
 
-label-bg-height = Height:
+label-bg-height = height:
 
-label-save-map-background-title = Title:
+label-save-map-background-title = title:
 
-label-save-map-background-author = Author:
+label-save-map-background-author = author:
 
-label-save-map-background-visibility = Visibility:
+label-save-map-background-visibility = visibility:
 
-dropdownbutton-save-map-background-visibility-dropdown = Map Visibility
+dropdownbutton-save-map-background-visibility-dropdown = map visibility
 
-label-save-map-background-directory = Directory:
+label-save-map-background-directory = directory:
 
-label-save-map-background-filename = Filename:
+label-save-map-background-filename = filename:
 
-button-editor-world-root-options-tooltip = Menu
+button-editor-world-root-options-tooltip = menu
 
-label-bg-title = [CREATE NEW FILE]
+label-bg-title = CREATE NEW FILE
 
-button-bg-delete-all = Delete All
+button-bg-delete-all = delete all
 
-button-bg-delete = Delete
+button-bg-delete = delete
 
-button-bg-rename = Rename
+button-bg-rename = rename
 
-button-bg-load = Load
+button-bg-load = load
 
-button-bg-save = Save
+button-bg-save = save
 
-label-game-info-panel-title = Game Information
+label-game-info-panel-title = game information
 
-button-observer-widget-options-tooltip = Menu
+button-observer-widget-options-tooltip = menu
 
-button-replay-player-pause-tooltip = Pause
+button-replay-player-pause-tooltip = pause
 
-button-replay-player-play-tooltip = Play
+button-replay-player-play-tooltip = play
 
 button-replay-player-slow =
-    .tooltip = Slow speed
-    .label = 50%
+    .tooltip = slow speed
+    .label = 
 
 button-replay-player-regular =
-    .tooltip = Regular speed
-    .label = 100%
+    .tooltip = regular speed
+    .label = 
 
 button-replay-player-fast =
-    .tooltip = Fast speed
-    .label = 200%
+    .tooltip = fast speed
+    .label = 
 
 button-replay-player-maximum =
-    .tooltip = Maximum speed
+    .tooltip = maximum speed
     .label = MAX
 
-label-basic-stats-player-header = Player
+label-basic-stats-player-header = player
 
-label-basic-stats-cash-header = Cash
+label-basic-stats-cash-header = cash
 
-label-basic-stats-power-header = Power
+label-basic-stats-power-header = power
 
-label-basic-stats-kills-header = Kills
+label-basic-stats-kills-header = kills
 
-label-basic-stats-deaths-header = Deaths
+label-basic-stats-deaths-header = deaths
 
-label-basic-stats-assets-destroyed-header = Destroyed
+label-basic-stats-assets-destroyed-header = destroyed
 
-label-basic-stats-assets-lost-header = Lost
+label-basic-stats-assets-lost-header = lost
 
-label-basic-stats-experience-header = Score
+label-basic-stats-experience-header = score
 
 label-basic-stats-actions-min-header = APM
 
-label-economy-stats-player-header = Player
+label-economy-stats-player-header = player
 
-label-economy-stats-cash-header = Cash
+label-economy-stats-cash-header = cash
 
-label-economy-stats-income-header = Income
+label-economy-stats-income-header = income
 
-label-economy-stats-assets-header = Assets
+label-economy-stats-assets-header = assets
 
-label-economy-stats-earned-header = Earned
+label-economy-stats-earned-header = earned
 
-label-economy-stats-spent-header = Spent
+label-economy-stats-spent-header = spent
 
-label-economy-stats-harvesters-header = Harvesters
+label-economy-stats-harvesters-header = harvesters
 
-label-economy-stats-derricks-header = Oil Derricks
+label-economy-stats-derricks-header = oil derricks
 
-label-production-stats-player-header = Player
+label-production-stats-player-header = player
 
-label-production-stats-header = Production
+label-production-stats-header = production
 
-label-support-powers-player-header = Player
+label-support-powers-player-header = player
 
-label-support-powers-header = Support Powers
+label-support-powers-header = support powers
 
-label-army-player-header = Player
+label-army-player-header = player
 
-label-army-header = Army
+label-army-header = army
 
-label-combat-stats-player-header = Player
+label-combat-stats-player-header = player
 
-label-combat-stats-assets-destroyed-header = Destroyed
+label-combat-stats-assets-destroyed-header = destroyed
 
-label-combat-stats-assets-lost-header = Lost
+label-combat-stats-assets-lost-header = lost
 
-label-combat-stats-units-killed-header = U. Killed
+label-combat-stats-units-killed-header = U killed
 
-label-combat-stats-units-dead-header = Units Lost
+label-combat-stats-units-dead-header = units lost
 
-label-combat-stats-buildings-killed-header = B. Killed
+label-combat-stats-buildings-killed-header = B killed
 
-label-combat-stats-buildings-dead-header = B. Lost
+label-combat-stats-buildings-dead-header = B lost
 
-label-combat-stats-army-value-header = Army Value
+label-combat-stats-army-value-header = army value
 
-label-combat-stats-vision-header = Vision
+label-combat-stats-vision-header = vision
 
 button-command-bar-attack-move =
-    .tooltip = Attack Move
+    .tooltip = attack move
     .tooltipdesc =
-    Selected units will move to the desired location
+    selected units will move to the desired location
     and attack any enemies they encounter en route.
 
-    Hold <(Ctrl)> while targeting to order an Assault Move
+    hold <(Ctrl)> while targeting to order an assault move
     that attacks any units or structures encountered en route.
 
-    Left-click icon then right-click on target location.
+    left-click icon then right-click on target location.
 
 button-command-bar-guard =
-    .tooltip = Guard
+    .tooltip = guard
     .tooltipdesc =
-    Selected units will follow the targeted unit.
+    selected units will follow the targeted unit.
 
-    Left-click icon then right-click on target unit.
+    left-click icon then right-click on target unit.
 
 button-command-bar-scatter =
-    .tooltip = Scatter
+    .tooltip = scatter
     .tooltipdesc =
-    Selected units will stop their current activity
+    selected units will stop their current activity
     and move to a nearby location.
 
-    Acts immediately on selected units.
+    acts immediately on selected units.
 
 button-command-bar-stop =
-    .tooltip = Stop
+    .tooltip = stop
     .tooltipdesc =
-    Selected units will stop their current activity.
+    selected units will stop their current activity.
 
-    Acts immediately on selected units.
+    acts immediately on selected units.
 
 button-command-bar-force-move =
-    .tooltip = Force Move
+    .tooltip = force move
     .tooltipdesc =
-    Selected units will move to the desired location
-     - Default activity for the target is suppressed
-     - Vehicles will attempt to crush enemies at the target location
-     - Units entering transports will consider nearby alternatives
+    selected units will move to the desired location
+     - default activity for the target is suppressed
+     - vehicles will attempt to crush enemies at the target location
+     - units entering transports will consider nearby alternatives
 
-    Left-click icon then right-click on target.
-    Hold <(Alt)> to activate temporarily while commanding units.
+    left-click icon then right-click on target.
+    hold <(Alt)> to activate temporarily while commanding units.
 
 button-command-bar-force-attack =
-    .tooltip = Force Attack
+    .tooltip = force attack
     .tooltipdesc =
-    Selected units will attack the targeted unit or location
+    selected units will attack the targeted unit or location
     ignoring their default activity for the target.
 
-    Left-click icon then right-click on target.
-    Hold <(Ctrl)> to activate temporarily while commanding units.
+    left-click icon then right-click on target.
+    hold <(Ctrl)> to activate temporarily while commanding units.
 
 button-command-bar-deploy =
-    .tooltip = Deploy
+    .tooltip = deploy
     .tooltipdesc =
-    Selected units will perform their default deploy activity
-     - MCVs will unpack into a Construction Yard
-     - Construction Yards will re-pack into a MCV
-     - Transports will unload their passengers
-     - Helicopters will return to base
+    selected units will perform their default deploy activity
+     - MCVS will unpack into a construction yard
+     - construction yards will re-pack into a MCV
+     - transports will unload their passengers
+     - helicopters will return to base
 
-    Acts immediately on selected units.
+    acts immediately on selected units.
 
 button-command-bar-queue-orders =
-    .tooltip = Waypoint Mode
+    .tooltip = waypoint mode
     .tooltipdesc =
-    Use Waypoint Mode to give multiple linking commands
-    to the selected units. Units will execute the commands
+    use waypoint mode to give multiple linking commands
+    to the selected units. units will execute the commands
     immediately upon receiving them.
 
-    Left-click icon then give commands in the game world.
-    Hold <(Shift)> to activate temporarily while commanding units.
+    left-click icon then give commands in the game world.
+    hold <(Shift)> to activate temporarily while commanding units.
 
 button-stance-bar-attackanything =
-    .tooltip = Attack Anything Stance
+    .tooltip = attack anything stance
     .tooltipdesc =
-    Set the selected units to Attack Anything stance:
-     - Units will attack enemy units and structures on sight
-     - Units will pursue attackers across the battlefield
+    set the selected units to attack anything stance:
+     - units will attack enemy units and structures on sight
+     - units will pursue attackers across the battlefield
 
 button-stance-bar-defend =
-    .tooltip = Defend Stance
+    .tooltip = defend stance
     .tooltipdesc =
-    Set the selected units to Defend stance:
-     - Units will attack enemy units on sight
-     - Units will not move or pursue enemies
+    set the selected units to defend stance:
+     - units will attack enemy units on sight
+     - units will not move or pursue enemies
 
 button-stance-bar-returnfire =
-    .tooltip = Return Fire Stance
+    .tooltip = return fire stance
     .tooltipdesc =
-    Set the selected units to Return Fire stance:
-     - Units will retaliate against enemies that attack them
-     - Units will not move or pursue enemies
+    set the selected units to return fire stance:
+     - units will retaliate against enemies that attack them
+     - units will not move or pursue enemies
 
 button-stance-bar-holdfire =
-    .tooltip = Hold Fire Stance
+    .tooltip = hold fire stance
     .tooltipdesc =
-    Set the selected units to Hold Fire stance:
-     - Units will not fire upon enemies
-     - Units will not move or pursue enemies
+    set the selected units to hold fire stance:
+     - units will not fire upon enemies
+     - units will not move or pursue enemies
 
-label-mute-indicator = Audio Muted
+label-mute-indicator = audio muted
 
-label-music-title-panel-title = Music Player
+label-music-title-panel-title = music player
 
-label-lobby-players-player = Player
+label-lobby-players-player = player
 
-dropdownbutton-bg-slots = Slot Admin
+dropdownbutton-bg-slots = slot admin
 
-button-bg-reset-options = Reset Defaults
+button-bg-reset-options = reset defaults
 
-button-bg-changemap = Change Map
+button-bg-changemap = change map
 
-label-bg-desc-a = Welcome back Commander! Initialize combat parameters using the options below.
+label-bg-desc-a = welcome back commander! initialize combat parameters using the options below.
 
-label-bg-desc-b = Additional options can be configured later from the Settings menu.
+label-bg-desc-b = additional options can be configured later from the settings menu.
 
-label-bg-prompt-text-a = We would like to collect some details that will help us optimize OpenRA.
+label-bg-prompt-text-a = we would like to collect some details that will help us optimize OPENRA
 
-label-bg-prompt-text-b = With your permission, the following anonymous system data will be sent:
+label-bg-prompt-text-b = with your permission, the following anonymous system data will be sent:
 
-checkbox-bg-sysinfo = Send System Information
+checkbox-bg-sysinfo = send system information
 
-button-bg-system-maps-tab = Official Maps
+button-bg-system-maps-tab = official maps
 
-button-bg-remote-maps-tab = Server Maps
+button-bg-remote-maps-tab = server maps
 
-button-bg-user-maps-tab = Custom Maps
+button-bg-user-maps-tab = custom maps
 
-button-bg-randommap = Random
+button-bg-randommap = random
 
-button-bg-delete-map = Delete Map
+button-bg-delete-map = delete map
 
-button-bg-delete-all-maps = Delete All Maps
+button-bg-delete-all-maps = delete all maps
 
-button-bg-ok = Ok
+button-bg-ok = ok
 
-image-bg-password-protected-tooltip = Requires Password
+image-bg-password-protected-tooltip = requires password
 
-image-bg-requires-authentication-tooltip = Requires OpenRA forum account
+image-bg-requires-authentication-tooltip = requires openra forum account
 
-dropdownbutton-bg-filters = Filter Games
+dropdownbutton-bg-filters = filter games
 
-button-bg-directconnect = Direct IP
+button-bg-directconnect = direct IP
 
-button-bg-create = Create
+button-bg-create = create
 
-label-bg-outdated-version = You are running an outdated version of OpenRA. Download the latest version from www.openra.net
+label-bg-outdated-version = you are running an outdated version of OPENRA download the latest version from www.openra.net
 
-label-bg-unknown-version = You are running an unrecognized version of OpenRA. Download the latest version from www.openra.net
+label-bg-unknown-version = you are running an unrecognized version of OPENRA download the latest version from www.openra.net
 
-label-bg-playtest-available = A preview of the next OpenRA release is available for testing. Download the playtest from www.openra.net
+label-bg-playtest-available = A preview of the next openra release is available for testing. download the playtest from www.openra.net
 
-label-bg-server-name = Server Name:
+label-bg-server-name = server name:
 
-label-bg-password = Password:
+label-bg-password = password:
 
 label-bg-after-password = (optional)
 
-label-bg-listen-port = Port:
+label-bg-listen-port = port:
 
-checkbox-bg-advertise = Advertise Online
+checkbox-bg-advertise = advertise online
 
-label-bg-address = Address:
+label-bg-address = address:
 
-label-bg-port = Port:
+label-bg-port = port:
 
 ## Diplomacy
-button-diplomacy-open = Diplomacy
-    .tooltip = Propose or break alliances
-button-diplomacy-give = Give selected
-button-diplomacy-propose = Ally
-button-diplomacy-cancel = Cancel
-button-diplomacy-accept = Accept
-button-diplomacy-decline = Decline
-button-diplomacy-break = Break
-button-diplomacy-close = Close
-button-diplomacy-permanent = Permanent
-    .tooltip = Clicking this will lock the alliance with that player forever.
-        They have to tick the box as well for the permanent status to take effect.
-checkbox-diplomacy-allied-victory = Allied victory
+button-diplomacy-open = diplomacy
+    .tooltip = propose or break alliances
+button-diplomacy-give = give selected
+button-diplomacy-propose = ally
+button-diplomacy-cancel = cancel
+button-diplomacy-accept = accept
+button-diplomacy-decline = decline
+button-diplomacy-break = break
+button-diplomacy-close = close
+button-diplomacy-permanent = permanent
+    .tooltip = clicking this will lock the alliance with that player forever.
+        they have to tick the box as well for the permanent status to take effect.
+checkbox-diplomacy-allied-victory = allied victory
 checkbox-alliances =
-    .label = Alliances
-    .description = Players can form and break alliances during the game
-label-diplomacy-title = Diplomacy
-label-diplomacy-allied = Allied
-label-diplomacy-enemy = Enemy
-label-diplomacy-pending = Request sent
-label-diplomacy-incoming = Asks for an alliance
-label-diplomacy-permanent = Permanent
-label-diplomacy-permanent-sent = Permanent sent
-label-diplomacy-permanent-asked = Wants permanent
+    .label = alliances
+    .description = players can form and break alliances during the game
+label-diplomacy-title = diplomacy
+label-diplomacy-allied = allied
+label-diplomacy-enemy = enemy
+label-diplomacy-pending = request sent
+label-diplomacy-incoming = asks for an alliance
+label-diplomacy-permanent = permanent
+label-diplomacy-permanent-sent = permanent sent
+label-diplomacy-permanent-asked = wants permanent
 
-notification-diplomacy-request-sent = Alliance request sent to { $player }.
+notification-diplomacy-request-sent = alliance request sent to { $player }.
 notification-diplomacy-request-received = { $player } asks for an alliance.
-notification-diplomacy-declined-by-you = You declined the alliance with { $player }.
+notification-diplomacy-declined-by-you = you declined the alliance with { $player }.
 notification-diplomacy-declined = { $player } declined your alliance request.
-notification-diplomacy-last-player = You cannot ally with every player. One has to stay out.
-notification-diplomacy-allied = You are now allied with { $player }.
-notification-diplomacy-broken-by-you = You ended the alliance with { $player }.
+notification-diplomacy-last-player = you cannot ally with every player. one has to stay out.
+notification-diplomacy-allied = you are now allied with { $player }.
+notification-diplomacy-broken-by-you = you ended the alliance with { $player }.
 notification-diplomacy-broken = { $player } ended the alliance.
-notification-diplomacy-permanent-sent = You asked { $player } to make the alliance permanent.
+notification-diplomacy-permanent-sent = you asked { $player } to make the alliance permanent.
 notification-diplomacy-permanent-asked = { $player } asks to make the alliance permanent.
-notification-diplomacy-permanent = The alliance with { $player } is now permanent.
+notification-diplomacy-permanent = the alliance with { $player } is now permanent.

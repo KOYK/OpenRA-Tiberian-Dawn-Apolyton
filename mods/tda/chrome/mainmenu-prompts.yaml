@@ -15,7 +15,7 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Establishing Battlefield Control
+			Text: establishing battlefield control
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: PARENT_HEIGHT
@@ -27,23 +27,23 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Height: 16
 					Font: Regular
 					Align: Center
-					Text: Welcome back Commander! Initialize combat parameters using the options below.
+					Text: welcome back commander! initialize combat parameters using the options below.
 				Label@DESC_B:
 					Width: PARENT_WIDTH
 					Y: 33
 					Height: 16
 					Font: Regular
 					Align: Center
-					Text: Additional options can be configured later from the Settings menu.
+					Text: additional options can be configured later from the settings menu.
 				Label@PROFILE_TITLE:
 					Width: PARENT_WIDTH
 					Y: 60
 					Height: 25
-					Font: Bold
+					Font: BigBold
 					Align: Center
-					Text: Profile
+					Text: profile
 				Label@PLAYER:
-					Text: Player Name:
+					Text: player name:
 					X: 15
 					Y: 90
 					Width: 120
@@ -60,7 +60,7 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Y: 90
 					Width: 145
 					Height: 25
-					Text: Preferred Color:
+					Text: preferred color:
 					Align: Right
 				DropDownButton@PLAYERCOLOR:
 					X: 415 + 60
@@ -79,16 +79,16 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Width: PARENT_WIDTH
 					Y: 120
 					Height: 25
-					Font: Bold
+					Font: BigBold
 					Align: Center
-					Text: Input
+					Text: input
 				Label@MOUSE_CONTROL_LABEL:
 					X: 15
 					Y: 150
 					Width: 120
 					Height: 25
 					Font: Regular
-					Text: Control Scheme:
+					Text: control scheme:
 					Align: Right
 				DropDownButton@MOUSE_CONTROL_DROPDOWN:
 					X: 140
@@ -102,7 +102,7 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Width: 180
 					Height: 20
 					Font: Regular
-					Text: Screen Edge Panning
+					Text: screen edge panning
 				Container@MOUSE_CONTROL_DESC_CLASSIC:
 					X: 25
 					Y: 180
@@ -111,46 +111,46 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 						LabelWithHighlight@DESC_SELECTION:
 							Height: 16
 							Font: Small
-							Text: - Select units using the {Left} mouse button
+							Text: - select units using the {Left} mouse button
 						LabelWithHighlight@DESC_COMMANDS:
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Command units using the {Left} mouse button
+							Text: - command units using the {Left} mouse button
 						LabelWithHighlight@DESC_BUILDIGS:
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Place structures using the {Left} mouse button
+							Text: - place structures using the {Left} mouse button
 						LabelWithHighlight@DESC_SUPPORT:
 							X: 265
 							Height: 16
 							Font: Small
-							Text: - Target support powers using the {Left} mouse button
+							Text: - target support powers using the {Left} mouse button
 						LabelWithHighlight@DESC_ZOOM:
 							X: 265
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Zoom the battlefield using the {Scroll Wheel}
+							Text: - zoom the battlefield using the {Scroll Wheel}
 						LabelWithHighlight@DESC_ZOOM_MODIFIER:
 							X: 265
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Zoom the battlefield using {MODIFIER + Scroll Wheel}
+							Text: - zoom the battlefield using {MODIFIER + Scroll Wheel}
 						LabelWithHighlight@DESC_SCROLL_RIGHT:
 							X: 265
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Pan the battlefield using the {Right} mouse button
+							Text: - pan the battlefield using the {Right} mouse button
 						LabelWithHighlight@DESC_SCROLL_MIDDLE:
 							X: 265
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Pan the battlefield using the {Middle} mouse button
+							Text: - pan the battlefield using the {Middle} mouse button
 						Label@DESC_EDGESCROLL:
 							X: 274
 							Y: 51
@@ -165,46 +165,46 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 						LabelWithHighlight@DESC_SELECTION:
 							Height: 16
 							Font: Small
-							Text: - Select units using the {Left} mouse button
+							Text: - select units using the {Left} mouse button
 						LabelWithHighlight@DESC_COMMANDS:
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Command units using the {Right} mouse button
+							Text: - command units using the {Right} mouse button
 						LabelWithHighlight@DESC_BUILDIGS:
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Place structures using the {Left} mouse button
+							Text: - place structures using the {Left} mouse button
 						LabelWithHighlight@DESC_SUPPORT:
 							X: 265
 							Height: 16
 							Font: Small
-							Text: - Target support powers using the {Left} mouse button
+							Text: - target support powers using the {Left} mouse button
 						LabelWithHighlight@DESC_ZOOM:
 							X: 265
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Zoom the battlefield using the {Scroll Wheel}
+							Text: - zoom the battlefield using the {Scroll Wheel}
 						LabelWithHighlight@DESC_ZOOM_MODIFIER:
 							X: 265
 							Y: 17
 							Height: 16
 							Font: Small
-							Text: - Zoom the battlefield using {MODIFIER + Scroll Wheel}
+							Text: - zoom the battlefield using {MODIFIER + Scroll Wheel}
 						LabelWithHighlight@DESC_SCROLL_RIGHT:
 							X: 265
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Pan the battlefield using the {Right} mouse button
+							Text: - pan the battlefield using the {Right} mouse button
 						LabelWithHighlight@DESC_SCROLL_MIDDLE:
 							X: 265
 							Y: 34
 							Height: 16
 							Font: Small
-							Text: - Pan the battlefield using the {Middle} mouse button
+							Text: - pan the battlefield using the {Middle} mouse button
 						Label@DESC_EDGESCROLL:
 							X: 274
 							Y: 51
@@ -215,15 +215,15 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Width: PARENT_WIDTH
 					Y: 250
 					Height: 25
-					Font: Bold
+					Font: BigBold
 					Align: Center
-					Text: Display
+					Text: display
 				Label@BATTLEFIELD_CAMERA:
 					X: 15
 					Y: 280
 					Width: 120
 					Height: 25
-					Text: Battlefield Camera:
+					Text: battlefield camera:
 					Align: Right
 				DropDownButton@BATTLEFIELD_CAMERA_DROPDOWN:
 					X: 140
@@ -236,7 +236,7 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Y: 280
 					Width: 145
 					Height: 25
-					Text: UI Scale:
+					Text: UI scale:
 					Align: Right
 				DropDownButton@UI_SCALE_DROPDOWN:
 					X: 425
@@ -250,13 +250,13 @@ Container@MAINMENU_INTRODUCTION_PROMPT:
 					Width: 200
 					Height: 20
 					Font: Regular
-					Text: Increase Cursor Size
+					Text: increase cursor size
 		Button@CONTINUE_BUTTON:
 			X: PARENT_WIDTH - WIDTH
 			Y: PARENT_HEIGHT - 1
 			Width: 140
 			Height: 35
-			Text: Continue
+			Text: continue
 			Font: Bold
 			Key: return
 
@@ -273,7 +273,7 @@ Container@MAINMENU_SYSTEM_INFO_PROMPT:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Establishing Battlefield Control
+			Text: establishing battlefield control
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: PARENT_HEIGHT
@@ -285,14 +285,14 @@ Container@MAINMENU_SYSTEM_INFO_PROMPT:
 					Width: PARENT_WIDTH - 30
 					Height: 16
 					Align: Center
-					Text: We would like to collect some details that will help us optimize OpenRA.
+					Text: we would like to collect some details that will help us optimize OPENRA
 				Label@PROMPT_TEXT_B:
 					X: 15
 					Y: 33
 					Width: PARENT_WIDTH - 30
 					Height: 16
 					Align: Center
-					Text: With your permission, the following anonymous system data will be sent:
+					Text: with your permission, the following anonymous system data will be sent:
 				ScrollPanel@SYSINFO_DATA:
 					X: 15
 					Y: 63
@@ -312,12 +312,12 @@ Container@MAINMENU_SYSTEM_INFO_PROMPT:
 					Width: 190
 					Height: 20
 					Font: Regular
-					Text: Send System Information
+					Text: send system information
 		Button@CONTINUE_BUTTON:
 			X: PARENT_WIDTH - WIDTH
 			Y: PARENT_HEIGHT - 1
 			Width: 140
 			Height: 35
-			Text: Continue
+			Text: continue
 			Font: Bold
 			Key: return

@@ -13,13 +13,13 @@ Background@COLOR_CHOOSER:
 			Y: 89
 			Width: 77
 			Height: 25
-			Text: Random
+			Text: random
 		Button@STORE_BUTTON:
 			X: 229
 			Y: 118
 			Width: 77
 			Height: 25
-			Text: Store
+			Text: store
 			Font: Bold
 		ActorPreview@PREVIEW:
 			X: 232
@@ -32,14 +32,14 @@ Background@COLOR_CHOOSER:
 			Y: PARENT_HEIGHT - 30
 			Height: 25
 			Width: 80
-			Text: Mixer
+			Text: mixer
 			Font: Bold
 		Button@PALETTE_TAB_BUTTON:
 			X: 90
 			Y: PARENT_HEIGHT - 30
 			Height: 25
 			Width: 80
-			Text: Palette
+			Text: palette
 			Font: Bold
 		Container@MIXER_TAB:
 			X: 5
@@ -98,7 +98,7 @@ Background@COLOR_CHOOSER:
 									Width: PARENT_WIDTH
 									Height: 13
 									Align: Center
-									Text: Preset Colors
+									Text: preset colors
 						Container@PRESET_AREA:
 							Width: PARENT_WIDTH - 4
 							Height: 58
@@ -123,7 +123,7 @@ Background@COLOR_CHOOSER:
 									Width: PARENT_WIDTH
 									Height: 13
 									Align: Center
-									Text: Custom Colors
+									Text: custom colors
 						Container@CUSTOM_AREA:
 							Width: PARENT_WIDTH - 4
 							Height: 31

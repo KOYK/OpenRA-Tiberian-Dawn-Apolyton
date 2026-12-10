@@ -6,9 +6,9 @@ Container@LOBBY_OPTIONS_BIN:
 			Y: 0 - 24
 			Width: PARENT_WIDTH
 			Height: 25
-			Font: Bold
+			Font: BigBold
 			Align: Center
-			Text: Map Options
+			Text: map options
 		ScrollPanel:
 			Logic: LobbyOptionsLogic
 			Width: PARENT_WIDTH

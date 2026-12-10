@@ -160,20 +160,20 @@
 			Beach: 80
 			RedTiberium: 70
 	Faction@Random:
-		Name: Any
+		Name: any
 		InternalName: Random
 		RandomFactionMembers: gdi, nod, nodda
-		Description: Select a random faction.
+		Description: select a random faction.
 	Faction@gdi:
-		Name: GDI
+		Name: gdi
 		InternalName: gdi
 		Description: tda-desc-baseworld-faction-gdi
 	Faction@nod:
-		Name: Nod (GW)
+		Name: nod (gw)
 		InternalName: nod
 		Description: tda-desc-baseworld-faction-nod
 	Faction@nodda:
-		Name: Nod (DA)
+		Name: nod (da)
 		InternalName: nodda
 		Description: tda-desc-baseworld-faction-nodda
 	ResourceRenderer:
@@ -465,19 +465,19 @@ Player:
 	FrozenActorLayer:
 	PlaceBeacon:
 	ProvidesTechPrerequisite@low:
-		Name: Low
+		Name: low
 		Prerequisites: techlevel.low
 		Id: low
 	ProvidesTechPrerequisite@medium:
-		Name: Medium
+		Name: medium
 		Prerequisites: techlevel.low, techlevel.medium
 		Id: medium
 	ProvidesTechPrerequisite@nosuper:
-		Name: No Powers
+		Name: no powers
 		Prerequisites: techlevel.low, techlevel.medium, techlevel.high
 		Id: nopowers
 	ProvidesTechPrerequisite@all:
-		Name: Unrestricted
+		Name: unrestricted
 		Prerequisites: techlevel.low, techlevel.medium, techlevel.high, techlevel.superweapons
 		Id: unrestricted
 	GrantConditionOnPrerequisiteManager:
@@ -842,7 +842,7 @@ TibShimmering:
 	Valued:
 		Cost: 1
 	Tooltip:
-		Name: Tiberium
+		Name: tiberium
 	BodyOrientation:
 		QuantizedFacings: 8
 	Health:
@@ -923,7 +923,7 @@ CRATEHEAL:
 	Crate:
 		Duration: 1500
 	Tooltip:
-		Name: Healing Crate
+		Name: healing crate
 	RenderSprites:
 		Image: crateheal
 	HealActorsCrateAction:
@@ -953,7 +953,7 @@ CRATEUNIT:
 	Crate:
 		Duration: 1500
 	Tooltip:
-		Name: Unit Crate
+		Name: unit crate
 	RenderSprites:
 		Image: crateunit
 	#Duplicate
@@ -1072,7 +1072,7 @@ CRATEWOOD:
 	Crate:
 		Duration: 1500
 	Tooltip:
-		Name: Special Crate
+		Name: special crate
 	RenderSprites:
 		Image: cratewood
 	GiveUnitCrateAction@dtrk:
@@ -1101,7 +1101,7 @@ CRATE:
 	Crate:
 		Duration: 1500
 	Tooltip:
-		Name: Aid Crate
+		Name: aid crate
 	GiveCashCrateAction:
 		Amount: 1000
 		SelectionShares: 6
@@ -1135,7 +1135,7 @@ CRATE:
 MONEYCRATEMP:
 	Inherits: ^Crate
 	Tooltip:
-		Name: Money Crate
+		Name: money crate
 	GiveCashCrateAction:
 		Amount: 500
 		SelectionShares: 1
@@ -1146,12 +1146,12 @@ MONEYCRATEMP:
 WCRATE:
 	Inherits: ^Crate
 	Tooltip:
-		Name: Wooden Crate
+		Name: wooden crate
 
 SCRATE:
 	Inherits: ^Crate
 	Tooltip:
-		Name: Steel Crate
+		Name: steel crate
 
 mpspawn:
 	EditorOnlyTooltip:
@@ -1241,7 +1241,7 @@ FLARE:
 	HiddenUnderFog:
 		Type: CenterPosition
 	Tooltip:
-		Name: Flare
+		Name: flare
 		ShowOwnerRow: false
 	BodyOrientation:
 		QuantizedFacings: 1
@@ -1272,8 +1272,8 @@ FLARE:
 	WithBuildingBib:
 		HasMinibib: True
 	Tooltip:
-		Name: Flag
-		GenericName: Flag
+		Name: flag
+		GenericName: flag
 		GenericStancePrefix: true
 		GenericVisibility: Ally, Enemy
 	FrozenUnderFog:
@@ -1286,7 +1286,7 @@ FLAG_STARTING_UNITS:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Flag
+		Name: flag
 	WithBuildingBib:
 		HasMinibib: True
 	DamageMultiplier@INVULNERABLE:
@@ -1313,7 +1313,7 @@ FLAG_STARTING_UNITS:
 		ChargeInterval: 7500
 		SquadSize: 3
 		QuantizedFacings: 8
-		Name: Air Strike
+		Name: air strike
 		Description: tda-desc-flag-starting-units-airstrikepower
 		EndChargeSpeechNotification: AirstrikeReady
 		SelectTargetSpeechNotification: SelectTarget
@@ -1833,7 +1833,7 @@ FLAG_STARTING_UNITS:
 		Weapon: UnitExplodeSmall
 		EmptyWeapon: UnitExplodeSmall
 	Tooltip:
-		GenericName: Vehicle
+		GenericName: vehicle
 	Voiced:
 		VoiceSet: VehicleVoice
 	ProducibleWithLevel:
@@ -1865,7 +1865,7 @@ FLAG_STARTING_UNITS:
 		TurnSpeed: 20
 		Locomotor: tracked
 	Tooltip:
-		GenericName: Tank
+		GenericName: tank
 	ProximityCaptor:
 		Types: Tank, Player
 	Targetable:
@@ -1985,7 +1985,7 @@ FLAG_STARTING_UNITS:
 		Weapon: HeliExplode
 		EmptyWeapon: HeliExplode
 	Tooltip:
-		GenericName: Helicopter
+		GenericName: helicopter
 	WithFacingSpriteBody:
 	WithShadow:
 		Offset: 43, 128, 0
@@ -2121,7 +2121,7 @@ FLAG_STARTING_UNITS:
 ^Soldier:
 	Inherits: ^Infantry
 	Tooltip:
-		GenericName: Soldier
+		GenericName: soldier
 	AutoTarget:
 		ScanRadius: 4
 	TakeCover:
@@ -2138,7 +2138,7 @@ FLAG_STARTING_UNITS:
 	Valued:
 		Cost: 70
 	Tooltip:
-		Name: Civilian
+		Name: civilian
 		GenericVisibility: None
 		RequiresCondition: CivInfantry
 		#DELETE ABOVE LINE AFTER UPDATE
@@ -2186,7 +2186,7 @@ FLAG_STARTING_UNITS:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Dinosaur
+		Name: dinosaur
 	RevealsShroud:
 		Range: 6c0
 	Mobile:
@@ -2238,7 +2238,7 @@ FLAG_STARTING_UNITS:
 		Weapon: UnitExplodeShip
 		EmptyWeapon: UnitExplodeShip
 	Tooltip:
-		GenericName: Ship
+		GenericName: ship
 	Voiced:
 		VoiceSet: VehicleVoice
 	ProximityCaptor:
@@ -2289,7 +2289,7 @@ FLAG_STARTING_UNITS:
 	ActorLostNotification:
 		Notification: BuildingLost
 	Tooltip:
-		GenericName: Structure
+		GenericName: structure
 	ProximityCaptor:
 		Types: Building, Player
 	MapEditorData:
@@ -2485,7 +2485,7 @@ FLAG_STARTING_UNITS:
 		BuildPaletteOrder: 40
 		Prerequisites: ~vehicleproduction
 		Queue: Defence.GDI, Defence.Nod, Defence.Nodda
-		Description: An Automated Gate.
+		Description: an automated gate.
 	Valued:
 		Cost: 250
 	Health:
@@ -2499,7 +2499,7 @@ FLAG_STARTING_UNITS:
 	WithGateSpriteBody:
 	-SpawnActorsOnSell:
 	Tooltip:
-		Name: Gate
+		Name: gate
 	Building:
 		BuildSounds: hvydoor1.aud
 		TerrainTypes: Clear, Road
@@ -2558,7 +2558,7 @@ FLAG_STARTING_UNITS:
 	Health:
 		HP: 400
 	Tooltip:
-		GenericName: Civilian Building
+		GenericName: civilian building
 		GenericStancePrefix: false
 		ShowOwnerRow: false
 	ProximityCaptor:
@@ -2577,7 +2577,7 @@ FLAG_STARTING_UNITS:
 		Footprint: x
 	WithSpriteBody:
 	Tooltip:
-		GenericName: Civilian Building (Destroyed)
+		GenericName: civilian building (destroyed)
 		GenericStancePrefix: false
 		ShowOwnerRow: false
 	FrozenUnderFog:
@@ -2615,7 +2615,7 @@ FLAG_STARTING_UNITS:
 	-Selectable:
 	-RelationshipSelectionDecorations:
 	Tooltip:
-		GenericName: Field
+		GenericName: field
 	RenderSprites:
 		Palette: terrain
 	Interactable:
@@ -2628,7 +2628,7 @@ FLAG_STARTING_UNITS:
 		Dimensions: 1,1
 		Footprint: _
 	Tooltip:
-		Name: Field (Destroyed)
+		Name: field (destroyed)
 		GenericVisibility: None
 		ShowOwnerRow: false
 	RenderSprites:
@@ -2644,7 +2644,7 @@ FLAG_STARTING_UNITS:
 	Inherits@handicaps: ^PlayerHandicaps
 	Interactable:
 	Tooltip:
-		Name: Tree
+		Name: tree
 		ShowOwnerRow: false
 	RenderSprites:
 		Palette: terrain
@@ -2691,7 +2691,7 @@ FLAG_STARTING_UNITS:
 		Dimensions: 2,2
 	WithSpriteBody:
 	Tooltip:
-		Name: Tree (Burnt)
+		Name: tree (burnt)
 		ShowOwnerRow: false
 	FrozenUnderFog:
 	ScriptTriggers:
@@ -2704,7 +2704,7 @@ FLAG_STARTING_UNITS:
 	Inherits@1: ^SpriteActor
 	Interactable:
 	Tooltip:
-		Name: Blossom Tree
+		Name: blossom tree
 		ShowOwnerRow: false
 	RenderSprites:
 		Palette: NoTerrain
@@ -2730,7 +2730,7 @@ FLAG_STARTING_UNITS:
 	Inherits@1: ^SpriteActor
 	Interactable:
 	Tooltip:
-		Name: Rock
+		Name: rock
 		ShowOwnerRow: false
 	RenderSprites:
 		Palette: terrain
@@ -2768,7 +2768,7 @@ FLAG_STARTING_UNITS:
 		Offset: 43, 128, 0
 		ZOffset: -129
 	Tooltip:
-		GenericName: Destroyed Plane
+		GenericName: destroyed plane
 	Aircraft:
 	FallsToEarth:
 		Moves: True
@@ -2786,7 +2786,7 @@ FLAG_STARTING_UNITS:
 	TransformOnCapture:
 		ForceHealthPercentage: 50
 	Tooltip:
-		GenericName: Destroyed Vehicle
+		GenericName: destroyed vehicle
 	WithColoredOverlay@IDISABLE:
 		Color: 000000B4
 	ScriptTriggers:
@@ -2826,14 +2826,14 @@ FLAG_STARTING_UNITS:
 		Moves: False
 		Explosion: HeliCrash
 	Tooltip:
-		GenericName: Destroyed Helicopter
+		GenericName: destroyed helicopter
 
 ^Bridge:
 	Inherits@shape: ^1x1Shape
 	Inherits@handicaps: ^PlayerHandicaps
 	AlwaysVisible:
 	Tooltip:
-		Name: Bridge
+		Name: bridge
 		ShowOwnerRow: false
 	Targetable:
 		TargetTypes: Ground, Water, Bridge
@@ -2862,8 +2862,8 @@ FLAG_STARTING_UNITS:
 	Interactable:
 	HiddenUnderFog:
 	Tooltip:
-		Name: Crate
-		GenericName: Crate
+		Name: crate
+		GenericName: crate
 		ShowOwnerRow: false
 	Crate:
 		TerrainTypes: Clear, Rough, Road, Tiberium, BlueTiberium, Beach, RedTiberium
@@ -2919,7 +2919,7 @@ FLAG_STARTING_UNITS:
 		InitialDelay: 0
 		CloakStyle: None
 	Tooltip:
-		Name: Mine
+		Name: mine
 	Targetable:
 		TargetTypes: Ground, Defense
 	Immobile:
@@ -3000,7 +3000,7 @@ V19.Husk:
 		Footprint: x
 		Dimensions: 1,1
 	Tooltip:
-		Name: Oil Derrick (Destroyed)
+		Name: oil derrick (destroyed)
 
 HOSP.Husk:
 	Inherits: ^CivBuildingHusk
@@ -3008,7 +3008,7 @@ HOSP.Husk:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Hospital (Destroyed)
+		Name: hospital (destroyed)
 	WithBuildingBib:
 		HasMinibib: True
 
@@ -3018,7 +3018,7 @@ BIO.Husk:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Biological Lab (Destroyed)
+		Name: biological lab (destroyed)
 #-----------------------------------
 #End of: Old maps compatibility
 #-----------------------------------
@@ -3050,7 +3050,7 @@ GMINE:
 		MaxRange: 10
 	WithIdleAnimation:
 	Tooltip:
-		Name: Blossom Tree (blue)
+		Name: blossom tree (blue)
 	RadarColorFromTerrain:
 		Terrain: BlueTiberium
 	WithIdleOverlay@lightsb:
@@ -3186,7 +3186,7 @@ EG_DATA:
 	Buildable:
 		BuildPaletteOrder: 1
 		Prerequisites: anyhq
-		Description: Description unavailable
+		Description: description unavailable
 		IconPalette: ra2foricamos
 	Immobile:
 		OccupiesSpace: false
@@ -3210,7 +3210,7 @@ UPGRADE_ADV_NUKE:
 		Delay: 25
 		RequiresCondition: !PowerPlantEXIST.proximity
 	Tooltip:
-		Name: Advance Reactors
+		Name: advance reactors
 	EditorOnlyTooltip:
 		Name: (upgrade actor adv power)
 	Buildable:
@@ -3231,7 +3231,7 @@ UPGRADE_ADV_NUKE:
 		Queue: Research.Nod, Research.Nodda, Research.GDI
 		BuildPaletteOrder: 1
 		Prerequisites: anyhq
-		Description: Description unavailable
+		Description: description unavailable
 		BuildLimit: 1
 		IconPalette: ra2foricamos
 	Immobile:
@@ -3247,7 +3247,7 @@ UPGRADE_ADV_NUKE:
 RESEARCH_ADV_NUKE:
 	Inherits: ^ResearchBasic
 	Tooltip:
-		Name: Advance Reactors
+		Name: advance reactors
 	EditorOnlyTooltip:
 		Name: (unlock tech adv power)
 	Buildable:
@@ -3267,7 +3267,7 @@ RESEARCH_ADV_NUKE:
 RESEARCH_STL_HARV:
 	Inherits: ^ResearchBasic
 	Tooltip:
-		Name: Stealth Generators
+		Name: stealth generators
 	EditorOnlyTooltip:
 		Name: (unlock tech stealth harversters)
 	Buildable:
@@ -3287,7 +3287,7 @@ RESEARCH_STL_HARV:
 RESEARCH_ARM_HARV:
 	Inherits: ^ResearchBasic
 	Tooltip:
-		Name: Tiberium Armor
+		Name: tiberium armor
 	EditorOnlyTooltip:
 		Name: (unlock tech armor harversters)
 	Buildable:
@@ -3307,7 +3307,7 @@ RESEARCH_ARM_HARV:
 RESEARCH_HUMVEE_TOW:
 	Inherits: ^ResearchBasic
 	Tooltip:
-		Name: TOW Missile System
+		Name: TOW missile system
 	EditorOnlyTooltip:
 		Name: (upgrade homve tow missile)
 	Buildable:
@@ -3327,9 +3327,9 @@ RESEARCH_HUMVEE_TOW:
 RESEARCH_BIO_NOD:
 	Inherits: ^ResearchBasic
 	Tooltip:
-		Name: Biohazard Weaponry
+		Name: biohazard weaponry
 	EditorOnlyTooltip:
-		Name: (upgrade nod Biohazard weaponry)
+		Name: (upgrade nod biohazard weaponry)
 	Buildable:
 		Queue: Research.Nod, Research.Nodda
 		Prerequisites: anyhq
@@ -3362,7 +3362,7 @@ FACT:
 	Valued:
 		Cost: 3500
 	Tooltip:
-		Name: Construction Yard
+		Name: construction yard
 	Building:
 		Footprint: xxx xxx ===
 		Dimensions: 3,3
@@ -3474,7 +3474,7 @@ FACT:
 		RequiresCondition: !build-incomplete
 	ProvidesPrerequisite@buildingname:
 	Buildable:
-		Description: Builds structures
+		Description: builds structures
 	Targetable:
 		TargetTypes: Ground, C4, Structure, DetonateAttack, AItagCONS
 	Selectable:
@@ -3492,7 +3492,7 @@ FACT.GDI:
 		Prerequisites: ~disabled
 		ForceFaction: gdi
 	Tooltip:
-		Name: Construction Yard (GDI)
+		Name: construction yard GDI
 
 FACT.NOD:
 	Inherits: FACT
@@ -3504,7 +3504,7 @@ FACT.NOD:
 		Prerequisites: ~disabled
 		ForceFaction: nod
 	Tooltip:
-		Name: Nod GW
+		Name: nod GW
 
 FACT.NODDA:
 	Inherits: FACT
@@ -3516,7 +3516,7 @@ FACT.NODDA:
 		Prerequisites: ~disabled
 		ForceFaction: nodda
 	Tooltip:
-		Name: Nod DA
+		Name: nod DA
 
 OUTPOST:
 	Inherits: ^BaseBuilding
@@ -3525,7 +3525,7 @@ OUTPOST:
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: Outpost
+		Name: outpost
 	Building:
 		Footprint: x
 		Dimensions: 1,1
@@ -3552,7 +3552,7 @@ NUKE:
 	Inherits@POWER_OUTAGE: ^DisabledByPowerOutage
 	Tooltip:
 		# Template only. The real actors (NUKE_NOD, NUKE_GDI) set their own tooltip names.
-		Name: Nuclear Power Plant
+		Name: nuclear power plant
 	ProvidesPrerequisite:
 		Prerequisite: anypower
 	Building:
@@ -3701,7 +3701,7 @@ NUK2:
 	Inherits@POWER_OUTAGE: ^DisabledByPowerOutage
 	Tooltip:
 		# Template only. The real actors (NUK2_NOD, NUK2_GDI) set their own tooltip names.
-		Name: Advanced Nuclear Power Plant
+		Name: advanced nuclear power plant
 	ProvidesPrerequisite:
 		Prerequisite: anypower
 	Building:
@@ -3739,10 +3739,10 @@ NUKE_NOD:
 	RenderSprites:
 		Image: NUKE
 	Tooltip:
-		Name: Nod Nuclear Power Plant
+		Name: nod nuclear power plant
 		RequiresCondition: !PowerPlantUpgrade.proximity
 	Tooltip@UPGRADED_ON:
-		Name: Nod Advanced Nuclear Power Plant
+		Name: nod advanced nuclear power plant
 		RequiresCondition: PowerPlantUpgrade.proximity
 	Power:
 		Amount: 15
@@ -3766,7 +3766,7 @@ NUK2_NOD:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Nod Advanced Nuclear Power Plant
+		Name: nod advanced nuclear power plant
 	Buildable:
 		BuildPaletteOrder: 15
 		Prerequisites: ~anyhq, ~research_adv_nuke, ~techlevel.medium
@@ -3786,10 +3786,10 @@ NUKE_GDI:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: GDI Nuclear Power Plant
+		Name: GDI nuclear power plant
 		RequiresCondition: !PowerPlantUpgrade.proximity
 	Tooltip@UPGRADED_ON:
-		Name: GDI Advanced Nuclear Power Plant
+		Name: GDI advanced nuclear power plant
 		RequiresCondition: PowerPlantUpgrade.proximity
 	Buildable:
 		BuildPaletteOrder: 10
@@ -3807,7 +3807,7 @@ NUK2_GDI:
 	Valued:
 		Cost: 300
 	Tooltip:
-		Name: GDI Advanced Nuclear Power Plant
+		Name: GDI advanced nuclear power plant
 	Buildable:
 		BuildPaletteOrder: 15
 		Prerequisites: ~anyhq, ~research_adv_nuke, ~techlevel.medium
@@ -3827,7 +3827,7 @@ PROC:
 	Valued:
 		Cost: 3000
 	Tooltip:
-		Name: Tiberium Refinery
+		Name: tiberium refinery
 	Building:
 		Footprint: _x_ xxx === ===
 		Dimensions: 3,4
@@ -3922,12 +3922,12 @@ SILO:
 	Valued:
 		Cost: 100
 	Tooltip:
-		Name: Tiberium Silo
+		Name: tiberium silo
 	Buildable:
 		BuildPaletteOrder: 45
 		Prerequisites: ~proc
 		Queue: Defence.GDI, Defence.Nod, Defence.Nodda
-		Description: Stores processed Tiberium
+		Description: stores processed tiberium
 		BuildDuration: 150
 	Building:
 		Footprint: xx
@@ -3971,14 +3971,14 @@ PYLE:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Barracks
+		Name: barracks
 	ProvidesPrerequisite:
 		Prerequisite: barracks
 	Buildable:
 		BuildPaletteOrder: 30
 		Prerequisites: ~anypower
 		Queue: Building.GDI
-		Description: Trains infantry
+		Description: trains infantry
 		BuildDuration: 150
 	Building:
 		Footprint: xx xx ==
@@ -4075,14 +4075,14 @@ HAND:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Hand of Nod
+		Name: hand of nod
 	ProvidesPrerequisite:
 		Prerequisite: barracks
 	Buildable:
 		BuildPaletteOrder: 30
 		Prerequisites: ~anypower
 		Queue: Building.Nod, Building.Nodda
-		Description: Trains infantry
+		Description: trains infantry
 		BuildDuration: 150
 	Building:
 		Footprint: xx xx ==
@@ -4195,14 +4195,14 @@ WEAP:
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Vehicle Factory
+		Name: vehicle factory
 	ProvidesPrerequisite:
 		Prerequisite: vehicleproduction
 	Buildable:
 		BuildPaletteOrder: 40
 		Prerequisites: ~proc, ~anypower
 		Queue: Building.GDI
-		Description: Produces vehicles
+		Description: produces vehicles
 		BuildDuration: 660
 	Building:
 		Footprint: xxx === ===
@@ -4271,7 +4271,7 @@ AFLD:
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Airstrip
+		Name: airstrip
 	ProvidesPrerequisite:
 		Prerequisite: vehicleproduction
 	Buildable:
@@ -4359,7 +4359,7 @@ AFLD:
 SHIPYARD_GDI:
 	Inherits: ^WaterBuilding
 	Tooltip:
-		Name: GDI Naval Yard
+		Name: GDI naval yard
 	Buildable:
 		BuildPaletteOrder: 40
 		Queue: Building.GDI
@@ -4384,7 +4384,7 @@ SHIPYARD_GDI:
 SHIPYARD_NOD:
 	Inherits: ^WaterBuilding
 	Tooltip:
-		Name: Nod Sub Pen
+		Name: nod sub pen
 	Buildable:
 		BuildPaletteOrder: 50
 		Queue: Building.Nod, Building.Nodda
@@ -4424,7 +4424,7 @@ HQ:
 	Inherits@IDISABLE: ^DisableOnLowPowerOrPowerDown
 	Tooltip:
 		# Template only. The real actors (HQ_GDI, HQ_NOD_DA, HQ_NOD_GW) set their own tooltip names.
-		Name: Communications Center
+		Name: communications center
 	HitShape:
 		TargetableOffsets: 0,0,0, 0,512,0, 420,-598,256
 		Type: Rectangle
@@ -4486,7 +4486,7 @@ HQ_GDI:
 	Power:
 		Amount: -9
 	Tooltip:
-		Name: GDI Communications Center
+		Name: GDI communications center
 	ProvidesPrerequisite:
 		Prerequisite: anyhq
 	Buildable:
@@ -4503,7 +4503,7 @@ HQ_GDI:
 		ChargeInterval: 5250
 		SquadSize: 3
 		QuantizedFacings: 8
-		Name: Air Strike
+		Name: air strike
 		Description: tda-desc-hq-gdi-airstrikepower
 		EndChargeSpeechNotification: AirstrikeReady
 		SelectTargetSpeechNotification: SelectTarget
@@ -4545,7 +4545,7 @@ HQ_NOD_DA:
 	Power:
 		Amount: -10
 	Tooltip:
-		Name: Nod DA Communications Center
+		Name: nod DA communications center
 	Buildable:
 		BuildPaletteOrder: 70
 		Prerequisites: ~proc, ~anypower, ~techlevel.medium
@@ -4562,8 +4562,8 @@ HQ_NOD_DA:
 		SquadSize: 4
 		SquadOffset: -300,300,0
 		QuantizedFacings: 8
-		Name: Artilery Strike
-		Description: Call in an artilery barrage.
+		Name: artilery strike
+		Description: call in an artilery barrage.
 		EndChargeSpeechNotification:
 		SelectTargetSpeechNotification: SelectTarget
 		InsufficientPowerSpeechNotification: InsufficientPower
@@ -4606,7 +4606,7 @@ HQ_NOD_GW:
 	Power:
 		Amount: -10
 	Tooltip:
-		Name: Nod GW Communications Center
+		Name: nod GW communications center
 	Buildable:
 		BuildPaletteOrder: 70
 		Prerequisites: ~proc, ~anypower, ~techlevel.medium
@@ -4620,7 +4620,7 @@ HQ_NOD_GW:
 		Prerequisites: anyhq, ~techlevel.superweapons
 		Icon: airdrop
 		ChargeInterval: 3500
-		Name: Airdrop
+		Name: airdrop
 		Description: tda-desc-hq-nod-gw-paratrooperspower-paratroopers
 		SelectTargetSpeechNotification: SelectTarget
 		InsufficientPowerSpeechNotification: InsufficientPower
@@ -4682,7 +4682,7 @@ FIX:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Repair Facility
+		Name: repair facility
 	ProvidesPrerequisite:
 		Prerequisite: anyfix
 	Building:
@@ -4718,12 +4718,12 @@ FIX:
 FIX_GDI:
 	Inherits@RepairFacility: FIX
 	Tooltip:
-		Name: GDI Repair Facility
+		Name: GDI repair facility
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~vehicleproduction
 		Queue: Building.GDI
-		Description: Repairs vehicles
+		Description: repairs vehicles
 		BuildDuration: 150
 	WithRepairOverlay@LIGHTS:
 		Sequence: active-lights
@@ -4735,12 +4735,12 @@ FIX_GDI:
 FIX_NOD:
 	Inherits@RepairFacility: FIX
 	Tooltip:
-		Name: Nod Repair Facility
+		Name: nod repair facility
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~vehicleproduction
 		Queue: Building.Nod, Building.Nodda
-		Description: Repairs vehicles
+		Description: repairs vehicles
 		BuildDuration: 150
 	WithRepairOverlay@LIGHTS:
 		Sequence: active-lights
@@ -4758,12 +4758,12 @@ MISS_GDI:
 		Footprint: xx_ xxx ===
 		Dimensions: 3,3
 	Tooltip:
-		Name: Tech Center
+		Name: tech center
 	Buildable:
 		Queue: Building.GDI
 		BuildPaletteOrder: 80
 		Prerequisites: ~anyhq, ~techlevel.high
-		Description: Provides GDI advanced technologies.
+		Description: provides GDI advanced technologies.
 		BuildLimit: 1
 		BuildDuration: 1320
 	Valued:
@@ -4815,12 +4815,12 @@ MISS_NOD:
 		Footprint: xx_ xxx ===
 		Dimensions: 3,3
 	Tooltip:
-		Name: Tech Center
+		Name: tech center
 	Buildable:
 		Queue: Building.Nod, Building.Nodda
 		BuildPaletteOrder: 80
 		Prerequisites: ~anyhq, ~techlevel.high
-		Description: Provides Nod advanced technologies.
+		Description: provides nod advanced technologies.
 		BuildLimit: 1
 		BuildDuration: 1320
 	Valued:
@@ -4871,7 +4871,7 @@ HPAD:
 	Valued:
 		Cost: 250
 	Tooltip:
-		Name: Helipad
+		Name: helipad
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anyhq
@@ -4970,12 +4970,12 @@ AFLDRA:
 	Valued:
 		Cost: 250
 	Tooltip:
-		Name: Nod Airfield
+		Name: nod airfield
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~proc, ~anypower, ~techlevel.high
 		Queue: Building.Nodda
-		Description: Produces and reloads aircraft.
+		Description: produces and reloads aircraft.
 		BuildDuration: 330
 	ProvidesPrerequisite@buildingname:
 	Building:
@@ -5059,7 +5059,7 @@ EYE:
 	Valued:
 		Cost: 2500
 	Tooltip:
-		Name: Advanced Communications Center
+		Name: advanced communications center
 	Buildable:
 		BuildPaletteOrder: 100
 		Prerequisites: ~anytech, ~techlevel.high
@@ -5091,7 +5091,7 @@ EYE:
 		Icon: ioncannon
 		Cursor: ioncannon
 		ChargeInterval: 9000
-		Name: Ion Cannon
+		Name: ion cannon
 		Description: tda-desc-eye-ioncannonpower
 		BeginChargeSpeechNotification: IonCannonCharging
 		EndChargeSpeechNotification: IonCannonReady
@@ -5159,7 +5159,7 @@ TMPL:
 	Valued:
 		Cost: 5000
 	Tooltip:
-		Name: Temple of Nod
+		Name: temple of nod
 	Buildable:
 		BuildPaletteOrder: 100
 		Prerequisites: ~anytech, ~techlevel.high
@@ -5184,7 +5184,7 @@ TMPL:
 		Icon: abomb
 		Cursor: nuke
 		ChargeInterval: 15000
-		Name: Nuclear Strike
+		Name: nuclear strike
 		Description: tda-desc-tmpl-nukepower
 		EndChargeSpeechNotification: NuclearWeaponAvailable
 		SelectTargetSpeechNotification: SelectTarget
@@ -5263,7 +5263,7 @@ MSLO:
 	Valued:
 		Cost: 5000
 	Tooltip:
-		Name: Missile Silo
+		Name: missile silo
 	Buildable:
 		BuildPaletteOrder: 100
 		Prerequisites: ~disabled, ~anytech, ~techlevel.high
@@ -5298,7 +5298,7 @@ MSLO:
 		Icon: abomb
 		Cursor: nuke
 		ChargeInterval: 15000
-		Name: Chemical Strike
+		Name: chemical strike
 		Description: tda-desc-mslo-nukepower
 		EndChargeSpeechNotification: NuclearWeaponAvailable
 		SelectTargetSpeechNotification: SelectTarget
@@ -5357,7 +5357,7 @@ ATWR:
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Advanced Guard Tower
+		Name: advanced guard tower
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -5405,7 +5405,7 @@ OBLI:
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Obelisk of Light
+		Name: obelisk of light
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~miss_nod, ~techlevel.high
@@ -5454,7 +5454,7 @@ GTWR:
 	Valued:
 		Cost: 600
 	Tooltip:
-		Name: Guard Tower
+		Name: guard tower
 	Buildable:
 		BuildPaletteOrder: 55
 		Prerequisites: ~barracks
@@ -5507,7 +5507,7 @@ GUN:
 	Valued:
 		Cost: 1200
 	Tooltip:
-		Name: Turret
+		Name: turret
 	Buildable:
 		BuildPaletteOrder: 55
 		Prerequisites: ~barracks
@@ -5553,7 +5553,7 @@ SAM:
 	Valued:
 		Cost: 800
 	Tooltip:
-		Name: SAM Site
+		Name: SAM site
 	Buildable:
 		BuildPaletteOrder: 56
 		Prerequisites: ~anyhq
@@ -5601,10 +5601,10 @@ FTUR:
 	Valued:
 		Cost: 600
 	Tooltip@CHEM:
-		Name: Chem Tower
+		Name: chem tower
 		RequiresCondition: bio_nod
 	Tooltip:
-		Name: Flame Tower
+		Name: flame tower
 		RequiresCondition: !bio_nod
 	Building:
 	Health:
@@ -5667,7 +5667,7 @@ CTUR:
 	Valued:
 		Cost: 600
 	Tooltip:
-		Name: Chem Tower
+		Name: chem tower
 	Building:
 	Health:
 		HP: 4600
@@ -5699,7 +5699,7 @@ PBOX:
 	Inherits@AUTOTARGET: ^AutoTargetGround
 	Inherits@RA: ^PlayerRApaletteBuilding
 	Tooltip:
-		Name: Pillbox
+		Name: pillbox
 	Building:
 	Buildable:
 		BuildPaletteOrder: 50
@@ -5753,7 +5753,7 @@ SBAG:
 	CustomSellValue:
 		Value: 0
 	Tooltip:
-		Name: Sandbag Barrier
+		Name: sandbag barrier
 	Buildable:
 		BuildPaletteOrder: 20
 		Prerequisites: ~barracks
@@ -5778,7 +5778,7 @@ CYCL:
 	CustomSellValue:
 		Value: 0
 	Tooltip:
-		Name: Chain Link Barrier
+		Name: chain link barrier
 	Buildable:
 		BuildPaletteOrder: 10
 		Prerequisites: ~fact
@@ -5805,7 +5805,7 @@ BRIK:
 	CustomSellValue:
 		Value: 0
 	Tooltip:
-		Name: Concrete Barrier
+		Name: concrete barrier
 	Buildable:
 		BuildPaletteOrder: 30
 		Prerequisites: ~vehicleproduction
@@ -5849,7 +5849,7 @@ VGATE:
 	LineBuildNode:
 		Connections: 0,-1, 0,1
 	Tooltip:
-		Name: Vertical Gate
+		Name: vertical gate
 	Gate:
 
 HGATE:
@@ -5867,13 +5867,13 @@ HGATE:
 	LineBuildNode:
 		Connections: -1,0, 1,0
 	Tooltip:
-		Name: Horizontal Gate
+		Name: horizontal gate
 	Gate:
 
 TGD:
 	Inherits: ^BaseBuilding
 	Tooltip:
-		Name: Tiberium Growth Decelerator
+		Name: tiberium growth decelerator
 	Building:
 		TerrainTypes: BlueTibTreeTerrain, GreenTibTreeTerrain, RedTibTreeTerrain
 		AllowInvalidPlacement: False
@@ -5990,7 +5990,7 @@ TGDRED:
 	Inherits@1: TGD
 	Inherits@2: ^TGD_AFTER_DEATH_BASE
 	Tooltip:
-		Name: Red Tiberium Growth Decelerator
+		Name: red tiberium growth decelerator
 	Building:
 		TerrainTypes: RedTibTreeTerrain
 	GrantConditionOnTerrain@RED:
@@ -6014,7 +6014,7 @@ TGDGREEN:
 	Inherits@1: TGD
 	Inherits@2: ^TGD_AFTER_DEATH_BASE
 	Tooltip:
-		Name: Green Tiberium Growth Decelerator
+		Name: green tiberium growth decelerator
 	Building:
 		TerrainTypes: GreenTibTreeTerrain
 	GrantConditionOnTerrain@GREEN:
@@ -6038,7 +6038,7 @@ TGDBLUE:
 	Inherits@1: TGD
 	Inherits@2: ^TGD_AFTER_DEATH_BASE
 	Tooltip:
-		Name: Blue Tiberium Growth Decelerator
+		Name: blue tiberium growth decelerator
 	Building:
 		TerrainTypes: BlueTibTreeTerrain
 	GrantConditionOnTerrain@BLUE:
@@ -6068,7 +6068,7 @@ MCV:
 	Valued:
 		Cost: 3500
 	Tooltip:
-		Name: Mobile Construction Vehicle
+		Name: mobile construction vehicle
 	Buildable:
 		BuildPaletteOrder: 100
 		Prerequisites: ~anyfix, ~techlevel.medium
@@ -6116,7 +6116,7 @@ MCV:
 MCV.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Mobile Construction Vehicle (Destroyed)
+		Name: mobile construction vehicle (destroyed)
 	TransformOnCapture:
 		IntoActor: mcv
 	RenderSprites:
@@ -6129,7 +6129,7 @@ MOV:
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: Mobile Outpost Vehicle
+		Name: mobile outpost vehicle
 	Buildable:
 		BuildPaletteOrder: 101
 		Prerequisites: ~outpost_on, ~techlevel.medium
@@ -6164,7 +6164,7 @@ MOV:
 MOV.Husk:
 	Inherits: ^HuskRApalette
 	Tooltip:
-		Name: Mobile Outpost Vehicle (Destroyed)
+		Name: mobile outpost vehicle (destroyed)
 	TransformOnCapture:
 		IntoActor: mov
 	RenderSprites:
@@ -6184,7 +6184,7 @@ TRUK:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Supply Truck
+		Name: supply truck
 	Health:
 		HP: 1000
 	Armor:
@@ -6237,20 +6237,20 @@ HARV:
 		Condition: HarvesterTruce
 		Prerequisites: HarvesterTruce
 	Tooltip:
-		Name: Harvester
-		GenericName: Harvester
+		Name: harvester
+		GenericName: harvester
 		RequiresCondition: !stl_harv && !arm_harv
 	Tooltip@Stealth:
-		Name: Stealth Harvester
-		GenericName: Harvester
+		Name: stealth harvester
+		GenericName: harvester
 		RequiresCondition: stl_harv && !arm_harv
 	Tooltip@Heavy:
-		Name: Heavy Harvester
-		GenericName: Harvester
+		Name: heavy harvester
+		GenericName: harvester
 		RequiresCondition: arm_harv && !stl_harv
 	Tooltip@Heavy_Stealth:
-		Name: Heavy Stealth Harvester
-		GenericName: Harvester
+		Name: heavy stealth harvester
+		GenericName: harvester
 		RequiresCondition: arm_harv && arm_harv
 	WithDecoration@TIB_ARMOR:
 		Image: pips
@@ -6327,7 +6327,7 @@ HARV:
 HARV.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Harvester (Destroyed)
+		Name: harvester (destroyed)
 	TransformOnCapture:
 		IntoActor: harv
 	RenderSprites:
@@ -6374,7 +6374,7 @@ HARV_BOOST_ON:
 HARV_BOOST_ON.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Harvester ON(Destroyed)
+		Name: harvester on(destroyed)
 	TransformOnCapture:
 		IntoActor: harv_boost_on
 	RenderSprites:
@@ -6418,7 +6418,7 @@ HARV_BOOST_OFF:
 HARV_BOOST_OFF.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Harvester OFF(Destroyed)
+		Name: harvester off(destroyed)
 	TransformOnCapture:
 		IntoActor: harv_boost_off
 	RenderSprites:
@@ -6430,7 +6430,7 @@ MHQ: #beem cannon
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Mobile HQ
+		Name: mobile HQ
 	Health:
 		HP: 3000
 	Armor:
@@ -6445,7 +6445,7 @@ MHQ: #beem cannon
 	Passenger:
 		Weight: 10
 	Buildable:
-		Description: Mobile base of operations
+		Description: mobile base of operations
 
 APC:
 	Inherits: ^Tank
@@ -6497,7 +6497,7 @@ APC:
 APC.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: APC (Destroyed)
+		Name: APC (destroyed)
 	TransformOnCapture:
 		IntoActor: apc
 	RenderSprites:
@@ -6510,7 +6510,7 @@ JEEP:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Hum-Vee
+		Name: hum-vee
 	Buildable:
 		BuildPaletteOrder: 20
 		Prerequisites: ~weap
@@ -6551,7 +6551,7 @@ JEEP:
 JEEP.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Hum-Vee (Destroyed)
+		Name: hum-vee (destroyed)
 	TransformOnCapture:
 		IntoActor: jeep
 	RenderSprites:
@@ -6564,7 +6564,7 @@ MTNK:
 	Valued:
 		Cost: 1100
 	Tooltip:
-		Name: Medium Tank
+		Name: medium tank
 	Buildable:
 		BuildPaletteOrder: 40
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -6598,7 +6598,7 @@ MTNK:
 MTNK.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Medium Tank (Destroyed)
+		Name: medium tank (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -6613,7 +6613,7 @@ HTNK:
 	Valued:
 		Cost: 2500
 	Tooltip:
-		Name: Mammoth Tank
+		Name: mammoth tank
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~miss_gdi, ~techlevel.high
@@ -6661,7 +6661,7 @@ HTNK:
 HTNK.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Mammoth Tank (Destroyed)
+		Name: mammoth tank (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -6677,7 +6677,7 @@ HARTY:
 	Valued:
 		Cost: 2500
 	Tooltip:
-		Name: Mammoth Arty
+		Name: mammoth arty
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~anyhq, ~aprilfools, ~techlevel.medium
@@ -6722,7 +6722,7 @@ HARTY:
 HARTY.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Mammoth Arty (Destroyed)
+		Name: mammoth arty (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -6738,7 +6738,7 @@ MSAM: #spectere
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: Rocket Launcher
+		Name: rocket launcher
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -6773,7 +6773,7 @@ MSAM: #spectere
 MSAM.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Rocket Launcher (Destroyed)
+		Name: rocket launcher (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -6793,7 +6793,7 @@ MNLYGDI:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Minelayer AP
+		Name: minelayer AP
 	Health:
 		HP: 2800
 	Armor:
@@ -6836,7 +6836,7 @@ MNLYNOD:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Minelayer AT
+		Name: minelayer AT
 	Health:
 		HP: 2800
 	Armor:
@@ -6874,7 +6874,7 @@ BGGY:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Nod Buggy
+		Name: nod buggy
 	Buildable:
 		BuildPaletteOrder: 20
 		Prerequisites: ~afld
@@ -6920,7 +6920,7 @@ BGGY:
 BGGY.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Nod Buggy (Destroyed)
+		Name: nod buggy (destroyed)
 	TransformOnCapture:
 		IntoActor: bggy
 	RenderSprites:
@@ -6933,7 +6933,7 @@ BIKE:
 	Valued:
 		Cost: 600
 	Tooltip:
-		Name: Recon Bike
+		Name: recon bike
 	Buildable:
 		BuildPaletteOrder: 30
 		Prerequisites: ~afld
@@ -6960,7 +6960,7 @@ BIKE:
 BIKE.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Recon Bike (Destroyed)
+		Name: recon bike (destroyed)
 	TransformOnCapture:
 		IntoActor: bike
 	RenderSprites:
@@ -6974,7 +6974,7 @@ LTNK:
 	Valued:
 		Cost: 800
 	Tooltip:
-		Name: Light Tank
+		Name: light tank
 	Buildable:
 		BuildPaletteOrder: 40
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -7006,7 +7006,7 @@ LTNK:
 LTNK.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Light Tank (Destroyed)
+		Name: light tank (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -7022,7 +7022,7 @@ MLRS: #mantis for lack of AA or until i make a new nod AA vehicle unit
 	Valued:
 		Cost: 1200
 	Tooltip:
-		Name: Mobile S.A.M.
+		Name: mobile SAM
 	Buildable:
 		BuildPaletteOrder: 70
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -7060,7 +7060,7 @@ MLRS: #mantis for lack of AA or until i make a new nod AA vehicle unit
 MLRS.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Mobile S.A.M. (Destroyed)
+		Name: mobile SAM (destroyed)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -7076,7 +7076,7 @@ ARTY: #specter
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: Artillery
+		Name: artillery
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -7112,7 +7112,7 @@ ARTY: #specter
 ARTY.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Artillery (Destroyed)
+		Name: artillery (destroyed)
 	TransformOnCapture:
 		IntoActor: arty
 	RenderSprites:
@@ -7125,7 +7125,7 @@ FTNK:
 	Valued:
 		Cost: 1200
 	Tooltip:
-		Name: Flame Tank
+		Name: flame tank
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -7154,7 +7154,7 @@ FTNK:
 FTNK.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Flame Tank (Destroyed)
+		Name: flame tank (destroyed)
 	TransformOnCapture:
 		IntoActor: ftnk
 	RenderSprites:
@@ -7167,7 +7167,7 @@ CTNK:
 	Valued:
 		Cost: 1200
 	Tooltip:
-		Name: Chemical Tank
+		Name: chemical tank
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anytech, ~research_bio_nod, ~techlevel.medium
@@ -7208,7 +7208,7 @@ CTNK:
 	Valued:
 		Cost: 1250
 	Tooltip:
-		Name: Heavy Tank
+		Name: heavy tank
 	Health:
 		HP: 5750
 	Armor:
@@ -7238,7 +7238,7 @@ CTNK:
 3TNK.Husk:
 	Inherits: ^HuskRApalette
 	Tooltip:
-		Name: Husk (Heavy Tank)
+		Name: husk (heavy tank)
 	ThrowsParticle@turret:
 		Anim: turret
 	TransformOnCapture:
@@ -7260,7 +7260,7 @@ DTRK:
 	Valued:
 		Cost: 2200
 	Tooltip:
-		Name: Demolition Truck
+		Name: demolition truck
 	Health:
 		HP: 5000
 	Armor:
@@ -7295,7 +7295,7 @@ STNK:
 	Valued:
 		Cost: 1800
 	Tooltip:
-		Name: Stealth Tank
+		Name: stealth tank
 	Buildable:
 		BuildPaletteOrder: 90
 		Prerequisites: ~miss_nod, ~techlevel.high
@@ -7334,7 +7334,7 @@ STNK:
 STNK.Husk:
 	Inherits: ^Husk
 	Tooltip:
-		Name: Stealth Tank (Destroyed)
+		Name: stealth tank (destroyed)
 	TransformOnCapture:
 		IntoActor: stnk
 	RenderSprites:
@@ -7346,7 +7346,7 @@ MRJ:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Mobile Radar Jammer
+		Name: mobile radar jammer
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~miss_nod, ~techlevel.high
@@ -7391,7 +7391,7 @@ MRJ:
 C17:
 	Inherits: ^PlaneUnControled
 	Tooltip:
-		Name: Supply Aircraft
+		Name: supply aircraft
 	Valued:
 		Cost: 2000
 	Aircraft:
@@ -7425,7 +7425,7 @@ C17:
 	RenderSprites:
 		PlayerPalette: playerRA
 	Buildable:
-		Description: Drops vehicle reinforcements on Airstrips
+		Description: drops vehicle reinforcements on airstrips
 	WithCargoPipsDecoration:
 		Position: BottomLeft
 		RequiresSelection: true
@@ -7458,7 +7458,7 @@ C17D:
 		MaxWeight: 10
 	RelationshipSelectionDecorations:
 	Tooltip:
-		Name: C17
+		Name: C
 	Contrail@1:
 		Offset: -261,-650,0
 		TrailLength: 15
@@ -7501,8 +7501,8 @@ C17D:
 C17D.Husk:
 	Inherits: ^PlaneHusk
 	Tooltip:
-		Name: c17
-		GenericName: Destroyed Plane
+		Name: C
+		GenericName: destroyed plane
 	Contrail@1:
 		Offset: -598,-683,0
 	Contrail@2:
@@ -7537,7 +7537,7 @@ F22:
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: F-22
+		Name: F
 	Health:
 		HP: 2625
 	Armor:
@@ -7634,8 +7634,8 @@ F22:
 F22.Husk:
 	Inherits: ^PlaneHusk
 	Tooltip:
-		Name: F22
-		GenericName: Destroyed Plane
+		Name: F
+		GenericName: destroyed plane
 	Contrail@1:
 		Offset: -598,-683,0
 	Contrail@2:
@@ -7677,7 +7677,7 @@ ARTYFIRE:
 	Tooltip:
 		Name:
 	EditorOnlyTooltip:
-		Name: Artillery Fire (dummy)
+		Name: artillery fire (dummy)
 	Valued:
 		Cost: 2000
 	Aircraft:
@@ -7716,7 +7716,7 @@ HELI:
 	Valued:
 		Cost: 900
 	Tooltip:
-		Name: Apache
+		Name: apache
 	Buildable:
 		BuildPaletteOrder: 20
 		Prerequisites: ~hpad, ~anyhq, ~techlevel.medium
@@ -7795,7 +7795,7 @@ HELI:
 HELI.Husk:
 	Inherits: ^HelicopterHusk
 	Tooltip:
-		Name: Apache Longbow
+		Name: apache longbow
 	Aircraft:
 		TurnSpeed: 16
 		Speed: 186
@@ -7814,7 +7814,7 @@ ORCA:
 	Valued:
 		Cost: 1100
 	Tooltip:
-		Name: Orca
+		Name: orca
 	Buildable:
 		BuildPaletteOrder: 20
 		Prerequisites: ~hpad, ~anyhq, ~techlevel.medium
@@ -7873,7 +7873,7 @@ ORCA:
 ORCA.Husk:
 	Inherits: ^HelicopterHusk
 	Tooltip:
-		Name: Orca
+		Name: orca
 	Aircraft:
 		TurnSpeed: 16
 		Speed: 186
@@ -7886,7 +7886,7 @@ ORCA.Husk:
 A10:
 	Inherits: ^PlaneUnControled
 	Tooltip:
-		Name: A10 Bomber
+		Name: A bomber
 	Valued:
 		Cost: 500
 	Aircraft:
@@ -7923,14 +7923,14 @@ A10:
 	Targetable:
 		TargetTypes: Air
 	Buildable:
-		Description: Used to deliver air strikes.
+		Description: used to deliver air strikes.
 	SpawnActorOnDeath:
 		Actor: A10.Husk
 A10.Husk:
 	Inherits: ^PlaneHusk
 	Tooltip:
-		Name: A10
-		GenericName: Destroyed Plane
+		Name: A
+		GenericName: destroyed plane
 	Contrail@1:
 		Offset: -598,-683,0
 	Contrail@2:
@@ -7961,7 +7961,7 @@ TRAN:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Chinook Transport
+		Name: chinook transport
 	Buildable:
 		BuildPaletteOrder: 10
 		Prerequisites: hpad
@@ -8027,7 +8027,7 @@ TRAN:
 TRAN.Husk:
 	Inherits: ^HelicopterHusk
 	Tooltip:
-		Name: Chinook Transport
+		Name: chinook transport
 	Aircraft:
 		TurnSpeed: 20
 		Speed: 140
@@ -8052,7 +8052,7 @@ OSPREY:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: V-22 Osprey
+		Name: V osprey
 	Buildable:
 		BuildPaletteOrder: 10
 		Prerequisites: vehicleproduction
@@ -8127,7 +8127,7 @@ OSPREY:
 OSPREY.Husk:
 	Inherits: ^HelicopterHusk
 	Tooltip:
-		Name: V-22 Osprey
+		Name: V osprey
 	Aircraft:
 		TurnSpeed: 20
 		Speed: 140
@@ -8149,7 +8149,7 @@ OSPREY.Husk:
 OSPREY.delivery:
 	Inherits: OSPREY
 	Tooltip:
-		Name: V-22 Osprey
+		Name: V osprey
 	Aircraft:
 		IdleBehavior: LeaveMap
 		TurnSpeed: 20
@@ -8196,7 +8196,7 @@ C130:
 		MaxWeight: 10
 	RelationshipSelectionDecorations:
 	Tooltip:
-		Name: C-130
+		Name: C
 	SpawnActorOnDeath:
 		Actor: C130.Husk
 	LeavesTrails@0:
@@ -8227,7 +8227,7 @@ C130:
 C130.Husk:
 	Inherits: ^PlaneHusk
 	Tooltip:
-		Name: C-130
+		Name: C
 	Aircraft:
 		TurnSpeed: 20
 		Speed: 149
@@ -8268,7 +8268,7 @@ SS:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Mini Submarine
+		Name: mini submarine
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8336,7 +8336,7 @@ MSUB:
 	Valued:
 		Cost: 1500
 	Tooltip:
-		Name: Missile Mini Submarine
+		Name: missile mini submarine
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8406,7 +8406,7 @@ PT:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Gunboat
+		Name: gunboat
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8456,7 +8456,7 @@ GUNBOATX:
 	Valued:
 		Cost: 1100
 	Tooltip:
-		Name: Destroyer
+		Name: destroyer
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8506,7 +8506,7 @@ CA:
 	Valued:
 		Cost: 2500
 	Tooltip:
-		Name: Cruiser
+		Name: cruiser
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8562,7 +8562,7 @@ LST:
 	Valued:
 		Cost: 2500
 	Tooltip:
-		Name: Landing Craft
+		Name: landing craft
 	Buildable:
 		Queue: Ship, Ship.Nod, Ship.Nodda, Ship.GDI
 		BuildPaletteOrder: 1000
@@ -8620,7 +8620,7 @@ LSTRA:
 	Valued:
 		Cost: 700
 	Tooltip:
-		Name: Transport
+		Name: transport
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -8663,7 +8663,7 @@ BOAT:
 	Valued:
 		Cost: 300
 	Tooltip:
-		Name: Gunboat
+		Name: gunboat
 	Health:
 		HP: 700
 	Armor:
@@ -8716,7 +8716,7 @@ GUNBOAT:
 	Valued:
 		Cost: 300
 	Tooltip:
-		Name: Gunboat
+		Name: gunboat
 	Health:
 		HP: 700
 	Armor:
@@ -8777,7 +8777,7 @@ SNIPER:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Sniper
+		Name: sniper
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -8831,7 +8831,7 @@ E2:
 	Valued:
 		Cost: 200
 	Tooltip:
-		Name: Grenadier
+		Name: grenadier
 	Buildable:
 		BuildPaletteOrder: 40
 		Prerequisites: ~anyhq, ~techlevel.medium, ~disabled
@@ -8879,7 +8879,7 @@ MEDI:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Medic
+		Name: medic
 	Health:
 		HP: 75
 	Armor:
@@ -8930,7 +8930,7 @@ MECH:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Mechanic
+		Name: mechanic
 	Health:
 		HP: 75
 	Armor:
@@ -8969,7 +8969,7 @@ E1:
 	Valued:
 		Cost: 50
 	Tooltip:
-		Name: Minigunner
+		Name: minigunner
 	Buildable:
 		BuildPaletteOrder: 10
 		Queue: Infantry.GDI, Infantry.Nod, Infantry.Nodda
@@ -9027,7 +9027,7 @@ E3:
 	Valued:
 		Cost: 200
 	Tooltip:
-		Name: Rocket Soldier
+		Name: rocket soldier
 	Buildable:
 		BuildPaletteOrder: 20
 		Queue: Infantry.Nod, Infantry.Nodda, Infantry.GDI
@@ -9072,7 +9072,7 @@ E6:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Engineer
+		Name: engineer
 	Buildable:
 		BuildPaletteOrder: 30
 		Queue: Infantry.GDI, Infantry.Nod, Infantry.Nodda
@@ -9096,7 +9096,7 @@ E4:
 	Valued:
 		Cost: 150
 	Tooltip:
-		Name: Flamethrower
+		Name: flamethrower
 	Buildable:
 		BuildPaletteOrder: 40
 		Prerequisites: ~anyhq, ~techlevel.medium
@@ -9140,7 +9140,7 @@ E5:
 	Valued:
 		Cost: 150
 	Tooltip:
-		Name: Chemical trooper
+		Name: chemical trooper
 	Buildable:
 		BuildPaletteOrder: 50
 		Prerequisites: ~anytech, ~research_bio_nod, ~techlevel.high
@@ -9186,7 +9186,7 @@ ATSNIPER:
 	Valued:
 		Cost: 250
 	Tooltip:
-		Name: AT Sniper
+		Name: AT sniper
 	Buildable:
 		Prerequisites: ~disabled
 		BuildPaletteOrder: 10
@@ -9232,8 +9232,8 @@ SPECOPS:
 	Valued:
 		Cost: 200
 	DisguiseTooltip:
-		Name: SpecOps
-		GenericName: SpecOps
+		Name: specops
+		GenericName: specops
 	RevealsShroud:
 		Range: 5c0
 	Passenger:
@@ -9337,7 +9337,7 @@ SOLESURVIVOR:
 	Armor:
 		Type: AT-13
 	Tooltip:
-		Name: Sole Survivor
+		Name: sole survivor
 	ProvidesPrerequisite:
 		Prerequisite: solesurvivor
 	SoundOnDamageTransition:
@@ -9350,7 +9350,7 @@ RMBO:
 	Valued:
 		Cost: 2000
 	Tooltip:
-		Name: Commando
+		Name: commando
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~anytech, ~techlevel.high
@@ -9408,7 +9408,7 @@ RENEGATE:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Renegade
+		Name: renegade
 	Buildable:
 		BuildPaletteOrder: 60
 		Prerequisites: ~anytech, ~techlevel.high
@@ -9463,7 +9463,7 @@ COMMANDER:
 	Valued:
 		Cost: 500
 	Tooltip:
-		Name: Base Commander
+		Name: base commander
 	Buildable:
 		BuildPaletteOrder: 70
 		Queue: Infantry.Nod, Infantry.Nodda, Infantry.GDI
@@ -9498,7 +9498,7 @@ COMMANDER:
 STEG:
 	Inherits: ^DINO
 	Tooltip:
-		Name: Stegosaurus
+		Name: stegosaurus
 	Armament:
 		Weapon: tail
 	WithDeathAnimation:
@@ -9510,7 +9510,7 @@ STEG:
 TREX:
 	Inherits: ^DINO
 	Tooltip:
-		Name: Tyrannosaurus rex
+		Name: tyrannosaurus rex
 	Armament:
 		Weapon: teeth
 	Selectable:
@@ -9518,28 +9518,28 @@ TREX:
 		DecorationBounds: 2218, 1621
 	RelationshipSelectionDecorations:
 	Buildable:
-		Description: Bipedal carnivore with a massive skull
+		Description: bipedal carnivore with a massive skull
 
 TRIC:
 	Inherits: ^DINO
 	Tooltip:
-		Name: Triceratops
+		Name: triceratops
 	Armament:
 		Weapon: horn
 	RelationshipSelectionDecorations:
 	Buildable:
-		Description: Quadruped with large bony frill and three horns
+		Description: quadruped with large bony frill and three horns
 	Selectable:
 		DecorationBounds: 1450, 1024, 0, 85
 
 RAPT:
 	Inherits: ^DINO
 	Tooltip:
-		Name: Velociraptor
+		Name: velociraptor
 	Armament:
 		Weapon: claw
 	Buildable:
-		Description: Bipedal with enlarged sickle-shaped claw on each hindfoot
+		Description: bipedal with enlarged sickle-shaped claw on each hindfoot
 
 
 VICE:
@@ -9578,7 +9578,7 @@ VICE:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Visceroid
+		Name: visceroid
 	Armament:
 		Weapon: Chemspray
 		LocalOffset: 384,0,0
@@ -9624,25 +9624,25 @@ PVICE:
 BARRACKS:
 	AlwaysVisible:
 	Tooltip:
-		Name: Infantry Production
+		Name: infantry production
 	Buildable:
-		Description: Infantry Production
+		Description: infantry production
 	Interactable:
 
 VEHICLEPRODUCTION:
 	AlwaysVisible:
 	Tooltip:
-		Name: Vehicle Production
+		Name: vehicle production
 	Buildable:
-		Description: Vehicle Production
+		Description: vehicle production
 	Interactable:
 
 ANYPOWER:
 	AlwaysVisible:
 	Tooltip:
-		Name: Power Plant
+		Name: power plant
 	Buildable:
-		Description: Power Plant
+		Description: power plant
 	Interactable:
 
 ANYHQ:
@@ -9656,17 +9656,17 @@ ANYHQ:
 ANYTECH:
 	AlwaysVisible:
 	Tooltip:
-		Name: a Tech center
+		Name: a tech center
 	Buildable:
-		Description: a Tech center
+		Description: a tech center
 	Interactable:
 
 ANYFIX:
 	AlwaysVisible:
 	Tooltip:
-		Name: Repair Facility
+		Name: repair facility
 	Buildable:
-		Description: Repairs vehicles
+		Description: repairs vehicles
 	Interactable:
 
 #############################################################################################################
@@ -9684,7 +9684,7 @@ CIV_CHURCH:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Church
+		Name: church
 	Valued:
 		Cost: 500
 	SpawnActorsOnSell:
@@ -9729,7 +9729,7 @@ V19:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Oil Derrick
+		Name: oil derrick
 	SpawnActorOnDeath:
 		Actor: V19_DES
 		OwnerType: InternalName
@@ -9766,7 +9766,7 @@ OILRIG:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Oilrig
+		Name: oilrig
 
 HOSP:
 	Inherits: ^TechBuilding
@@ -9778,7 +9778,7 @@ HOSP:
 	Health:
 		HP: 1000
 	Tooltip:
-		Name: Hospital
+		Name: hospital
 	SpawnActorOnDeath:
 		Actor: HOSP_DES
 		OwnerType: InternalName
@@ -9797,7 +9797,7 @@ BIO:
 	Health:
 		HP: 2000
 	Tooltip:
-		Name: Biological Lab
+		Name: biological lab
 	SpawnActorOnDeath:
 		Actor: BIO_DES
 		OwnerType: InternalName
@@ -9810,7 +9810,7 @@ MISS:
 		Footprint: xxx xxx
 		Dimensions: 3,2
 	Tooltip:
-		Name: Tech Center
+		Name: tech center
 	Buildable:
 		Queue: Building
 		BuildPaletteOrder: 1000
@@ -9833,12 +9833,12 @@ BARR:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Private Security Barracks
+		Name: private security barracks
 	ProvidesPrerequisite:
 		Prerequisite: barracks
 	Buildable:
 		BuildPaletteOrder: 30
-		Description: Trains infantry
+		Description: trains infantry
 	WithBuildingBib:
 	Building:
 		Footprint: xx xx
@@ -9883,7 +9883,7 @@ FIXN:
 	Valued:
 		Cost: 1000
 	Tooltip:
-		Name: Machine Shop
+		Name: machine shop
 	Building:
 		Footprint: __x xxx x==
 		Dimensions: 3,3
@@ -9914,7 +9914,7 @@ PORT:
 	Valued:
 		Cost: 6000
 	Tooltip:
-		Name: Shipyard
+		Name: shipyard
 	Building:
 		Footprint: xxxx xxxx xxxx xxxx
 		Dimensions: 4,4
@@ -9978,9 +9978,9 @@ V19_DES:
 	Valued:
 		Cost: 0
 	Tooltip:
-		Name: Destroyed Oil Derrick
+		Name: destroyed oil derrick
 	EditorOnlyTooltip:
-		Name: Use this
+		Name: use this
 	WithIdleOverlay:
 		StartSequence: fire-start
 		Sequence: fire-loop
@@ -9997,7 +9997,7 @@ HOSP_DES:
 	Valued:
 		Cost: 0
 	Tooltip:
-		Name: Destroyed Hospital
+		Name: destroyed hospital
 	WithBuildingBib:
 		HasMinibib: True
 	ProvidesPrerequisite@buildingname:
@@ -10006,7 +10006,7 @@ HOSP_DES:
 		ForceHealthPercentage: 10
 		SkipMakeAnims: True
 	EditorOnlyTooltip:
-		Name: Use this
+		Name: use this
 	DamageMultiplier:
 		Modifier: 0
 
@@ -10020,13 +10020,13 @@ BIO_DES:
 	Valued:
 		Cost: 0
 	Tooltip:
-		Name: Destroyed Biological Lab
+		Name: destroyed biological lab
 	TransformOnCapture:
 		IntoActor: bio
 		ForceHealthPercentage: 10
 		SkipMakeAnims: True
 	EditorOnlyTooltip:
-		Name: Use this
+		Name: use this
 	DamageMultiplier:
 		Modifier: 0
 
@@ -10036,7 +10036,7 @@ MISS_DES:
 		Footprint: xxx xxx
 		Dimensions: 3,2
 	Tooltip:
-		Name: Destroyed Tech Center
+		Name: destroyed tech center
 	Health:
 		HP: 20
 	Valued:
@@ -10048,7 +10048,7 @@ MISS_DES:
 		ForceHealthPercentage: 10
 		SkipMakeAnims: True
 	EditorOnlyTooltip:
-		Name: Use this
+		Name: use this
 	DamageMultiplier:
 		Modifier: 0
 
@@ -10057,7 +10057,7 @@ BARR_DES:
 	Valued:
 		Cost: 0
 	Tooltip:
-		Name: Destroyed Private Security Barracks
+		Name: destroyed private security barracks
 	Building:
 		Footprint: xx xx
 		Dimensions: 2,2
@@ -10074,7 +10074,7 @@ BARR_DES:
 	RenderSprites:
 		PlayerPalette: playerRA
 	EditorOnlyTooltip:
-		Name: Use this
+		Name: use this
 	Selectable:
 		DecorationBounds: 2048, 1792, 0, -213
 
@@ -10083,7 +10083,7 @@ FIXN_DES:
 	Valued:
 		Cost: 0
 	Tooltip:
-		Name: Destroyed Machine Shop
+		Name: destroyed machine shop
 	Building:
 		Footprint: __x xxx x__
 		Dimensions: 3,3
@@ -10114,7 +10114,7 @@ CITY_4:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding
+		Name: city bulding
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10134,7 +10134,7 @@ CITY_4.Husk:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding (Destroyed)
+		Name: city bulding (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10150,7 +10150,7 @@ CITY_5:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding
+		Name: city bulding
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10167,7 +10167,7 @@ CITY_5.Husk:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding (Destroyed)
+		Name: city bulding (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10183,7 +10183,7 @@ CITY_6:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding
+		Name: city bulding
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10200,7 +10200,7 @@ CITY_6.Husk:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding (Destroyed)
+		Name: city bulding (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10216,7 +10216,7 @@ CITY_7:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding
+		Name: city bulding
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10233,7 +10233,7 @@ CITY_7.Husk:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding (Destroyed)
+		Name: city bulding (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10249,7 +10249,7 @@ CITY_8:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding
+		Name: city bulding
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10266,7 +10266,7 @@ CITY_8.Husk:
 		LocalCenterOffset: 0,-512,0
 	WithBuildingBib:
 	Tooltip:
-		Name: City Bulding (Destroyed)
+		Name: city bulding (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT, SNOW, JUNGLE
 	RenderSprites:
@@ -10285,7 +10285,7 @@ V01:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Church
+		Name: church
 	SpawnActorOnDeath:
 		Actor: V01.Husk
 	MapEditorData:
@@ -10296,7 +10296,7 @@ V01.Husk:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Church (Destroyed)
+		Name: church (destroyed)
 	MapEditorData:
 		ExcludeTilesets: DESERT
 
@@ -10316,7 +10316,7 @@ V02:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Han's and Gretel's
+		Name: han's and gretel's
 V02.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10325,7 +10325,7 @@ V02.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Han's and Gretel's (Destroyed)
+		Name: han's and gretel's (destroyed)
 
 V03:
 	Inherits: ^CivBuilding
@@ -10343,7 +10343,7 @@ V03:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Hewitt's House
+		Name: hewitt's house
 V03.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10352,7 +10352,7 @@ V03.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Hewitt's House (Destroyed)
+		Name: hewitt's house (destroyed)
 
 V04:
 	Inherits: ^CivBuilding
@@ -10370,7 +10370,7 @@ V04:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Ricktor's House
+		Name: ricktor's house
 V04.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10379,7 +10379,7 @@ V04.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Ricktor's House (Destroyed)
+		Name: ricktor's house (destroyed)
 
 V05:
 	Inherits: ^CivBuilding
@@ -10392,7 +10392,7 @@ V05:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Gretchkin's house
+		Name: gretchkin's house
 V05.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10401,7 +10401,7 @@ V05.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Gretchkin's house (Destroyed)
+		Name: gretchkin's house (destroyed)
 
 V06:
 	Inherits: ^CivBuilding
@@ -10414,7 +10414,7 @@ V06:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: The Barn
+		Name: the barn
 V06.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10423,7 +10423,7 @@ V06.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: The Barn (Destroyed)
+		Name: the barn (destroyed)
 
 V07:
 	Inherits: ^CivBuilding
@@ -10436,7 +10436,7 @@ V07:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Damon's Pub
+		Name: damon's pub
 V07.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10445,7 +10445,7 @@ V07.Husk:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Damon's Pub (Destroyed)
+		Name: damon's pub (destroyed)
 
 V08:
 	Inherits: ^CivBuilding
@@ -10454,13 +10454,13 @@ V08:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Fran's House
+		Name: fran's house
 V08.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Fran's House (Destroyed)
+		Name: fran's house (destroyed)
 
 V09:
 	Inherits: ^CivBuilding
@@ -10469,13 +10469,13 @@ V09:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Music Factory
+		Name: music factory
 V09.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Music Factory (Destroyed)
+		Name: music factory (destroyed)
 
 V10:
 	Inherits: ^CivBuilding
@@ -10484,13 +10484,13 @@ V10:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Toymaker's
+		Name: toymaker's
 V10.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Toymaker's (Destroyed)
+		Name: toymaker's (destroyed)
 
 V11:
 	Inherits: ^CivBuilding
@@ -10499,13 +10499,13 @@ V11:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Ludwig's House
+		Name: ludwig's house
 V11.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Ludwig's House (Destroyed)
+		Name: ludwig's house (destroyed)
 
 V12:
 	Inherits: ^CivField
@@ -10514,13 +10514,13 @@ V12:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Haystacks
+		Name: haystacks
 V12.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Haystacks (Destroyed)
+		Name: haystacks (destroyed)
 
 V13:
 	Inherits: ^CivField
@@ -10529,13 +10529,13 @@ V13:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Haystacks
+		Name: haystacks
 V13.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Haystacks (Destroyed)
+		Name: haystacks (destroyed)
 
 V14:
 	Inherits: ^CivField
@@ -10544,13 +10544,13 @@ V14:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Wheat Field
+		Name: wheat field
 V14.Husk:
 	Inherits: ^CivFieldHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Wheat Field (Destroyed)
+		Name: wheat field (destroyed)
 
 V15:
 	Inherits: ^CivField
@@ -10559,13 +10559,13 @@ V15:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Fallow Field
+		Name: fallow field
 V15.Husk:
 	Inherits: ^CivFieldHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Fallow Field (Destroyed)
+		Name: fallow field (destroyed)
 
 V16:
 	Inherits: ^CivField
@@ -10574,13 +10574,13 @@ V16:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Corn Field
+		Name: corn field
 V16.Husk:
 	Inherits: ^CivFieldHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Corn Field (Destroyed)
+		Name: corn field (destroyed)
 
 V17:
 	Inherits: ^CivField
@@ -10589,13 +10589,13 @@ V17:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Celery Field
+		Name: celery field
 V17.Husk:
 	Inherits: ^CivFieldHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Celery Field (Destroyed)
+		Name: celery field (destroyed)
 
 V18:
 	Inherits: ^CivField
@@ -10604,13 +10604,13 @@ V18:
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Potato Field
+		Name: potato field
 V18.Husk:
 	Inherits: ^CivFieldHusk
 	MapEditorData:
 		ExcludeTilesets: DESERT
 	Tooltip:
-		Name: Potato Field (Destroyed)
+		Name: potato field (destroyed)
 
 ARCO:
 	Inherits: ^CivBuilding
@@ -10621,7 +10621,7 @@ ARCO:
 	SpawnActorOnDeath:
 		Actor: ARCO.Husk
 	Tooltip:
-		Name: Oil Pump
+		Name: oil pump
 		ShowOwnerRow: True
 ARCO.Husk:
 	Inherits: ^CivBuildingHusk
@@ -10629,14 +10629,14 @@ ARCO.Husk:
 		Footprint: xx
 		Dimensions: 2,1
 	Tooltip:
-		Name: Oil Pump (Destroyed)
+		Name: oil pump (destroyed)
 
 BARB:
 	Inherits: ^Wall
 	Armor:
 		Type: Light
 	Tooltip:
-		Name: Barbwire Fence
+		Name: barbwire fence
 	LineBuild:
 		NodeTypes: barbwire
 	LineBuildNode:
@@ -10649,7 +10649,7 @@ WOOD:
 	Armor:
 		Type: Wood
 	Tooltip:
-		Name: Wooden Fence
+		Name: wooden fence
 	LineBuild:
 		NodeTypes: woodfence
 	LineBuildNode:
@@ -10673,7 +10673,7 @@ V20:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Sala's House
+		Name: sala's house
 V20.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10682,7 +10682,7 @@ V20.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Sala's House (Destroyed)
+		Name: sala's house (destroyed)
 
 V21:
 	Inherits: ^CivBuilding
@@ -10705,7 +10705,7 @@ V21:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Abdul's House
+		Name: abdul's house
 V21.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10714,7 +10714,7 @@ V21.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Abdul's House (Destroyed)
+		Name: abdul's house (destroyed)
 
 V22:
 	Inherits: ^CivBuilding
@@ -10727,7 +10727,7 @@ V22:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Pablo's Wicked Pub
+		Name: pablo's wicked pub
 V22.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10736,7 +10736,7 @@ V22.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Pablo's Wicked Pub (Destroyed)
+		Name: pablo's wicked pub (destroyed)
 
 V23:
 	Inherits: ^CivBuilding
@@ -10745,13 +10745,13 @@ V23:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Village Well
+		Name: village well
 V23.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Village Well (Destroyed)
+		Name: village well (destroyed)
 
 V24:
 	Inherits: ^CivBuilding
@@ -10769,7 +10769,7 @@ V24:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Camel Trader
+		Name: camel trader
 V24.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10778,7 +10778,7 @@ V24.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Camel Trader (Destroyed)
+		Name: camel trader (destroyed)
 
 V25:
 	Inherits: ^CivBuilding
@@ -10792,7 +10792,7 @@ V25:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Church
+		Name: church
 	SpawnActorOnDeath:
 		Actor: V25.Husk
 	MapEditorData:
@@ -10803,7 +10803,7 @@ V25.Husk:
 		Footprint: xx xx
 		Dimensions: 2,2
 	Tooltip:
-		Name: Church (Destroyed)
+		Name: church (destroyed)
 	MapEditorData:
 		RequireTilesets: DESERT
 
@@ -10818,7 +10818,7 @@ V26:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Ali's House
+		Name: ali's house
 V26.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10827,7 +10827,7 @@ V26.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Ali's House (Destroyed)
+		Name: ali's house (destroyed)
 
 V27:
 	Inherits: ^CivBuilding
@@ -10836,13 +10836,13 @@ V27:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Trader Ted's
+		Name: trader ted's
 V27.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Trader Ted's (Destroyed)
+		Name: trader ted's (destroyed)
 
 V28:
 	Inherits: ^CivBuilding
@@ -10851,13 +10851,13 @@ V28:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Menelik's House
+		Name: menelik's house
 V28.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Menelik's House (Destroyed)
+		Name: menelik's house (destroyed)
 
 V29:
 	Inherits: ^CivBuilding
@@ -10866,13 +10866,13 @@ V29:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Prestor John's House
+		Name: prestor john's house
 V29.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Prestor John's House (Destroyed)
+		Name: prestor john's house (destroyed)
 
 V30:
 	Inherits: ^CivBuilding
@@ -10885,7 +10885,7 @@ V30:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Village Well
+		Name: village well
 V30.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10894,7 +10894,7 @@ V30.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Village Well (Destroyed)
+		Name: village well (destroyed)
 
 V31:
 	Inherits: ^CivBuilding
@@ -10907,7 +10907,7 @@ V31:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Witch Doctor's Hut
+		Name: witch doctor's hut
 V31.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10916,7 +10916,7 @@ V31.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Witch Doctor's Hut (Destroyed)
+		Name: witch doctor's hut (destroyed)
 
 V32:
 	Inherits: ^CivBuilding
@@ -10929,7 +10929,7 @@ V32:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Rikitikitembo's Hut
+		Name: rikitikitembo's hut
 V32.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10938,7 +10938,7 @@ V32.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Rikitikitembo's Hut (Destroyed)
+		Name: rikitikitembo's hut (destroyed)
 
 V33:
 	Inherits: ^CivBuilding
@@ -10951,7 +10951,7 @@ V33:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Roarke's Hut
+		Name: roarke's hut
 V33.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -10960,7 +10960,7 @@ V33.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Roarke's Hut (Destroyed)
+		Name: roarke's hut (destroyed)
 
 V34:
 	Inherits: ^CivBuilding
@@ -10969,13 +10969,13 @@ V34:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Mubasa's Hut
+		Name: mubasa's hut
 V34.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Mubasa's Hut (Destroyed)
+		Name: mubasa's hut (destroyed)
 
 V35:
 	Inherits: ^CivBuilding
@@ -10984,13 +10984,13 @@ V35:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Aksum's Hut
+		Name: aksum's hut
 V35.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Aksum's Hut (Destroyed)
+		Name: aksum's hut (destroyed)
 
 V36:
 	Inherits: ^CivBuilding
@@ -10999,13 +10999,13 @@ V36:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Mambo's Hut
+		Name: mambo's hut
 V36.Husk:
 	Inherits: ^CivBuildingHusk
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: Mambo's Hut (Destroyed)
+		Name: mambo's hut (destroyed)
 
 V37:
 	Inherits: ^CivBuilding
@@ -11023,7 +11023,7 @@ V37:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: The Studio
+		Name: the studio
 V37.Husk:
 	Inherits: ^CivBuildingHusk
 	Building:
@@ -11032,7 +11032,7 @@ V37.Husk:
 	MapEditorData:
 		RequireTilesets: DESERT
 	Tooltip:
-		Name: The Studio (Destroyed)
+		Name: the studio (destroyed)
 
 #############
 #Sub-faction#
@@ -11096,17 +11096,17 @@ DELPHI:
 	Inherits@armed: ^ArmedCivilian
 	-Wanders:
 	Tooltip:
-		Name: Agent Delphi
+		Name: agent delphi
 
 CHAN:
 	Inherits: ^CivInfantry
 	Tooltip:
-		Name: Dr. Chan
+		Name: DR chan
 
 SCIENTIST:
 	Inherits: ^CivInfantry
 	Tooltip:
-		Name: Scientist
+		Name: scientist
 	RenderSprites:
 		Image: chan
 	Valued:
@@ -11119,7 +11119,7 @@ MOEBIUS:
 	Voiced:
 		VoiceSet: MoebiusVoice
 	Tooltip:
-		Name: Dr. Moebius
+		Name: DR moebius
 
 SPLIT2:
 	Inherits: ^TibTree
@@ -11164,7 +11164,7 @@ SPLITBLUE:
 		MaxRange: 10
 	WithIdleAnimation:
 	Tooltip:
-		Name: Blossom Tree (blue)
+		Name: blossom tree (blue)
 	RadarColorFromTerrain:
 		Terrain: BlueTiberium
 	WithIdleOverlay@lightsb:
@@ -11186,7 +11186,7 @@ SPLITRED:
 		MaxRange: 5
 	WithIdleAnimation:
 	Tooltip:
-		Name: Blossom Tree (Red)
+		Name: blossom tree RED
 	RadarColorFromTerrain:
 		Terrain: RedTiberium
 	WithIdleOverlay@lightsr:

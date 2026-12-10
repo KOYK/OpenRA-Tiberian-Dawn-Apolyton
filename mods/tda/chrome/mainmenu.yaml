@@ -1,7 +1,7 @@
 Container@MENU_BACKGROUND:
 	Width: WINDOW_WIDTH
 	Height: WINDOW_HEIGHT
-	Logic: MainMenuLogic
+	Logic: MainMenuLogic, BitmapFontLogic
 	Children:
 		Background@FMVPLAYER2:
 			Width: WINDOW_WIDTH
@@ -66,37 +66,37 @@ Container@MENU_BACKGROUND:
 							Y: 20
 							Width: 200
 							Height: 30
-							Text: Main Menu
+							Text: main menu
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Contrast: True
 						Button@SINGLEPLAYER_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 60
 							Width: 140
 							Height: 30
-							Text: Singleplayer
+							Text: singleplayer
 							Font: Bold
 						Button@MULTIPLAYER_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 100
 							Width: 140
 							Height: 30
-							Text: Multiplayer
+							Text: multiplayer
 							Font: Bold
 						Button@SETTINGS_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 140
 							Width: 140
 							Height: 30
-							Text: Settings
+							Text: settings
 							Font: Bold
 						Button@EXTRAS_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 180
 							Width: 140
 							Height: 30
-							Text: Extras
+							Text: extras
 							Font: Bold
 						Button@CONTENT_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
@@ -104,13 +104,13 @@ Container@MENU_BACKGROUND:
 							Width: 140
 							Height: 30
 							Font: Bold
-							Text: Manage Content
+							Text: manage content
 						Button@QUIT_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 260
 							Width: 140
 							Height: 30
-							Text: Quit
+							Text: quit
 							Font: Bold
 				Container@SINGLEPLAYER_MENU:
 					Width: PARENT_WIDTH
@@ -122,37 +122,37 @@ Container@MENU_BACKGROUND:
 							Y: 20
 							Width: 200
 							Height: 30
-							Text: Singleplayer
+							Text: singleplayer
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Contrast: True
 						Button@SKIRMISH_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 60
 							Width: 140
 							Height: 30
-							Text: Skirmish
+							Text: skirmish
 							Font: Bold
 						Button@MISSIONS_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 100
 							Width: 140
 							Height: 30
-							Text: Missions
+							Text: missions
 							Font: Bold
 						Button@LOAD_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 140
 							Width: 140
 							Height: 30
-							Text: Load
+							Text: load
 						Button@BACK_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Key: escape
 							Y: 260
 							Width: 140
 							Height: 30
-							Text: Back
+							Text: back
 							Font: Bold
 				Container@EXTRAS_MENU:
 					Width: PARENT_WIDTH
@@ -164,44 +164,44 @@ Container@MENU_BACKGROUND:
 							Y: 20
 							Width: 200
 							Height: 30
-							Text: Extras
+							Text: extras
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Contrast: True
 						Button@REPLAYS_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 60
 							Width: 140
 							Height: 30
-							Text: Replays
+							Text: replays
 							Font: Bold
 						Button@MUSIC_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 100
 							Width: 140
 							Height: 30
-							Text: Music
+							Text: music
 							Font: Bold
 						Button@MAP_EDITOR_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 140
 							Width: 140
 							Height: 30
-							Text: Map Editor
+							Text: map editor
 							Font: Bold
 						Button@ASSETBROWSER_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 180
 							Width: 140
 							Height: 30
-							Text: Asset Browser
+							Text: asset browser
 							Font: Bold
 						Button@CREDITS_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 220
 							Width: 140
 							Height: 30
-							Text: Credits
+							Text: credits
 							Font: Bold
 						Button@BACK_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
@@ -209,7 +209,7 @@ Container@MENU_BACKGROUND:
 							Y: 260
 							Width: 140
 							Height: 30
-							Text: Back
+							Text: back
 							Font: Bold
 				Container@MAP_EDITOR_MENU:
 					Width: PARENT_WIDTH
@@ -221,23 +221,23 @@ Container@MENU_BACKGROUND:
 							Y: 20
 							Width: 200
 							Height: 30
-							Text: Map Editor
+							Text: map editor
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Contrast: True
 						Button@NEW_MAP_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 60
 							Width: 140
 							Height: 30
-							Text: New Map
+							Text: new map
 							Font: Bold
 						Button@LOAD_MAP_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
 							Y: 100
 							Width: 140
 							Height: 30
-							Text: Load Map
+							Text: load map
 							Font: Bold
 						Button@BACK_BUTTON:
 							X: PARENT_WIDTH / 2 - WIDTH / 2
@@ -245,7 +245,7 @@ Container@MENU_BACKGROUND:
 							Y: 260
 							Width: 140
 							Height: 30
-							Text: Back
+							Text: back
 							Font: Bold
 		Container@NEWS_BG:
 			Children:
@@ -254,7 +254,7 @@ Container@MENU_BACKGROUND:
 					Y: 50
 					Width: 400
 					Height: 25
-					Text: Battlefield News
+					Text: battlefield news
 					Font: Bold
 		Container@UPDATE_NOTICE:
 			X: (WINDOW_WIDTH - WIDTH) / 2
@@ -266,14 +266,14 @@ Container@MENU_BACKGROUND:
 					Height: 25
 					Align: Center
 					Shadow: true
-					Text: You are running an outdated version of OpenRA.
+					Text: you are running an outdated version of OPENRA
 				Label@B:
 					Y: 20
 					Width: PARENT_WIDTH
 					Height: 25
 					Align: Center
 					Shadow: true
-					Text: Download the latest version from www.openra.net
+					Text: download the latest version from www.openra.net
 		Container@PERFORMANCE_INFO:
 			Logic: PerfDebugLogic
 			Children:

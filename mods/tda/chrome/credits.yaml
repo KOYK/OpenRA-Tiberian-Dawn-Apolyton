@@ -11,7 +11,7 @@ Container@CREDITS_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Credits
+			Text: credits
 		Background@bg:
 			Width: PARENT_WIDTH
 			Height: 400
@@ -31,7 +31,7 @@ Container@CREDITS_PANEL:
 							X: 150
 							Width: 140
 							Height: 35
-							Text: OpenRA
+							Text: openra
 				ScrollPanel@CREDITS_DISPLAY:
 					X: 15
 					Y: 15
@@ -48,5 +48,5 @@ Container@CREDITS_PANEL:
 			Y: 399
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 			Key: escape

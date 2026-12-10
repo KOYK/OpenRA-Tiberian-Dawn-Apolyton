@@ -8,7 +8,7 @@ Background@KICK_CLIENT_DIALOG:
 			Y: 41
 			Width: PARENT_WIDTH
 			Height: 25
-			Font: Bold
+			Font: BigBold
 			Align: Center
 		Label@TEXTA:
 			Y: 68
@@ -16,7 +16,7 @@ Background@KICK_CLIENT_DIALOG:
 			Height: 25
 			Font: Regular
 			Align: Center
-			Text: You may also apply a temporary ban, preventing
+			Text: you may also apply a temporary ban, preventing
 		Label@TEXTB:
 			Y: 86
 			Width: PARENT_WIDTH
@@ -30,20 +30,20 @@ Background@KICK_CLIENT_DIALOG:
 			Width: 150
 			Height: 20
 			Font: Regular
-			Text: Temporarily Ban
+			Text: temporarily ban
 		Button@OK_BUTTON:
 			X: (PARENT_WIDTH - WIDTH) / 2 + 75
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Kick
+			Text: kick
 			Font: Bold
 		Button@CANCEL_BUTTON:
 			X: (PARENT_WIDTH - WIDTH) / 2 - 75
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Cancel
+			Text: cancel
 			Font: Bold
 
 Background@KICK_SPECTATORS_DIALOG:
@@ -56,9 +56,9 @@ Background@KICK_SPECTATORS_DIALOG:
 			Y: 41
 			Width: PARENT_WIDTH
 			Height: 25
-			Font: Bold
+			Font: BigBold
 			Align: Center
-			Text: Kick Spectators
+			Text: kick spectators
 		Label@TEXT:
 			Y: 86
 			Width: PARENT_WIDTH
@@ -70,14 +70,14 @@ Background@KICK_SPECTATORS_DIALOG:
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Ok
+			Text: ok
 			Font: Bold
 		Button@CANCEL_BUTTON:
 			X: (PARENT_WIDTH - WIDTH) / 2 - 75
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Cancel
+			Text: cancel
 			Font: Bold
 
 Background@FORCE_START_DIALOG:
@@ -89,23 +89,23 @@ Background@FORCE_START_DIALOG:
 			Y: 41
 			Width: PARENT_WIDTH
 			Height: 25
-			Font: Bold
+			Font: BigBold
 			Align: Center
-			Text: Start Game?
+			Text: start game?
 		Label@TEXTA:
 			Y: 68
 			Width: PARENT_WIDTH
 			Height: 25
 			Font: Regular
 			Align: Center
-			Text: One or more players are not yet ready.
+			Text: one or more players are not yet ready.
 		Label@TEXTB:
 			Y: 86
 			Width: PARENT_WIDTH
 			Height: 25
 			Font: Regular
 			Align: Center
-			Text: Are you sure that you want to force start the game?
+			Text: are you sure that you want to force start the game?
 		Container@KICK_WARNING:
 			Width: PARENT_WIDTH
 			Children:
@@ -116,7 +116,7 @@ Background@FORCE_START_DIALOG:
 					Height: 25
 					Font: Bold
 					Align: Center
-					Text: One or more clients are missing the selected
+					Text: one or more clients are missing the selected
 				Label@KICK_WARNING_B:
 					X: 0
 					Y: 124
@@ -130,12 +130,12 @@ Background@FORCE_START_DIALOG:
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Start
+			Text: start
 			Font: Bold
 		Button@CANCEL_BUTTON:
 			X: (PARENT_WIDTH - WIDTH) / 2 - 75
 			Y: 155
 			Width: 120
 			Height: 25
-			Text: Cancel
+			Text: cancel
 			Font: Bold

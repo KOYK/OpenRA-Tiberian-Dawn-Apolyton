@@ -11,7 +11,7 @@ Container@GAMESAVE_BROWSER_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Load game
+			Text: load game
 			Visible: False
 		Label@SAVE_TITLE:
 			Width: PARENT_WIDTH
@@ -19,7 +19,7 @@ Container@GAMESAVE_BROWSER_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Save game
+			Text: save game
 			Visible: False
 		Background@bg:
 			Width: PARENT_WIDTH
@@ -42,7 +42,7 @@ Container@GAMESAVE_BROWSER_PANEL:
 									Width: PARENT_WIDTH
 									Height: PARENT_HEIGHT
 									Align: Center
-									Text: [CREATE NEW FILE]
+									Text: CREATE NEW FILE
 						ScrollItem@GAME_TEMPLATE:
 							Width: PARENT_WIDTH - 27
 							Height: 25
@@ -78,26 +78,26 @@ Container@GAMESAVE_BROWSER_PANEL:
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Back
+					Text: back
 				Button@DELETE_ALL_BUTTON:
 					X: PARENT_WIDTH - 330 - WIDTH
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Delete All
+					Text: delete all
 				Button@DELETE_BUTTON:
 					X: PARENT_WIDTH - 220 - WIDTH
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Delete
+					Text: delete
 					Key: Delete
 				Button@RENAME_BUTTON:
 					X: PARENT_WIDTH - 110 - WIDTH
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Rename
+					Text: rename
 					Key: F2
 				Button@LOAD_BUTTON:
 					Key: return
@@ -105,7 +105,7 @@ Container@GAMESAVE_BROWSER_PANEL:
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Load
+					Text: load
 					Visible: False
 				Button@SAVE_BUTTON:
 					Key: return
@@ -113,6 +113,6 @@ Container@GAMESAVE_BROWSER_PANEL:
 					Y: PARENT_HEIGHT - 1
 					Width: 100
 					Height: 35
-					Text: Save
+					Text: save
 					Visible: False
 		TooltipContainer@GAMESAVE_TOOLTIP_CONTAINER:

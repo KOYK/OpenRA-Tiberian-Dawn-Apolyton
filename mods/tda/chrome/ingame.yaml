@@ -130,7 +130,7 @@ Container@OBSERVER_WIDGETS:
 					Width: PARENT_WIDTH - 30
 					Height: 25
 					Align: Right
-					Text: Audio Muted
+					Text: audio muted
 					Contrast: true
 		LogicKeyListener@OBSERVER_KEY_LISTENER:
 		MenuButton@OPTIONS_BUTTON:
@@ -139,7 +139,7 @@ Container@OBSERVER_WIDGETS:
 			Y: 5
 			Width: 30
 			Height: 25
-			TooltipText: Menu
+			TooltipText: menu
 			TooltipContainer: TOOLTIP_CONTAINER
 			DisableWorldSounds: true
 			Children:
@@ -181,7 +181,7 @@ Container@OBSERVER_WIDGETS:
 					Width: 26
 					Height: 26
 					Key: Pause
-					TooltipText: Pause
+					TooltipText: pause
 					TooltipContainer: TOOLTIP_CONTAINER
 					IgnoreChildMouseOver: true
 					Children:
@@ -198,7 +198,7 @@ Container@OBSERVER_WIDGETS:
 					Width: 26
 					Height: 26
 					Key: Pause
-					TooltipText: Play
+					TooltipText: play
 					TooltipContainer: TOOLTIP_CONTAINER
 					IgnoreChildMouseOver: true
 					Children:
@@ -215,10 +215,10 @@ Container@OBSERVER_WIDGETS:
 					Width: 36
 					Height: 20
 					Key: ReplaySpeedSlow
-					TooltipText: Slow speed
+					TooltipText: slow speed
 					TooltipContainer: TOOLTIP_CONTAINER
 					VisualHeight: 0
-					Text: 50%
+					Text: 
 					Font: TinyBold
 				Button@BUTTON_REGULAR:
 					X: 57 + 48
@@ -226,10 +226,10 @@ Container@OBSERVER_WIDGETS:
 					Width: 38
 					Height: 20
 					Key: ReplaySpeedRegular
-					TooltipText: Regular speed
+					TooltipText: regular speed
 					TooltipContainer: TOOLTIP_CONTAINER
 					VisualHeight: 0
-					Text: 100%
+					Text: 
 					Font: TinyBold
 				Button@BUTTON_FAST:
 					X: 57 + 48 * 2
@@ -237,10 +237,10 @@ Container@OBSERVER_WIDGETS:
 					Width: 38
 					Height: 20
 					Key: ReplaySpeedFast
-					TooltipText: Fast speed
+					TooltipText: fast speed
 					TooltipContainer: TOOLTIP_CONTAINER
 					VisualHeight: 0
-					Text: 200%
+					Text: 
 					Font: TinyBold
 				Button@BUTTON_MAXIMUM:
 					X: 57 + 48 * 3
@@ -248,7 +248,7 @@ Container@OBSERVER_WIDGETS:
 					Width: 38
 					Height: 20
 					Key: ReplaySpeedMax
-					TooltipText: Maximum speed
+					TooltipText: maximum speed
 					TooltipContainer: TOOLTIP_CONTAINER
 					VisualHeight: 0
 					Text: MAX
@@ -334,7 +334,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Align: Left
 									Shadow: True
 								Label@CASH_HEADER:
@@ -343,7 +343,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Cash
+									Text: cash
 									Align: Right
 									Shadow: True
 								Label@POWER_HEADER:
@@ -352,7 +352,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Power
+									Text: power
 									Align: Center
 									Shadow: True
 								Label@KILLS_HEADER:
@@ -361,7 +361,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 40
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Kills
+									Text: kills
 									Align: Right
 									Shadow: True
 								Label@DEATHS_HEADER:
@@ -370,7 +370,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 60
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Deaths
+									Text: deaths
 									Align: Right
 									Shadow: True
 								Label@ASSETS_DESTROYED_HEADER:
@@ -379,7 +379,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Destroyed
+									Text: destroyed
 									Align: Right
 									Shadow: True
 								Label@ASSETS_LOST_HEADER:
@@ -388,7 +388,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Lost
+									Text: lost
 									Align: Right
 									Shadow: True
 								Label@EXPERIENCE_HEADER:
@@ -397,7 +397,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 60
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Score
+									Text: score
 									Align: Right
 									Shadow: True
 								Label@ACTIONS_MIN_HEADER:
@@ -433,14 +433,14 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Shadow: True
 								Label@CASH_HEADER:
 									X: 160
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Cash
+									Text: cash
 									Align: Right
 									Shadow: True
 								Label@INCOME_HEADER:
@@ -448,7 +448,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Income
+									Text: income
 									Align: Right
 									Shadow: True
 								Label@ASSETS_HEADER:
@@ -456,7 +456,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Assets
+									Text: assets
 									Align: Right
 									Shadow: True
 								Label@EARNED_HEADER:
@@ -464,7 +464,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Earned
+									Text: earned
 									Align: Right
 									Shadow: True
 								Label@SPENT_HEADER:
@@ -472,7 +472,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Spent
+									Text: spent
 									Align: Right
 									Shadow: True
 								Label@HARVESTERS_HEADER:
@@ -480,7 +480,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Harvesters
+									Text: harvesters
 									Align: Right
 									Shadow: True
 								Label@DERRICKS_HEADER:
@@ -488,7 +488,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 75
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Oil Derricks
+									Text: oil derricks
 									Align: Right
 									Shadow: True
 						Container@PRODUCTION_STATS_HEADERS:
@@ -516,7 +516,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Align: Left
 									Shadow: True
 								Label@PRODUCTION_HEADER:
@@ -525,7 +525,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 100
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Production
+									Text: production
 									Shadow: True
 						Container@SUPPORT_POWERS_HEADERS:
 							X: 0
@@ -552,7 +552,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Align: Left
 									Shadow: True
 								Label@SUPPORT_POWERS_HEADER:
@@ -561,7 +561,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 100
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Support Powers
+									Text: support powers
 									Shadow: True
 						Container@ARMY_HEADERS:
 							X: 0
@@ -588,7 +588,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Align: Left
 									Shadow: True
 								Label@ARMY_HEADER:
@@ -597,7 +597,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 100
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Army
+									Text: army
 									Shadow: True
 						Container@COMBAT_STATS_HEADERS:
 							X: 0
@@ -624,7 +624,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 120
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Player
+									Text: player
 									Align: Left
 									Shadow: True
 								Label@ASSETS_DESTROYED_HEADER:
@@ -633,7 +633,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 75
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Destroyed
+									Text: destroyed
 									Align: Right
 									Shadow: True
 								Label@ASSETS_LOST_HEADER:
@@ -642,7 +642,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 75
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Lost
+									Text: lost
 									Align: Right
 									Shadow: True
 								Label@UNITS_KILLED_HEADER:
@@ -651,7 +651,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 90
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Units Killed
+									Text: units killed
 									Align: Right
 									Shadow: True
 								Label@UNITS_DEAD_HEADER:
@@ -660,7 +660,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 80
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Units Lost
+									Text: units lost
 									Align: Right
 									Shadow: True
 								Label@BUILDINGS_KILLED_HEADER:
@@ -669,7 +669,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 85
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Bldg Killed
+									Text: bldg killed
 									Align: Right
 									Shadow: True
 								Label@BUILDINGS_DEAD_HEADER:
@@ -678,7 +678,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 75
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Bldg Lost
+									Text: bldg lost
 									Align: Right
 									Shadow: True
 								Label@ARMY_VALUE_HEADER:
@@ -687,7 +687,7 @@ Container@OBSERVER_WIDGETS:
 									Width: 85
 									Height: PARENT_HEIGHT
 									Font: Bold
-									Text: Army Value
+									Text: army value
 									Align: Right
 									Shadow: True
 				ScrollPanel@PLAYER_STATS_PANEL:
@@ -1191,8 +1191,8 @@ Container@PLAYER_WIDGETS:
 					X: 1
 					Y: 1
 					TooltipContainer: TOOLTIP_CONTAINER
-					ReadyText: Ready
-					HoldText: On Hold
+					ReadyText: ready
+					HoldText: on hold
 					HotkeyPrefix: SupportPower
 					HotkeyCount: 6
 		SupportPowerTimer@SUPPORT_POWER_TIMER:
@@ -1217,7 +1217,7 @@ Container@PLAYER_WIDGETS:
 					Background: command-button
 					Key: AttackMove
 					DisableKeySound: true
-					TooltipText: Attack Move
+					TooltipText: attack move
 					TooltipDesc: button-command-bar-attack-move.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
@@ -1234,7 +1234,7 @@ Container@PLAYER_WIDGETS:
 					Height: 34
 					Background: command-button
 					DisableKeySound: true
-					TooltipText: Force Move
+					TooltipText: force move
 					TooltipDesc: button-command-bar-force-move.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
@@ -1251,7 +1251,7 @@ Container@PLAYER_WIDGETS:
 					Height: 34
 					Background: command-button
 					DisableKeySound: true
-					TooltipText: Force Attack
+					TooltipText: force attack
 					TooltipDesc: button-command-bar-force-attack.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
@@ -1269,7 +1269,7 @@ Container@PLAYER_WIDGETS:
 					Background: command-button
 					Key: Guard
 					DisableKeySound: true
-					TooltipText: Guard
+					TooltipText: guard
 					TooltipDesc: button-command-bar-guard.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1287,7 +1287,7 @@ Container@PLAYER_WIDGETS:
 					Key: Deploy
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Deploy
+					TooltipText: deploy
 					TooltipDesc: button-command-bar-deploy.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1305,7 +1305,7 @@ Container@PLAYER_WIDGETS:
 					Key: Scatter
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Scatter
+					TooltipText: scatter
 					TooltipDesc: button-command-bar-scatter.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1323,7 +1323,7 @@ Container@PLAYER_WIDGETS:
 					Key: Stop
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Stop
+					TooltipText: stop
 					TooltipDesc: button-command-bar-stop.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1339,7 +1339,7 @@ Container@PLAYER_WIDGETS:
 					Height: 34
 					Background: command-button
 					DisableKeySound: true
-					TooltipText: Waypoint Mode
+					TooltipText: waypoint mode
 					TooltipDesc: button-command-bar-queue-orders.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					TooltipTemplate: BUTTON_WITH_DESC_HIGHLIGHT_TOOLTIP
@@ -1366,7 +1366,7 @@ Container@PLAYER_WIDGETS:
 					Key: StanceAttackAnything
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Attack Anything Stance
+					TooltipText: attack anything stance
 					TooltipDesc: button-stance-bar-attackanything.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1384,7 +1384,7 @@ Container@PLAYER_WIDGETS:
 					Key: StanceDefend
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Defend Stance
+					TooltipText: defend stance
 					TooltipDesc: button-stance-bar-defend.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1402,7 +1402,7 @@ Container@PLAYER_WIDGETS:
 					Key: StanceReturnFire
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Return Fire Stance
+					TooltipText: return fire stance
 					TooltipDesc: button-stance-bar-returnfire.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1420,7 +1420,7 @@ Container@PLAYER_WIDGETS:
 					Key: StanceHoldFire
 					DisableKeyRepeat: true
 					DisableKeySound: true
-					TooltipText: Hold Fire Stance
+					TooltipText: hold fire stance
 					TooltipDesc: button-stance-bar-holdfire.tooltipdesc
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
@@ -1447,7 +1447,7 @@ Container@PLAYER_WIDGETS:
 					Width: PARENT_WIDTH - 30
 					Height: 25
 					Align: Right
-					Text: Audio Muted
+					Text: audio muted
 					Contrast: true
 		Background@SIDEBAR_BACKGROUND:
 			Logic: MenuButtonsChromeLogic
@@ -1486,7 +1486,7 @@ Container@PLAYER_WIDGETS:
 					Height: 15
 					Background: menu-button
 					Key: escape
-					TooltipText: Menu
+					TooltipText: menu
 					TooltipContainer: TOOLTIP_CONTAINER
 					DisableWorldSounds: true
 				Button@REPAIR_BUTTON:
@@ -1497,7 +1497,7 @@ Container@PLAYER_WIDGETS:
 					Height: 48
 					Font: Bold
 					Key: Repair
-					TooltipText: Repair
+					TooltipText: repair
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -1512,7 +1512,7 @@ Container@PLAYER_WIDGETS:
 					Height: 48
 					Font: Bold
 					Key: Sell
-					TooltipText: Sell
+					TooltipText: sell
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -1526,7 +1526,7 @@ Container@PLAYER_WIDGETS:
 					Width: 64
 					Height: 48
 					Key: PowerDown
-					TooltipText: Power Down
+					TooltipText: power down
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -1541,7 +1541,7 @@ Container@PLAYER_WIDGETS:
 					Height: 48
 					Font: Bold
 					Key: PlaceBeacon
-					TooltipText: Place Signal Flare
+					TooltipText: place signal flare
 					TooltipContainer: TOOLTIP_CONTAINER
 					Children:
 						Image@ICON:
@@ -1557,7 +1557,7 @@ Container@PLAYER_WIDGETS:
 							Y: 363
 							Width: 64
 							Height: 48
-							TooltipText: Buildings
+							TooltipText: buildings
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Building
 							Key: ProductionTypeBuilding
@@ -1571,7 +1571,7 @@ Container@PLAYER_WIDGETS:
 							Y: 411
 							Width: 64
 							Height: 48
-							TooltipText: Support
+							TooltipText: support
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Defence
 							Key: ProductionTypeDefense
@@ -1585,7 +1585,7 @@ Container@PLAYER_WIDGETS:
 							Y: 459
 							Width: 64
 							Height: 48
-							TooltipText: Infantry
+							TooltipText: infantry
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Infantry
 							Key: ProductionTypeInfantry
@@ -1599,7 +1599,7 @@ Container@PLAYER_WIDGETS:
 							Y: 507
 							Width: 64
 							Height: 48
-							TooltipText: Vehicles
+							TooltipText: vehicles
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Vehicle
 							Key: ProductionTypeVehicle
@@ -1613,7 +1613,7 @@ Container@PLAYER_WIDGETS:
 							Y: 555
 							Width: 64
 							Height: 48
-							TooltipText: Aircraft
+							TooltipText: aircraft
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Aircraft
 							Key: ProductionTypeAircraft
@@ -1627,7 +1627,7 @@ Container@PLAYER_WIDGETS:
 							Y: 603
 							Width: 64
 							Height: 48
-							TooltipText: Naval
+							TooltipText: naval
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Ship
 							Key: ProductionTypeNaval
@@ -1641,7 +1641,7 @@ Container@PLAYER_WIDGETS:
 							Y: 651
 							Width: 64
 							Height: 48
-							TooltipText: Research
+							TooltipText: research
 							TooltipContainer: TOOLTIP_CONTAINER
 							ProductionGroup: Research
 							Key: ProductionTypeUpgrade
@@ -1724,8 +1724,8 @@ Container@PLAYER_WIDGETS:
 			X: WINDOW_WIDTH - 213
 			Y: 364
 			TooltipContainer: TOOLTIP_CONTAINER
-			ReadyText: Ready
-			HoldText: On Hold
+			ReadyText: ready
+			HoldText: on hold
 			HotkeyPrefix: Production
 			HotkeyCount: 24
 		ProductionTabs@PRODUCTION_TABS:
@@ -1765,7 +1765,7 @@ Container@PLAYER_WIDGETS:
 							Width: PARENT_WIDTH
 							Height: 25
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Text: label-diplomacy-title
 						ScrollPanel@PLAYER_LIST:
 							X: 15

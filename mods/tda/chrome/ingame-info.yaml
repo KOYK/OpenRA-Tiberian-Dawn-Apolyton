@@ -9,7 +9,7 @@ Container@GAME_INFO_PANEL:
 		Label@TITLE:
 			Width: PARENT_WIDTH
 			Y: 0 - 17
-			Text: Game Information
+			Text: game information
 			Align: Center
 			Font: BigBold
 			Contrast: true
@@ -17,7 +17,7 @@ Container@GAME_INFO_PANEL:
 			Visible: false
 			Width: PARENT_WIDTH
 			Y: 18
-			Text: Game Information
+			Text: game information
 			Align: Center
 			Font: BigBold
 			Contrast: true

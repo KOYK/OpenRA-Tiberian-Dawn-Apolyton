@@ -12,7 +12,7 @@ Container@MUSIC_PANEL:
 			Font: BigBold
 			Contrast: true
 			Align: Center
-			Text: Music Player
+			Text: music player
 		Background@bg:
 			Width: 360
 			Height: 400
@@ -51,14 +51,14 @@ Container@MUSIC_PANEL:
 						Label@TITLE:
 							Width: 100
 							Height: 25
-							Text: Track
+							Text: track
 							Align: Center
-							Font: Bold
+							Font: BigBold
 						Label@TYPE:
 							X: PARENT_WIDTH - 85
 							Height: 25
 							Width: 50
-							Text: Length
+							Text: length
 							Align: Right
 							Font: Bold
 				Container@BUTTONS:
@@ -149,14 +149,14 @@ Container@MUSIC_PANEL:
 					Width: 85
 					Height: 20
 					Font: Regular
-					Text: Shuffle
+					Text: shuffle
 				Checkbox@REPEAT:
 					X: PARENT_WIDTH - 15 - WIDTH
 					Y: 320
 					Width: 70
 					Height: 20
 					Font: Regular
-					Text: Loop
+					Text: loop
 				Container@NO_MUSIC_LABEL:
 					X: 15
 					Y: 121
@@ -167,28 +167,28 @@ Container@MUSIC_PANEL:
 						Label@TITLE:
 							Width: PARENT_WIDTH - 24
 							Height: 25
-							Font: Bold
+							Font: BigBold
 							Align: Center
-							Text: Music Not Installed
+							Text: music not installed
 						Label@DESCA:
 							Y: 20
 							Width: PARENT_WIDTH - 24
 							Height: 25
 							Align: Center
-							Text: The game music can be installed
+							Text: the game music can be installed
 						Label@DESCB:
 							Y: 40
 							Width: PARENT_WIDTH - 24
 							Height: 25
 							Align: Center
-							Text: from the "Manage Content" menu.
+							Text: from the "manage content" menu.
 		Button@BACK_BUTTON:
 			Key: escape
 			X: 0
 			Y: 399
 			Width: 140
 			Height: 35
-			Text: Back
+			Text: back
 		Label@MUTE_LABEL:
 			X: 100
 			Y: 339

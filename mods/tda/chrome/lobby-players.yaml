@@ -11,49 +11,49 @@ Container@LOBBY_PLAYER_BIN:
 				Label@NAME:
 					Width: 160
 					Height: 25
-					Text: Player
+					Text: player
 					Align: Center
 					Font: Bold
 				Label@COLOR:
 					X: 165
 					Width: 60
 					Height: 25
-					Text: Color
+					Text: color
 					Align: Center
 					Font: Bold
 				Label@FACTION:
 					X: 230
 					Width: 120
 					Height: 25
-					Text: Faction
+					Text: faction
 					Align: Center
 					Font: Bold
 				Label@TEAM:
 					X: 355
 					Width: 45
 					Height: 25
-					Text: Team
+					Text: team
 					Align: Center
 					Font: Bold
 				Label@HANDICAP:
 					X: 405
 					Width: 65
 					Height: 25
-					Text: Handicap
+					Text: handicap
 					Align: Center
 					Font: Bold
 				Label@SPAWN:
 					X: 475
 					Width: 45
 					Height: 25
-					Text: Spawn
+					Text: spawn
 					Align: Left
 					Font: Bold
 				Label@STATUS:
 					X: 527
 					Width: 20
 					Height: 25
-					Text: Ready
+					Text: ready
 					Align: Left
 					Font: Bold
 		ScrollPanel@LOBBY_PLAYERS:
@@ -89,7 +89,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 15
 							Width: 190
 							Height: 25
-							Text: Name
+							Text: name
 							LeftMargin: 24
 							MaxLength: 16
 							Visible: false
@@ -110,7 +110,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 15
 							Width: 145
 							Height: 25
-							Text: Name
+							Text: name
 							Font: Regular
 							Visible: false
 						DropDownButton@COLOR:
@@ -143,7 +143,7 @@ Container@LOBBY_PLAYER_BIN:
 									X: 40
 									Width: 60
 									Height: 25
-									Text: Faction
+									Text: faction
 						DropDownButton@TEAM_DROPDOWN:
 							X: 355
 							Width: 45
@@ -254,7 +254,7 @@ Container@LOBBY_PLAYER_BIN:
 									X: 40
 									Width: 60
 									Height: 25
-									Text: Faction
+									Text: faction
 						Label@TEAM:
 							X: 355
 							Width: 45
@@ -307,7 +307,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 15
 							Width: 190
 							Height: 25
-							Text: Name
+							Text: name
 							Font: Regular
 							Visible: false
 						Label@NAME:
@@ -319,7 +319,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 210
 							Width: 338
 							Height: 25
-							Text: Play in this slot
+							Text: play in this slot
 							Font: Regular
 				Container@TEMPLATE_EDITABLE_SPECTATOR:
 					X: 5
@@ -348,7 +348,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 15
 							Width: 190
 							Height: 25
-							Text: Name
+							Text: name
 							LeftMargin: 24
 							MaxLength: 16
 							Children:
@@ -368,7 +368,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 210
 							Width: 341
 							Height: 25
-							Text: Spectator
+							Text: spectator
 							Align: Center
 							Font: Bold
 						Image@STATUS_IMAGE:
@@ -449,7 +449,7 @@ Container@LOBBY_PLAYER_BIN:
 							X: 210
 							Width: 341
 							Height: 25
-							Text: Spectator
+							Text: spectator
 							Align: Center
 							Font: Bold
 						Image@STATUS_IMAGE:
@@ -471,10 +471,10 @@ Container@LOBBY_PLAYER_BIN:
 							Width: 190
 							Height: 20
 							Font: Regular
-							Text: Allow Spectators?
+							Text: allow spectators?
 						Button@SPECTATE:
 							X: 210
 							Width: 338
 							Height: 25
-							Text: Spectate
+							Text: spectate
 							Font: Regular

@@ -6,7 +6,7 @@ Container@NEW_MAP_BG:
 	Height: 125
 	Children:
 		Label@TITLE:
-			Text: New Map
+			Text: new map
 			Width: PARENT_WIDTH
 			Y: 0 - 22
 			Font: BigBold
@@ -23,7 +23,7 @@ Container@NEW_MAP_BG:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Tileset:
+					Text: tileset:
 				DropDownButton@TILESET:
 					X: 125
 					Y: 15
@@ -35,14 +35,14 @@ Container@NEW_MAP_BG:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Width:
+					Text: width:
 				TextField@WIDTH:
 					X: 125
 					Y: 50
 					Width: 50
 					MaxLength: 3
 					Height: 25
-					Text: 128
+					Text: 
 					Type: Integer
 				Label@HEIGHT_LABEL:
 					X: 135
@@ -50,20 +50,20 @@ Container@NEW_MAP_BG:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Height:
+					Text: height:
 				TextField@HEIGHT:
 					X: 235
 					Y: 50
 					Width: 50
 					MaxLength: 3
 					Height: 25
-					Text: 128
+					Text: 
 					Type: Integer
 		Button@CANCEL_BUTTON:
 			Y: 89
 			Width: 140
 			Height: 35
-			Text: Cancel
+			Text: cancel
 			Font: Bold
 			Key: escape
 		Button@CREATE_BUTTON:
@@ -71,7 +71,7 @@ Container@NEW_MAP_BG:
 			Y: 89
 			Width: 140
 			Height: 35
-			Text: Create
+			Text: create
 			Font: Bold
 			Key: return
 
@@ -83,7 +83,7 @@ Container@SAVE_MAP_PANEL:
 	Height: 229
 	Children:
 		Label@LABEL_TITLE:
-			Text: Save Map
+			Text: save map
 			Width: PARENT_WIDTH
 			Y: 0 - 22
 			Font: BigBold
@@ -100,7 +100,7 @@ Container@SAVE_MAP_PANEL:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Title:
+					Text: title:
 				TextField@TITLE:
 					X: 110
 					Y: 15
@@ -113,7 +113,7 @@ Container@SAVE_MAP_PANEL:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Author:
+					Text: author:
 				TextField@AUTHOR:
 					X: 110
 					Y: 50
@@ -126,13 +126,13 @@ Container@SAVE_MAP_PANEL:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Visibility:
+					Text: visibility:
 				DropDownButton@VISIBILITY_DROPDOWN:
 					X: 110
 					Y: 85
 					Width: 220
 					Height: 25
-					Text: Map Visibility
+					Text: map visibility
 					Font: Regular
 				Label@DIRECTORY_LABEL:
 					X: 10
@@ -140,7 +140,7 @@ Container@SAVE_MAP_PANEL:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Directory:
+					Text: directory:
 				DropDownButton@DIRECTORY_DROPDOWN:
 					X: 110
 					Y: 120
@@ -153,7 +153,7 @@ Container@SAVE_MAP_PANEL:
 					Width: 95
 					Height: 25
 					Align: Right
-					Text: Filename:
+					Text: filename:
 				TextField@FILENAME:
 					X: 110
 					Y: 155
@@ -170,7 +170,7 @@ Container@SAVE_MAP_PANEL:
 			Y: PARENT_HEIGHT - 35
 			Width: 140
 			Height: 35
-			Text: Cancel
+			Text: cancel
 			Font: Bold
 			Key: escape
 		Button@SAVE_BUTTON:
@@ -178,7 +178,7 @@ Container@SAVE_MAP_PANEL:
 			Y: PARENT_HEIGHT - 35
 			Width: 140
 			Height: 35
-			Text: Save
+			Text: save
 			Font: Bold
 
 ScrollPanel@MAP_SAVE_VISIBILITY_PANEL:
@@ -307,13 +307,13 @@ Container@EDITOR_WORLD_ROOT:
 									X: 4
 									Width: 75
 									Height: 25
-									Text: Delete
+									Text: delete
 									Font: Bold
 								Button@CANCEL_BUTTON:
 									X: 110
 									Width: 75
 									Height: 25
-									Text: Cancel
+									Text: cancel
 									Font: Bold
 								Button@OK_BUTTON:
 									X: 190
@@ -357,7 +357,7 @@ Container@EDITOR_WORLD_ROOT:
 			Y: 5
 			Width: 30
 			Height: 25
-			TooltipText: Menu
+			TooltipText: menu
 			TooltipContainer: TOOLTIP_CONTAINER
 			Children:
 				Image:
@@ -386,14 +386,14 @@ Container@EDITOR_WORLD_ROOT:
 									Y: 1
 									Width: PARENT_WIDTH - 5
 									Height: 25
-									Text: Search:
+									Text: search:
 									Align: Right
 									Font: TinyBold
 								Label@CATEGORIES_LABEL:
 									Y: 25
 									Width: PARENT_WIDTH - 5
 									Height: 25
-									Text: Filter:
+									Text: filter:
 									Align: Right
 									Font: TinyBold
 						TextField@SEARCH_TEXTFIELD:
@@ -469,21 +469,21 @@ Container@EDITOR_WORLD_ROOT:
 									Y: 1
 									Width: PARENT_WIDTH - 5
 									Height: 25
-									Text: Search:
+									Text: search:
 									Align: Right
 									Font: TinyBold
 								Label@CATEGORIES_LABEL:
 									Y: 25
 									Width: PARENT_WIDTH - 5
 									Height: 25
-									Text: Filter:
+									Text: filter:
 									Align: Right
 									Font: TinyBold
 								Label@OWNERS_LABEL:
 									Y: 49
 									Width: PARENT_WIDTH - 5
 									Height: 25
-									Text: Owner:
+									Text: owner:
 									Align: Right
 									Font: TinyBold
 						TextField@SEARCH_TEXTFIELD:
@@ -570,7 +570,7 @@ Container@EDITOR_WORLD_ROOT:
 							Width: PARENT_WIDTH
 							Height: 24
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Text: label-area-selection
 						Label@AREA_FILTERS_LABEL:
 							X: 7
@@ -603,7 +603,7 @@ Container@EDITOR_WORLD_ROOT:
 							Width: PARENT_WIDTH
 							Height: 24
 							Align: Center
-							Font: Bold
+							Font: BigBold
 							Text: label-area-info
 						Label@DIAGONAL_LABEL:
 							X: 7
@@ -1006,51 +1006,51 @@ Container@EDITOR_WORLD_ROOT:
 			Y: 5
 			Height: 25
 			Width: 100
-			Text: Undo
+			Text: undo
 			Font: Bold
 			Key: z ctrl
 			TooltipTemplate: BUTTON_TOOLTIP
-			TooltipText: Undo last step
+			TooltipText: undo last step
 			TooltipContainer: TOOLTIP_CONTAINER
 		Button@REDO_BUTTON:
 			X: WINDOW_WIDTH - 800
 			Y: 5
 			Height: 25
 			Width: 100
-			Text: Redo
+			Text: redo
 			Font: Bold
 			Key: y ctrl
 			TooltipTemplate: BUTTON_TOOLTIP
-			TooltipText: Redo last step
+			TooltipText: redo last step
 			TooltipContainer: TOOLTIP_CONTAINER
 		DropDownButton@OVERLAY_BUTTON:
 			X: WINDOW_WIDTH - 690
 			Y: 5
 			Width: 100
 			Height: 25
-			Text: Overlays
+			Text: overlays
 			Font: Bold
 		Button@COPY_BUTTON:
 			X: WINDOW_WIDTH - 580
 			Y: 5
 			Width: 96
 			Height: 25
-			Text: Copy
+			Text: copy
 			Font: Bold
 			Key: EditorCopy
 			TooltipTemplate: BUTTON_TOOLTIP
-			TooltipText: Copy the selected area
+			TooltipText: copy the selected area
 			TooltipContainer: TOOLTIP_CONTAINER
 		Button@PASTE_BUTTON:
 			X: WINDOW_WIDTH - 475
 			Y: 5
 			Width: 96
 			Height: 25
-			Text: Paste
+			Text: paste
 			Font: Bold
 			Key: EditorPaste
 			TooltipTemplate: BUTTON_TOOLTIP
-			TooltipText: Paste the copied area
+			TooltipText: paste the copied area
 			TooltipContainer: TOOLTIP_CONTAINER
 		Label@COORDINATE_LABEL:
 			X: 10
@@ -1081,13 +1081,13 @@ ScrollPanel@CATEGORY_FILTER_PANEL:
 					Y: 0 - 5
 					Width: 88
 					Height: 25
-					Text: All
+					Text: all
 				Button@SELECT_NONE:
 					X: 10 + 88 + 10
 					Y: 0 - 5
 					Width: 88
 					Height: 25
-					Text: None
+					Text: none
 		Checkbox@CATEGORY_TEMPLATE:
 			X: 5
 			Width: PARENT_WIDTH - 29
