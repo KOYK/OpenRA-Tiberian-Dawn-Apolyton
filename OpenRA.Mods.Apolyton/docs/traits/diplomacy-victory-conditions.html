@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiplomacyVictoryConditions - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li><a href="../traits/diplomacy.html">Diplomacy</a></li><li class="current"><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#win-rule">Win rule</a></li><li><a href="#keys">Keys</a></li><li><a href="#notes">Notes</a></li><li><a href="#examples">Examples</a></li></ul></div>
+<main><div class="pager"><a href="../traits/diplomacy.html">&laquo; Diplomacy</a> <span></span> <a href="../traits/alliance-bot-module.html">AllianceBotModule &raquo;</a></div><h1 id="diplomacyvictoryconditions">DiplomacyVictoryConditions<a class="anchor" href="#diplomacyvictoryconditions">&para;</a></h1>
+<p>Replaces the engine's <code>ConquestVictoryConditions</code> on the <code>Player</code> actor. The engine version builds its list of opponents once, on the first tick, so an alliance formed during the game never counted and no team victory happened. This trait reads the relationships every tick. Everything else (objective, notifications, loss when no required units, time limit result) is copied from the engine trait.</p>
+<pre><code>Player:
+  DiplomacyVictoryConditions:</code></pre>
+<h2 id="win-rule">Win rule<a class="anchor" href="#win-rule">&para;</a></h2>
+<p>A player wins when all of these are true:</p>
+<ol><li>Every player who is not an ally and not non-combatant has lost.</li><li>There was at least one such opponent.</li><li>Every living ally of the player, and the player, has ticked <strong>Allied victory</strong> (see <a href="diplomacy.html#allied-victory">Diplomacy</a>). If any living ally has it unticked, nobody wins yet and the allies have to break the alliance and fight on.</li></ol>
+<p>Allies who have already lost do not count. Every player checks this for themselves, so allies win in the same tick.</p>
+<h2 id="keys">Keys<a class="anchor" href="#keys">&para;</a></h2>
+<p class="key"><code>[Player]►DiplomacyVictoryConditions.Objective:</code> <em>(text, default <code>Destroy all opposition!</code>)</em></p>
+<p class="key"><code>[Player]►DiplomacyVictoryConditions.NotificationDelay:</code> <em>(integer, milliseconds, default <code>1500</code>)</em></p>
+<div class="desc">Delay before the win or loss message and sound.</div>
+<p class="key"><code>[Player]►DiplomacyVictoryConditions.SuppressNotifications:</code> <em>(boolean, default <code>false</code>)</em></p>
+<h2 id="notes">Notes<a class="anchor" href="#notes">&para;</a></h2>
+<ul><li>Needs <code>MissionObjectives</code> on the same actor.</li><li>Campaign and coop rule files remove it with <code>-DiplomacyVictoryConditions:</code> (<code>rules/singleplayer-coop/</code>), exactly like the engine trait was removed before.</li><li>The time limit result still uses the lobby team numbers, as in the engine.</li><li>With the lobby option Alliances off, nobody can change Allied victory, so it stays ticked and the rule is the engine rule.</li></ul>
+<h2 id="examples">Examples<a class="anchor" href="#examples">&para;</a></h2>
+<p>Normal use in <code>mods/tda/rules.yaml</code>, replacing the engine trait on the <code>Player</code> actor (needs <code>MissionObjectives</code> next to it):</p>
+<pre><code>Player:
+  MissionObjectives:
+  DiplomacyVictoryConditions:</code></pre>
+<p>Campaign and coop maps use scripted objectives, so their rule files remove it:</p>
+<pre><code>Player:
+  -DiplomacyVictoryConditions:</code></pre>
+<p>Different objective text and no win or loss message:</p>
+<pre><code>Player:
+  DiplomacyVictoryConditions:
+    Objective: Defeat the other team!
+    SuppressNotifications: true</code></pre>
+<h3 id="walkthrough">Walkthrough<a class="anchor" href="#walkthrough">&para;</a></h3>
+<p>Players A, B and C. A and B formed an alliance in the game, C is the enemy.</p>
+<table><thead><tr><th>What happens</th><th>Result</th></tr></thead><tbody><tr><td>C loses all units. A and B both have <strong>Allied victory</strong> ticked.</td><td>A and B win in the same tick.</td></tr><tr><td>C loses all units. B has <strong>Allied victory</strong> unticked.</td><td>Nobody wins. B has to break the alliance with A, then A and B fight each other.</td></tr><tr><td>B already lost earlier, C loses.</td><td>Only A is checked. If A has the box ticked, A wins.</td></tr><tr><td>A and B are permanent allies, B has the box unticked.</td><td>Nobody wins. A permanent alliance cannot be broken, so B has to tick the box again.</td></tr></tbody></table><div class="pager bottom"><a href="../traits/diplomacy.html">&laquo; Diplomacy</a> <span></span> <a href="../traits/alliance-bot-module.html">AllianceBotModule &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>

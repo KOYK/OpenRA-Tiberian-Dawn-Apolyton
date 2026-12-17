@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RelationshipSelectionDecorations - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li><a href="../traits/diplomacy.html">Diplomacy</a></li><li><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li class="current"><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#keys">Keys</a></li><li><a href="#examples">Examples</a></li></ul></div>
+<main><div class="pager"><a href="../traits/alliance-bot-module.html">&laquo; AllianceBotModule</a> <span></span> <a href="../widgets/diplomacy-logic.html">DiplomacyLogic &raquo;</a></div><h1 id="relationshipselectiondecorations">RelationshipSelectionDecorations<a class="anchor" href="#relationshipselectiondecorations">&para;</a></h1>
+<p>Same as the engine's <code>SelectionDecorations</code>, but the selection box color depends on who owns the selected actor, as seen by the viewing player (the render player, or the local player). Replaces <code>SelectionDecorations</code> on the actors in <code>rules.yaml</code>. All keys of <code>SelectionDecorations</code> still work.</p>
+<pre><code>MCV:
+  RelationshipSelectionDecorations:
+    AllySelectionBoxColor: 0, 0, 255</code></pre>
+<h2 id="keys">Keys<a class="anchor" href="#keys">&para;</a></h2>
+<p class="key"><code>[Actor]►RelationshipSelectionDecorations.OwnSelectionBoxColor:</code> <em>(color, default <code>0, 255, 0</code>)</em></p>
+<div class="desc">Actors of the viewing player. Green.</div>
+<p class="key"><code>[Actor]►RelationshipSelectionDecorations.AllySelectionBoxColor:</code> <em>(color, default <code>0, 0, 255</code>)</em></p>
+<div class="desc">Actors of an ally. Blue.</div>
+<p class="key"><code>[Actor]►RelationshipSelectionDecorations.EnemySelectionBoxColor:</code> <em>(color, default <code>255, 60, 60</code>)</em></p>
+<div class="desc">Actors of an enemy. Red.</div>
+<p class="key"><code>[Actor]►RelationshipSelectionDecorations.NeutralSelectionBoxColor:</code> <em>(color, default <code>255, 255, 0</code>)</em></p>
+<div class="desc">Actors of neutral players. Yellow.</div>
+<p>Alliances made with <a href="diplomacy.html">Diplomacy</a> change the box color at once, because the relationship is read every frame.</p>
+<h2 id="examples">Examples<a class="anchor" href="#examples">&para;</a></h2>
+<p>In <code>mods/tda/rules.yaml</code> the trait sits on the base actor, so every selectable actor inherits it:</p>
+<pre><code>^Infantry:
+  RelationshipSelectionDecorations:</code></pre>
+<p>An actor that must not show a box (a decoration field in the mod):</p>
+<pre><code>^CivField:
+  -Selectable:
+  -RelationshipSelectionDecorations:</code></pre>
+<p>A special actor with its own colors (all other <code>SelectionDecorations</code> keys still work):</p>
+<pre><code>MCV:
+  RelationshipSelectionDecorations:
+    OwnSelectionBoxColor: 255, 255, 255
+    AllySelectionBoxColor: 0, 200, 255</code></pre>
+<h3 id="walkthrough">Walkthrough<a class="anchor" href="#walkthrough">&para;</a></h3>
+<p>You select an enemy tank: red box. You and its owner accept an alliance with <a href="diplomacy.html">Diplomacy</a>: the same tank shows a blue box from the next frame on, because the color is read from the current relationship every frame. If the alliance ends, the box turns red again.</p><div class="pager bottom"><a href="../traits/alliance-bot-module.html">&laquo; AllianceBotModule</a> <span></span> <a href="../widgets/diplomacy-logic.html">DiplomacyLogic &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>

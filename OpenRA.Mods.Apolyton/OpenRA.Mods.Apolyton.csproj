@@ -2,6 +2,7 @@
 
 	<PropertyGroup>
 		<EngineRootPath>../engine</EngineRootPath>
+		<AssemblyName>Apolyton</AssemblyName>
 	</PropertyGroup>
 
 	<Import Project="$(EngineRootPath)/Directory.Build.props" />

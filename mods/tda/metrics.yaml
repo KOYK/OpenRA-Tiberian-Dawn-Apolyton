@@ -1,4 +1,5 @@
 Metrics:
+	PlayerStanceColorAllies: 3C78FF
 	ButtonDepth: 0
 	ButtonFont: Bold
 	CheckboxPressedState: true

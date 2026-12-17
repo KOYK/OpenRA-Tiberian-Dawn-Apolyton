@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiplomacyLogic - Apolyton Documentation</title>
+<link rel="stylesheet" href="../style.css"></head>
+<body><div class="side"><div class="logo"><a href="../index.html">Apolyton<br><span>Documentation</span></a></div>
+<div class="search"><input id="q" type="search" placeholder="Quick search" autocomplete="off"><ul id="results"></ul></div>
+<nav><ul><li><a href="../index.html">Introduction</a></li></ul><h3>Alliances and victory</h3><ul><li><a href="../traits/diplomacy.html">Diplomacy</a></li><li><a href="../traits/diplomacy-victory-conditions.html">DiplomacyVictoryConditions</a></li><li><a href="../traits/alliance-bot-module.html">AllianceBotModule</a></li></ul><h3>Look and feel</h3><ul><li><a href="../traits/relationship-selection-decorations.html">RelationshipSelectionDecorations</a></li><li class="current"><a href="../widgets/diplomacy-logic.html">DiplomacyLogic</a></li><li><a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic</a></li></ul><h3>Reference</h3><ul><li><a href="../glossary.html">Glossary</a></li></ul></nav><h3>On this page</h3><ul><li><a href="#widget-ids">Widget ids</a></li><li><a href="#what-the-panel-shows">What the panel shows</a></li><li><a href="#example">Example</a></li></ul></div>
+<main><div class="pager"><a href="../traits/relationship-selection-decorations.html">&laquo; RelationshipSelectionDecorations</a> <span></span> <a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic &raquo;</a></div><h1 id="diplomacylogic">DiplomacyLogic<a class="anchor" href="#diplomacylogic">&para;</a></h1>
+<p>Widget logic for the Diplomacy panel in <code>mods/tda/chrome/ingame.yaml</code>. It lists every other player who can take part, with buttons to propose, accept, cancel, break, give and make permanent, plus the <strong>Allied victory</strong> checkbox for the local player. It is used by the container <code>DIPLOMACY</code>.</p>
+<pre><code>Container@DIPLOMACY:
+  Logic: DiplomacyLogic</code></pre>
+<p>The whole container is hidden when the local player cannot take part (spectator, observer) or when the lobby option <strong>Alliances</strong> is off (see <a href="../traits/diplomacy.html#lobby-option-alliances">Diplomacy</a>).</p>
+<h2 id="widget-ids">Widget ids<a class="anchor" href="#widget-ids">&para;</a></h2>
+<table><thead><tr><th>Id</th><th>Type</th><th>Purpose</th></tr></thead><tbody><tr><td><code>DIPLOMACY_BUTTON</code></td><td>Button</td><td>Opens and closes the panel.</td></tr><tr><td><code>DIPLOMACY_PANEL</code></td><td>Container</td><td>The panel itself. Starts hidden.</td></tr><tr><td><code>PLAYER_LIST</code></td><td>ScrollPanel</td><td>Holds one row per player.</td></tr><tr><td><code>ROW_TEMPLATE</code></td><td>Container</td><td>Row that is cloned for each player.</td></tr><tr><td><code>ALLIED_VICTORY</code></td><td>Checkbox</td><td>The local player's Allied victory box.</td></tr><tr><td><code>CLOSE</code></td><td>Button</td><td>Closes the panel.</td></tr></tbody></table>
+<p>Children of <code>ROW_TEMPLATE</code>:</p>
+<table><thead><tr><th>Id</th><th>Type</th><th>Purpose</th></tr></thead><tbody><tr><td><code>NAME</code></td><td>Label</td><td>Player name in the player's color.</td></tr><tr><td><code>STATUS</code></td><td>Label</td><td>Enemy, Request sent, Asks for an alliance, Allied, Permanent sent, Wants permanent, Permanent.</td></tr><tr><td><code>MAIN</code></td><td>Button</td><td>Ally, Cancel, Accept or Break, depending on the state. Disabled for a permanent alliance.</td></tr><tr><td><code>GIVE</code></td><td>Button</td><td>Gives the selected own actors to the player, except actors with a <code>BuildLimit</code>. Disabled unless allied.</td></tr><tr><td><code>PERMANENT</code></td><td>Button</td><td>Asks for a permanent alliance. Disabled unless allied, and after it was clicked. Has a tooltip.</td></tr><tr><td><code>DECLINE</code></td><td>Button</td><td>Only visible while a request from that player is waiting.</td></tr></tbody></table>
+<p>Texts come from the fluent keys listed in <a href="../traits/diplomacy.html#fluent-keys">Diplomacy</a>.</p>
+<h2 id="what-the-panel-shows">What the panel shows<a class="anchor" href="#what-the-panel-shows">&para;</a></h2>
+<table><thead><tr><th>State towards that player</th><th><code>STATUS</code></th><th><code>MAIN</code> button</th><th><code>PERMANENT</code></th><th><code>DECLINE</code></th></tr></thead><tbody><tr><td>Enemy</td><td>Enemy</td><td>Ally</td><td>disabled</td><td>hidden</td></tr><tr><td>You sent a request</td><td>Request sent</td><td>Cancel</td><td>disabled</td><td>hidden</td></tr><tr><td>They sent a request</td><td>Asks for an alliance</td><td>Accept</td><td>disabled</td><td>visible</td></tr><tr><td>Allied</td><td>Allied</td><td>Break</td><td>enabled</td><td>hidden</td></tr><tr><td>Allied, you clicked Permanent</td><td>Permanent sent</td><td>Break</td><td>disabled</td><td>hidden</td></tr><tr><td>Allied, they clicked Permanent</td><td>Wants permanent</td><td>Break</td><td>enabled</td><td>hidden</td></tr><tr><td>Permanent</td><td>Permanent</td><td>disabled</td><td>disabled</td><td>hidden</td></tr></tbody></table>
+<p>The <strong>Allied victory</strong> checkbox changes only the local player's own value.</p>
+<h2 id="example">Example<a class="anchor" href="#example">&para;</a></h2>
+<p>The row template from <code>mods/tda/chrome/ingame.yaml</code> has the children above. To add another button to a row, add a child to <code>ROW_TEMPLATE</code> and look it up in <code>DiplomacyLogic.cs</code>:</p>
+<pre><code>Container@ROW_TEMPLATE:
+  Children:
+    Button@PERMANENT:
+      X: 415
+      Y: 2
+      Width: 90
+      Height: 26
+      Font: TinyBold
+      Text: button-diplomacy-permanent
+      TooltipText: button-diplomacy-permanent.tooltip
+      TooltipContainer: TOOLTIP_CONTAINER</code></pre><div class="pager bottom"><a href="../traits/relationship-selection-decorations.html">&laquo; RelationshipSelectionDecorations</a> <span></span> <a href="../widgets/production-tabs-blink-logic.html">ProductionTabsBlinkLogic &raquo;</a></div></main>
+<script>var ROOT="../";</script><script src="../search.js"></script><script src="../search-ui.js"></script></body></html>

@@ -121,7 +121,7 @@ Cursors:
 Chrome:
 	tda|chrome.yaml
 
-Assemblies: OpenRA.Mods.Common.dll, OpenRA.Mods.Cnc.dll, OpenRA.Mods.D2k.dll
+Assemblies: OpenRA.Mods.Common.dll, OpenRA.Mods.Cnc.dll, OpenRA.Mods.D2k.dll, Apolyton.dll
 
 ChromeLayout:
 	tda|chrome/mainmenu.yaml

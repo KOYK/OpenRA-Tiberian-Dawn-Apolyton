@@ -1,22 +1,24 @@
 lobby-bits:
-	Image: chromeb.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		spawn-claimed: 458,55,19,19
-		spawn-unclaimed: 435,55,19,19
-		spawn-disabled: 435,55,19,19 # TODO: Needs new artwork!
-		admin: 340,39,7,5
-		colorpicker: 257,33,14,14
-		huepicker: 388,96,7,15
-		kick: 386,115,11,11
-		protected: 403,97,10,13
-		protected-disabled: 403,113,10,13
-		admin-registered: 448,112,16,16
-		admin-anonymous: 464,112,16,16
-		player-registered: 480,112,16,16
-		player-anonymous: 496,112,16,16
-		bot: 496,112,16,16
-		authentication: 418,97,12,13
-		authentication-disabled: 418,113,12,13
+		spawn-claimed: 846, 492, 19, 19
+		spawn-unclaimed: 915, 492, 19, 19
+		spawn-disabled: 915, 492, 19, 19
+		admin: 986, 492, 7, 5
+		colorpicker: 652, 552, 14, 14
+		huepicker: 704, 552, 7, 15
+		kick: 752, 552, 11, 11
+		protected: 777, 552, 10, 13
+		protected-disabled: 824, 552, 10, 13
+		admin-registered: 874, 552, 16, 16
+		admin-anonymous: 951, 552, 16, 16
+		player-registered: 652, 599, 16, 16
+		player-anonymous: 729, 599, 16, 16
+		bot: 729, 599, 16, 16
+		authentication: 804, 599, 12, 13
+		authentication-disabled: 870, 599, 12, 13
 
 panel-logotransparent:
 	Image: observer.png
@@ -24,95 +26,114 @@ panel-logotransparent:
 		background: 0,0,1024,512
 
 transparent:
-	Image: chrome2.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		background: 129,1,2,2
+		background: 158, 1651, 2, 2
 
 flags:
-	Image: flags.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		nod: 0,0,32,16
-		nodda: 33,0,32,16
-		gdi: 0,17,32,16
-		Random: 66,34,32,16
+		nod: 683, 492, 32, 16
+		nodda: 723, 492, 32, 16
+		gdi: 763, 492, 32, 16
+		Random: 803, 492, 32, 16
 
 panel-buildmenu:
-	Image: buildmenu.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		background: 0,0,296,709
+		background: 8, 20, 296, 709
 
 panel-emptybuild:
 	Image: chrome2.png
 	Regions:
 		background: 0,464,64,48
 
+menu-gem:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 598, 1032, 1, 1, 17, 15, 1, 1
+
+menu-gem-pressed:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 651, 1032, 1, 1, 17, 15, 1, 1
+
 production-icons:
-	Image: buildmenu.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		repair: 448,762,64,48
-		repair-disabled: 448,810,64,48
-		repair-active: 448,858,64,48
-		sell: 512,762,64,48
-		sell-disabled: 512,810,64,48
-		sell-active: 512,858,64,48
-		power: 576,762,64,48
-		power-disabled: 576,810,64,48
-		power-active: 576,858,64,48
-		beacon: 640,762,64,48
-		beacon-disabled: 640,810,64,48
-		beacon-active: 640,858,64,48
-		building: 0,762,64,48
-		building-disabled: 0,810,64,48
-		building-alert: 0,858,64,48
-		defence: 64,762,64,48
-		defence-disabled: 64,810,64,48
-		defence-alert: 64,858,64,48
-		infantry: 128,762,64,48
-		infantry-disabled: 128,810,64,48
-		infantry-alert: 128,858,64,48
-		vehicle: 192,762,64,48
-		vehicle-disabled: 192,810,64,48
-		vehicle-alert: 192,858,64,48
-		aircraft: 256,762,64,48
-		aircraft-disabled: 256,810,64,48
-		aircraft-alert: 256,858,64,48
-		ship: 320,762,64,48
-		ship-disabled: 320,810,64,48
-		ship-alert: 320,858,64,48
-		research: 384,762,64,48
-		research-disabled: 384,810,64,48
-		research-alert: 384,858,64,48
-
-
-
-
-
-
-
-
-
-
+		repair: 320, 468, 64, 48
+		repair-disabled: 428, 468, 64, 48
+		repair-active: 536, 468, 64, 48
+		sell: 320, 532, 64, 48
+		sell-disabled: 428, 532, 64, 48
+		sell-active: 536, 532, 64, 48
+		power: 320, 596, 64, 48
+		power-disabled: 428, 596, 64, 48
+		power-active: 536, 596, 64, 48
+		beacon: 320, 660, 64, 48
+		beacon-disabled: 428, 660, 64, 48
+		beacon-active: 536, 660, 64, 48
+		building: 320, 20, 64, 48
+		building-disabled: 428, 20, 64, 48
+		building-selected: 536, 20, 64, 48
+		building-blink: 8, 1812, 64, 48
+		defence: 320, 84, 64, 48
+		defence-disabled: 428, 84, 64, 48
+		defence-selected: 536, 84, 64, 48
+		defence-blink: 88, 1812, 64, 48
+		infantry: 320, 148, 64, 48
+		infantry-disabled: 428, 148, 64, 48
+		infantry-selected: 536, 148, 64, 48
+		infantry-blink: 168, 1812, 64, 48
+		vehicle: 320, 212, 64, 48
+		vehicle-disabled: 428, 212, 64, 48
+		vehicle-selected: 536, 212, 64, 48
+		vehicle-blink: 248, 1812, 64, 48
+		aircraft: 320, 276, 64, 48
+		aircraft-disabled: 428, 276, 64, 48
+		aircraft-selected: 536, 276, 64, 48
+		aircraft-blink: 328, 1812, 64, 48
+		ship: 320, 340, 64, 48
+		ship-disabled: 428, 340, 64, 48
+		ship-selected: 536, 340, 64, 48
+		ship-blink: 408, 1812, 64, 48
+		research: 320, 404, 64, 48
+		research-disabled: 428, 404, 64, 48
+		research-selected: 536, 404, 64, 48
+		research-blink: 488, 1812, 64, 48
 
 panel-black:
-	Image: oldbackground.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		background: 1,1,510,510
-		border-r: 0,1,1,511
-		border-l: 0,1,1,511
-		border-b: 1,511,511,1
-		border-t: 1,0,511,1
-		corner-tl: 0,0,1,1
-		corner-tr: 1,0,1,1
-		corner-bl: 0,511,1,1
-		corner-br: 1,511,1,1
+		background: 8, 755, 510, 510
+		border-r: 526, 755, 1, 511
+		border-l: 526, 755, 1, 511
+		border-b: 8, 1698, 511, 1
+		border-t: 8, 1720, 511, 1
+		corner-tl: 598, 1083, 1, 1
+		corner-tr: 671, 1083, 1, 1
+		corner-bl: 745, 1083, 1, 1
+		corner-br: 820, 1083, 1, 1
 
 power-icons:
-	Image: chrome.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		power-normal: 480,48,16,16
-		power-critical: 480,64,16,16
-
-#TDA Edits Above
+		power-normal: 723, 1166, 16, 16
+		power-critical: 791, 1166, 16, 16
 
 ^Chrome:
 	Image: chrome.png
@@ -120,100 +141,137 @@ power-icons:
 	Image3x: chrome-3x.png
 
 logos:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		eva: 769, 320, 128, 64
-		nod-load: 0, 256, 256, 256
-		gdi-load: 256, 256, 256, 256
-
-#
-# Button
-# ===
-#
+		eva: 652, 646, 128, 64
+		nod-load: 598, 755, 256, 256
+		gdi-load: 8, 1317, 256, 256
 
 button:
-	Inherits: ^Chrome
-	PanelRegion: 129, 1, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 button-nod:
 	Inherits: button
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi:
 	Inherits: ^Chrome
 	PanelRegion: 385, 1, 2, 2, 26, 26, 2, 2
 
 button-hover:
-	Inherits: ^Chrome
-	PanelRegion: 161, 1, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 button-nod-hover:
 	Inherits: button-hover
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-hover:
 	Inherits: ^Chrome
 	PanelRegion: 417, 1, 2, 2, 26, 26, 2, 2
 
 button-disabled:
-	Inherits: ^Chrome
-	PanelRegion: 161, 33, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 button-nod-disabled:
 	Inherits: button-disabled
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-disabled:
 	Inherits: ^Chrome
 	PanelRegion: 417, 33, 2, 2, 26, 26, 2, 2
 
 button-pressed:
-	Inherits: ^Chrome
-	PanelRegion: 129, 33, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 button-nod-pressed:
 	Inherits: button-pressed
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-pressed:
 	Inherits: ^Chrome
 	PanelRegion: 385, 33, 2, 2, 26, 26, 2, 2
 
 button-highlighted:
-	Inherits: ^Chrome
-	PanelRegion: 129, 65, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 788, 20, 2, 2, 26, 26, 2, 2
 
 button-nod-highlighted:
 	Inherits: button-highlighted
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-highlighted:
 	Inherits: ^Chrome
 	PanelRegion: 385, 65, 2, 2, 26, 26, 2, 2
 
 button-highlighted-hover:
-	Inherits: ^Chrome
-	PanelRegion: 161, 65, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 897, 20, 2, 2, 26, 26, 2, 2
 
 button-nod-highlighted-hover:
 	Inherits: button-highlighted-hover
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-highlighted-hover:
 	Inherits: ^Chrome
 	PanelRegion: 417, 65, 2, 2, 26, 26, 2, 2
 
 button-highlighted-pressed:
-	Inherits: ^Chrome
-	PanelRegion: 129, 97, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 button-nod-highlighted-pressed:
 	Inherits: button-highlighted-pressed
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-highlighted-pressed:
 	Inherits: ^Chrome
 	PanelRegion: 385, 97, 2, 2, 26, 26, 2, 2
 
 button-highlighted-disabled:
-	Inherits: ^Chrome
-	PanelRegion: 161, 97, 2, 2, 26, 26, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 841, 20, 2, 2, 26, 26, 2, 2
 
 button-nod-highlighted-disabled:
 	Inherits: button-highlighted-disabled
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 button-gdi-highlighted-disabled:
 	Inherits: ^Chrome
@@ -225,115 +283,189 @@ button-gdi-highlighted-disabled:
 #
 
 textfield:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 textfield-hover:
-	Inherits: button-hover
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 textfield-disabled:
-	Inherits: button-disabled
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 textfield-focused:
-	Inherits: button-pressed
-
-#
-# Progress bar
-# ===
-#
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 progressbar-bg:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 progressbar-thumb:
-	Inherits: button-hover
-
-#
-# Scroll panel
-# ===
-#
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 scrollpanel-bg:
-	Inherits: panel-gray
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 598, 1166, 2, 2, 58, 58, 2, 2
 
 scrollpanel-button:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 scrollpanel-button-hover:
-	Inherits: button-hover
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 scrollpanel-button-disabled:
-	Inherits: button-disabled
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 scrollpanel-button-pressed:
-	Inherits: button-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 scrollitem-hover:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 scrollitem-selected:
 	Inherits: button-pressed
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollitem-nohover:
 	Inherits: ^Chrome
-
 
 #
 # Slider
 # ===
 #
 slider:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		tick: 65, 1, 1, 4
+		tick: 312, 1594, 1, 4
 
 slider-track:
-	Inherits: panel-gray
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 598, 1166, 2, 2, 58, 58, 2, 2
 
 slider-thumb:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 slider-thumb-hover:
-	Inherits: button-hover
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 slider-thumb-disabled:
-	Inherits: button-disabled
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 slider-thumb-pressed:
-	Inherits: button-pressed
-	Regions:
-		
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
+
 checkbox:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-hover:
-	Inherits: button-hover
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 checkbox-disabled:
-	Inherits: button-disabled
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-pressed:
-	Inherits: button-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 checkbox-highlighted:
-	Inherits: button-highlighted-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-highlighted-hover:
-	Inherits: checkbox-highlighted
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-highlighted-disabled:
-	Inherits: checkbox-disabled
-
-#
-# Panels
-# ===
-#
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 714, 20, 2, 2, 26, 26, 2, 2
 
 panel-black-nod:
-	Inherits: panel-black
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	Regions:
+		background: 8, 755, 510, 510
+		border-r: 526, 755, 1, 511
+		border-l: 526, 755, 1, 511
+		border-b: 8, 1698, 511, 1
+		border-t: 8, 1720, 511, 1
+		corner-tl: 598, 1083, 1, 1
+		corner-tr: 671, 1083, 1, 1
+		corner-bl: 745, 1083, 1, 1
+		corner-br: 820, 1083, 1, 1
 
 panel-black-gdi:
-	Inherits: ^Chrome
-	PanelRegion: 321, 1, 2, 2, 58, 58, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 896, 1083, 2, 2, 58, 58, 2, 2
 
 panel-darkred:
 	Inherits: ^Chrome
@@ -347,23 +479,33 @@ panel-darkred-gdi:
 	PanelRegion: 257, 65, 2, 2, 58, 58, 2, 2
 
 panel-gray:
-	Inherits: ^Chrome
-	PanelRegion: 65, 65, 2, 2, 58, 58, 2, 2
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 598, 1166, 2, 2, 58, 58, 2, 2
 
 panel-gray-nod:
 	Inherits: panel-gray
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 panel-gray-gdi:
 	Inherits: ^Chrome
 	PanelRegion: 321, 65, 2, 2, 58, 58, 2, 2
 
 panel-allblack:
-	Inherits: ^Chrome
-	PanelRegion: 1, 1, 0, 0, 30, 30, 0, 0
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 899, 1032, 0, 0, 30, 30, 0, 0
 	PanelSides: Center
 
 panel-allblack-nod:
 	Inherits: panel-allblack
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 panel-allblack-gdi:
 	Inherits: ^Chrome
@@ -371,12 +513,17 @@ panel-allblack-gdi:
 	PanelSides: Center
 
 panel-transparent:
-	Inherits: ^Chrome
-	PanelRegion: 1, 33, 1, 1, 28, 28, 1, 1
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 668, 1166, 1, 1, 28, 28, 1, 1
 	PanelSides: Edges
 
 panel-transparent-nod:
 	Inherits: panel-transparent
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 panel-transparent-gdi:
 	Inherits: ^Chrome
@@ -384,12 +531,17 @@ panel-transparent-gdi:
 	PanelSides: Edges
 
 shellmapborder:
-	Inherits: ^Chrome
-	PanelRegion: 129, 129, 32, 32, 62, 62, 32, 32
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 851, 1317, 32, 32, 62, 62, 32, 32
 	PanelSides: Edges
 
 shellmapborder-nod:
 	Inherits: shellmapborder
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 	PanelSides: Edges
 
 shellmapborder-gdi:
@@ -403,51 +555,41 @@ shellmapborder-gdi:
 #
 
 music:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		pause: 768, 0, 16, 16
-		stop: 785, 0, 16, 16
-		play: 802, 0, 16, 16
-		next: 819, 0, 16, 16
-		prev: 836, 0, 16, 16
-		fastforward: 853, 0, 16, 16
+		pause: 707, 1032, 16, 16
+		stop: 740, 1032, 16, 16
+		play: 766, 1032, 16, 16
+		next: 792, 1032, 16, 16
+		prev: 819, 1032, 16, 16
 
 reload-icon:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		enabled: 768, 34, 16, 16
-		disabled-0: 785, 34, 16, 16
-		disabled-1: 802, 34, 16, 16
-		disabled-2: 819, 34, 16, 16
-		disabled-3: 836, 34, 16, 16
-		disabled-4: 853, 34, 16, 16
-		disabled-5: 870, 34, 16, 16
-		disabled-6: 887, 34, 16, 16
-		disabled-7: 904, 34, 16, 16
-		disabled-8: 921, 34, 16, 16
-		disabled-9: 938, 34, 16, 16
-		disabled-10: 955, 34, 16, 16
-		disabled-11: 972, 34, 16, 16
+		enabled: 853, 1166, 16, 16
+		disabled-0: 894, 1166, 16, 16
+		disabled-1: 944, 1166, 16, 16
+		disabled-2: 272, 1317, 16, 16
+		disabled-3: 322, 1317, 16, 16
+		disabled-4: 372, 1317, 16, 16
+		disabled-5: 422, 1317, 16, 16
+		disabled-6: 472, 1317, 16, 16
+		disabled-7: 522, 1317, 16, 16
+		disabled-8: 572, 1317, 16, 16
+		disabled-9: 622, 1317, 16, 16
+		disabled-10: 672, 1317, 16, 16
+		disabled-11: 727, 1317, 16, 16
 
 checkbox-bits:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		checked: 972, 17, 16, 16
-		checked-disabled: 989, 17, 16, 16
-		crossed: 972, 0, 16, 16
-		crossed-disabled: 989, 0, 16, 16
-
-# scrollbar:
-# 	Inherits: ^Chrome
-# 	Regions:
-# 		down_arrow: 836, 17, 16, 16
-# 		down_pressed: 853, 17, 16, 16
-# 		up_arrow: 870, 17, 16, 16
-# 		up_pressed: 887, 17, 16, 16
-# 		right_arrow: 904, 17, 16, 16
-# 		right_pressed: 921, 17, 16, 16
-# 		left_arrow: 938, 17, 16, 16
-# 		left_pressed: 955, 17, 16, 16
+		checked: 797, 111, 16, 16
 
 strategic:
 	Inherits: ^Chrome
@@ -458,40 +600,41 @@ strategic:
 		player_owned: 883, 223, 22, 22
 
 scrollpanel-decorations:
-	Image: buildmenu.png # TODO: Will need left and right arrows to be added to the artwork.
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		down: 116, 140, 16, 16
-		down-pressed: 116, 140, 16, 16
-		down-disabled: 116, 140, 16, 16
-		up: 132, 140, 16, 16
-		up-pressed: 132, 140, 16, 16
-		up-disabled: 132, 140, 16, 16
-		right: 116, 140, 16, 16 # TODO: Placeholder coordinates.
-		right-pressed: 116, 140, 16, 16 # TODO: Placeholder coordinates.
-		right-disabled: 116, 140, 16, 16 # TODO: Placeholder coordinates.
-		left: 132, 140, 16, 16 # TODO: Placeholder coordinates.
-		left-pressed: 132, 140, 16, 16 # TODO: Placeholder coordinates.
-		left-disabled: 132, 140, 16, 16 # TODO: Placeholder coordinates.
+		down: 652, 432, 16, 16
+		down-pressed: 652, 432, 16, 16
+		down-disabled: 652, 432, 16, 16
+		up: 782, 1317, 16, 16
+		up-pressed: 782, 1317, 16, 16
+		up-disabled: 782, 1317, 16, 16
+		right: 652, 432, 16, 16
+		right-pressed: 652, 432, 16, 16
+		right-disabled: 652, 432, 16, 16
+		left: 782, 1317, 16, 16
+		left-pressed: 782, 1317, 16, 16
+		left-disabled: 782, 1317, 16, 16
 
 dropdown-decorations:
-	Image: buildmenu.png # TODO: This is a placeholder.
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		marker: 116, 140, 16, 16
-		marker-pressed: 116, 140, 16, 16
-		marker-disabled: 116, 140, 16, 16
+		marker: 652, 432, 16, 16
+		marker-pressed: 652, 432, 16, 16
+		marker-disabled: 652, 432, 16, 16
 
 dropdown-separators:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		separator: 65, 1, 1, 19
-		separator-hover: 65, 1, 1, 19 # TODO: Needs coordinate fixes.
-		separator-pressed: 65, 1, 1, 19 # TODO: Needs coordinate fixes.
-		separator-disabled: 65, 1, 1, 19 # TODO: Needs coordinate fixes.
-
-#
-# Common chrome
-# ===
-#
+		separator: 728, 432, 1, 19
+		separator-hover: 728, 432, 1, 19
+		separator-pressed: 728, 432, 1, 19
+		separator-disabled: 728, 432, 1, 19
 
 sidebar:
 	Inherits: ^Chrome
@@ -500,14 +643,16 @@ sidebar:
 		background-commandbar: 513, 468, 494, 44
 
 sidebar-bits:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		indicator-left: 955, 0, 16, 8
-		indicator-right: 955, 8, 16, 8
-		production-tooltip-time: 904, 51, 16, 16
-		production-tooltip-power: 870, 51, 16, 16
-		production-tooltip-cost: 836, 51, 16, 16
-		indicator-muted: 918, 221, 26, 24
+		indicator-left: 8, 1594, 16, 8
+		indicator-right: 67, 1594, 16, 8
+		production-tooltip-time: 131, 1594, 16, 16
+		production-tooltip-power: 723, 1166, 16, 16
+		production-tooltip-cost: 186, 1594, 16, 16
+		indicator-muted: 240, 1594, 26, 24
 
 vertical-bars:
 	Inherits: ^Chrome
@@ -516,29 +661,11 @@ vertical-bars:
 		silo: 755, 0, 10, 190
 
 order-icons:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		repair: 904, 68, 16, 16
-		repair-disabled: 904, 85, 16, 16
-		repair-active: 904, 102, 16, 16
-		sell: 887, 68, 16, 16
-		sell-disabled: 887, 85, 16, 16
-		sell-active: 887, 102, 16, 16
-		options: 870, 68, 16, 16
-		options-disabled: 870, 85, 16, 16
-		options-active: 870, 102, 16, 16
-		beacon: 921, 68, 16, 16
-		beacon-disabled: 921, 85, 16, 16
-		beacon-active: 921, 102, 16, 16
-		stats: 972, 68, 16, 16
-		stats-disabled: 972, 85, 16, 16
-		stats-active: 972, 102, 16, 16
-
-power-icons:
-	Inherits: ^Chrome
-	Regions:
-		power-normal: 870, 51, 16, 16
-		power-critical: 887, 51, 16, 16
+		options: 846, 1032, 16, 16
 
 cash-icons:
 	Inherits: ^Chrome
@@ -547,53 +674,52 @@ cash-icons:
 		cash-critical: 853, 51, 16, 16
 
 stance-icons:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		attack-anything: 768, 119, 16, 16
-		attack-anything-disabled: 768, 136, 16, 16
-		attack-anything-active: 768, 153, 16, 16
-		defend: 785, 119, 16, 16
-		defend-disabled: 785, 136, 16, 16
-		defend-active: 785, 153, 16, 16
-		return-fire: 802, 119, 16, 16
-		return-fire-disabled: 802, 136, 16, 16
-		return-fire-active: 802, 153, 16, 16
-		hold-fire: 819, 119, 16, 16
-		hold-fire-disabled: 819, 136, 16, 16
-		hold-fire-active: 819, 153, 16, 16
+		attack-anything: 342, 1594, 16, 16
+		attack-anything-disabled: 414, 1594, 16, 16
+		attack-anything-active: 489, 1594, 16, 16
+		defend: 564, 1594, 16, 16
+		defend-disabled: 601, 1594, 16, 16
+		defend-active: 674, 1594, 16, 16
+		return-fire: 741, 1594, 16, 16
+		return-fire-disabled: 790, 1594, 16, 16
+		return-fire-active: 842, 1594, 16, 16
+		hold-fire: 908, 1594, 16, 16
+		hold-fire-disabled: 8, 1651, 16, 16
+		hold-fire-active: 86, 1651, 16, 16
 
 command-icons:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		attack-move: 768, 246, 24, 24
-		attack-move-disabled: 768, 271, 24, 24
-		attack-move-active: 768, 296, 24, 24
-		force-move: 793, 246, 24, 24
-		force-move-disabled: 793, 271, 24, 24
-		force-move-active: 793, 296, 24, 24
-		force-attack: 818, 246, 24, 24
-		force-attack-disabled: 818, 271, 24, 24
-		force-attack-active: 818, 296, 24, 24
-		guard: 843, 246, 24, 24
-		guard-disabled: 843, 271, 24, 24
-		guard-active: 843, 296, 24, 24
-		deploy: 868, 246, 24, 24
-		deploy-disabled: 868, 271, 24, 24
-		deploy-active: 868, 296, 24, 24
-		scatter: 893, 246, 24, 24
-		scatter-disabled: 893, 271, 24, 24
-		scatter-active: 893, 296, 24, 24
-		stop: 918, 246, 24, 24
-		stop-disabled: 918, 271, 24, 24
-		stop-active: 918, 296, 24, 24
-		queue-orders: 943, 246, 24, 24
-		queue-orders-disabled: 943, 271, 24, 24
-		queue-orders-active: 943, 296, 24, 24
-
-#
-# NOD chrome
-# ===
-#
+		attack-move: 942, 111, 24, 24
+		attack-move-disabled: 652, 182, 24, 24
+		attack-move-active: 715, 182, 24, 24
+		force-move: 782, 182, 24, 24
+		force-move-disabled: 837, 182, 24, 24
+		force-move-active: 895, 182, 24, 24
+		force-attack: 957, 182, 24, 24
+		force-attack-disabled: 652, 247, 24, 24
+		force-attack-active: 712, 247, 24, 24
+		guard: 774, 247, 24, 24
+		guard-disabled: 806, 247, 24, 24
+		guard-active: 874, 247, 24, 24
+		deploy: 936, 247, 24, 24
+		deploy-disabled: 652, 312, 24, 24
+		deploy-active: 724, 312, 24, 24
+		scatter: 790, 312, 24, 24
+		scatter-disabled: 826, 312, 24, 24
+		scatter-active: 898, 312, 24, 24
+		stop: 964, 312, 24, 24
+		stop-disabled: 652, 367, 24, 24
+		stop-active: 714, 367, 24, 24
+		queue-orders: 790, 367, 24, 24
+		queue-orders-disabled: 852, 367, 24, 24
+		queue-orders-active: 917, 367, 24, 24
 
 chrome-button-background-nod:
 	Inherits: ^Chrome
@@ -702,15 +828,27 @@ chrome-radar-gdi:
 
 textfield-nod:
 	Inherits: button-nod
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 textfield-nod-hover:
 	Inherits: button-nod-hover
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 textfield-nod-disabled:
 	Inherits: button-nod-disabled
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 textfield-nod-focused:
 	Inherits: button-nod-pressed
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 textfield-gdi:
 	Inherits: button-gdi
@@ -731,18 +869,33 @@ textfield-gdi-focused:
 
 scrollpanel-bg-nod:
 	Inherits: panel-gray-nod
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollpanel-button-nod:
 	Inherits: button-nod
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollpanel-button-nod-hover:
 	Inherits: button-nod-hover
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollpanel-button-nod-disabled:
 	Inherits: button-nod-disabled
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollpanel-button-nod-pressed:
 	Inherits: button-nod-pressed
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 scrollpanel-bg-gdi:
 	Inherits: panel-gray-gdi
@@ -762,65 +915,98 @@ scrollpanel-button-gdi-pressed:
 scrollitem:
 
 scrollitem-pressed:
-	Inherits: button-hover
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 111, 2, 2, 26, 26, 2, 2
 
 scrollitem-highlighted:
-	Inherits: button-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 scrollitem-highlighted-hover:
-	Inherits: button-highlighted-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 scrollitem-highlighted-pressed:
-	Inherits: button-highlighted-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 scrollitem-nohover-highlighted:
 
 scrollheader:
-	Inherits: button
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 scrollheader-highlighted:
-	Inherits: button
-
-#
-# Slider
-# ===
-#
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-highlighted-pressed:
-	Inherits: button-highlighted-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-toggle:
 
 checkbox-toggle-hover:
-	Inherits: checkbox
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 652, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-toggle-pressed:
-	Inherits: checkbox-pressed
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 725, 111, 2, 2, 26, 26, 2, 2
 
 checkbox-toggle-highlighted:
 
 checkbox-toggle-highlighted-hover:
-	Inherits: checkbox-highlighted
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 checkbox-toggle-highlighted-pressed:
-	Inherits: checkbox-highlighted-pressed
-
-#
-# Panels
-# ===
-#
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 953, 20, 2, 2, 26, 26, 2, 2
 
 checkmark-tick:
-	Inherits: ^Chrome
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		checked: 972, 17, 16, 16
-		checked-pressed: 989, 17, 16, 16
-		checked-disabled: 989, 17, 16, 16
+		checked: 797, 111, 16, 16
+		checked-pressed: 864, 111, 16, 16
+		checked-disabled: 864, 111, 16, 16
 		unchecked: 0, 0, 0, 0
-		unchecked-pressed: 989, 17, 16, 16
+		unchecked-pressed: 864, 111, 16, 16
 
 checkmark-tick-highlighted:
-	Inherits: checkmark-tick
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	Regions:
+		checked: 797, 111, 16, 16
+		checked-pressed: 864, 111, 16, 16
+		checked-disabled: 864, 111, 16, 16
+		unchecked: 0, 0, 0, 0
+		unchecked-pressed: 864, 111, 16, 16
 
 checkmark-cross:
 	Inherits: ^Chrome
@@ -847,12 +1033,17 @@ checkmark-mute-highlighted:
 
 scrollpanel-decorations-nod:
 	Inherits: scrollpanel-decorations
+	Image: buildmenu.png
 
 scrollpanel-decorations-gdi:
 	Inherits: scrollpanel-decorations
+	Image: buildmenu.png
 
 separator:
 	Inherits: button
+	Image: chrome.png
+	Image2x: chrome-2x.png
+	Image3x: chrome-3x.png
 
 #
 # Common chrome
@@ -860,37 +1051,136 @@ separator:
 #
 
 stance-icons-highlighted:
-	Inherits: stance-icons
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		attack-anything: 768, 153, 16, 16
-		defend: 785, 153, 16, 16
-		return-fire: 802, 153, 16, 16
-		hold-fire: 819, 153, 16, 16
+		attack-anything: 489, 1594, 16, 16
+		attack-anything-disabled: 414, 1594, 16, 16
+		attack-anything-active: 489, 1594, 16, 16
+		defend: 674, 1594, 16, 16
+		defend-disabled: 601, 1594, 16, 16
+		defend-active: 674, 1594, 16, 16
+		return-fire: 842, 1594, 16, 16
+		return-fire-disabled: 790, 1594, 16, 16
+		return-fire-active: 842, 1594, 16, 16
+		hold-fire: 86, 1651, 16, 16
+		hold-fire-disabled: 8, 1651, 16, 16
+		hold-fire-active: 86, 1651, 16, 16
 
 command-icons-highlighted:
-	Inherits: command-icons
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		attack-move: 768, 296, 24, 24
-		force-move: 793, 296, 24, 24
-		force-attack: 818, 296, 24, 24
-		guard: 843, 296, 24, 24
-		deploy: 868, 296, 24, 24
-		scatter: 893, 296, 24, 24
-		stop: 918, 296, 24, 24
-		queue-orders: 943, 296, 24, 24
-
-#
-# NOD chrome
-# ===
-#
+		attack-move: 715, 182, 24, 24
+		attack-move-disabled: 652, 182, 24, 24
+		attack-move-active: 715, 182, 24, 24
+		force-move: 895, 182, 24, 24
+		force-move-disabled: 837, 182, 24, 24
+		force-move-active: 895, 182, 24, 24
+		force-attack: 712, 247, 24, 24
+		force-attack-disabled: 652, 247, 24, 24
+		force-attack-active: 712, 247, 24, 24
+		guard: 874, 247, 24, 24
+		guard-disabled: 806, 247, 24, 24
+		guard-active: 874, 247, 24, 24
+		deploy: 724, 312, 24, 24
+		deploy-disabled: 652, 312, 24, 24
+		deploy-active: 724, 312, 24, 24
+		scatter: 898, 312, 24, 24
+		scatter-disabled: 826, 312, 24, 24
+		scatter-active: 898, 312, 24, 24
+		stop: 714, 367, 24, 24
+		stop-disabled: 652, 367, 24, 24
+		stop-active: 714, 367, 24, 24
+		queue-orders: 917, 367, 24, 24
+		queue-orders-disabled: 852, 367, 24, 24
+		queue-orders-active: 917, 367, 24, 24
 
 editor:
-	Image: editor.png
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
 	Regions:
-		select: 0, 0, 16, 16
-		tiles: 16, 0, 16, 16
-		overlays: 32, 0, 16, 16
-		actors: 48, 0, 16, 16
-		tools: 64, 0, 16, 16
-		history: 80, 0, 16, 16
-		erase: 96, 0, 16, 16
+		select: 801, 432, 16, 16
+		tiles: 833, 432, 16, 16
+		overlays: 858, 432, 16, 16
+		actors: 901, 432, 16, 16
+		tools: 934, 432, 16, 16
+		history: 962, 432, 16, 16
+		erase: 652, 492, 16, 16
+
+# Menu and alliance buttons of the top bar (art in gui.png, drawn by extra.py).
+# Alliance: logic swaps the Background between alliance-button and alliance-button-alert while a request waits.
+menu-button:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 8, 1762, 1, 1, 89, 13, 1, 1
+
+menu-button-hover:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 8, 1762, 1, 1, 89, 13, 1, 1
+
+menu-button-disabled:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 8, 1762, 1, 1, 89, 13, 1, 1
+
+menu-button-pressed:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 115, 1762, 1, 1, 89, 13, 1, 1
+
+alliance-button:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 319, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-hover:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 319, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-disabled:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 319, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-pressed:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 405, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-alert:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 222, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-alert-hover:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 222, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-alert-disabled:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 222, 1762, 1, 1, 68, 15, 1, 1
+
+alliance-button-alert-pressed:
+	Image: gui.png
+	Image2x: gui-2x.png
+	Image3x: gui-3x.png
+	PanelRegion: 405, 1762, 1, 1, 68, 15, 1, 1

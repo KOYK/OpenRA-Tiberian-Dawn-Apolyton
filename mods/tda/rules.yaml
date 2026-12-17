@@ -446,7 +446,7 @@ Player:
 	SupportPowerManager:
 	ScriptTriggers:
 	MissionObjectives:
-	ConquestVictoryConditions:
+	DiplomacyVictoryConditions:
 	PowerManager:
 	AllyRepair:
 	PlayerResources:
@@ -460,6 +460,8 @@ Player:
 		CheckboxDisplayOrder: 8
 	BaseAttackNotifier:
 	PlayerStatistics:
+	Diplomacy:
+		RequestTimeoutSeconds: 120
 	FrozenActorLayer:
 	PlaceBeacon:
 	ProvidesTechPrerequisite@low:
@@ -672,10 +674,10 @@ Player:
 		Name: effect
 		Filename: temperat.pal
 		ShadowIndex: 4
-	PaletteFromFile@colorpicker:
+	ColorPickerPalette@colorpicker:
 		Name: colorpicker
-		Filename: temperat.pal
-		ShadowIndex: 4
+		BasePalette: effect
+		RemapIndex: 176, 178, 180, 182, 184, 186, 189, 191, 177, 179, 181, 183, 185, 187, 188, 190
 		AllowModifiers: false
 	PaletteFromFile@snowRA:
 		Name: snowRA
@@ -1561,7 +1563,7 @@ FLAG_STARTING_UNITS:
 	OwnerLostAction:
 		Action: Kill
 		Owner: Creeps
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Guardable:
 	MustBeDestroyed:
 	WithSpriteControlGroupDecoration:
@@ -2611,7 +2613,7 @@ FLAG_STARTING_UNITS:
 ^CivField:
 	Inherits: ^CivBuilding
 	-Selectable:
-	-SelectionDecorations:
+	-RelationshipSelectionDecorations:
 	Tooltip:
 		GenericName: Field
 	RenderSprites:
@@ -3851,7 +3853,7 @@ PROC:
 	ProvidesPrerequisite@buildingname:
 	ProvidesPrerequisite:
 		Prerequisite: proc
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	InfiltrateForCash:
 		Percentage: 20
 		Minimum: 0
@@ -3949,7 +3951,7 @@ SILO:
 		Amount: 0
 	MustBeDestroyed:
 		RequiredForShortGame: false
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		Bounds: 2048, 1024
 		DecorationBounds: 2090, 1280
@@ -4136,7 +4138,7 @@ HAND:
 		Bounds: 2048, 2048
 		DecorationBounds: 2048, 2901, 0, -426
 		Voice: Barracks
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	InfiltrateForSupportPower:
 		Proxy: barracks.upgraded
 		Types: SpyInfiltrate
@@ -4209,7 +4211,7 @@ WEAP:
 	Selectable:
 		Bounds: 3072, 2048
 		DecorationBounds: 3072, 2730, 0, -682
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Health:
 		HP: 10000
 	RevealsShroud:
@@ -4445,7 +4447,7 @@ HQ:
 		Bounds: 2048, 1706, 0, 384
 		DecorationBounds: 2048, 2261, 0, -170
 		Voice: Radar
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithSpriteBody:
 		PauseOnCondition: disabled
 	RevealsShroud:
@@ -4689,7 +4691,7 @@ FIX:
 	Selectable:
 		Bounds: 2730, 1450, 0, 128
 		DecorationBounds: 3072, 2048
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Health:
 		HP: 2000
 	RevealsShroud:
@@ -5072,7 +5074,7 @@ EYE:
 	Selectable:
 		Bounds: 2048, 1706, 0, 384
 		DecorationBounds: 2048, 2261, 0, -170
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithSpriteBody:
 		PauseOnCondition: disabled
 	Health:
@@ -5140,7 +5142,7 @@ EYE:
 	PowerMultiplier@POWERDOWN:
 		RequiresCondition: powerdown
 		Modifier: 0
-	FreeActor:
+	FreeActorSafe:
 		Actor: renegate
 		SpawnOffset: 1,2
 		AllowRespawn: True
@@ -5172,7 +5174,7 @@ TMPL:
 	Selectable:
 		Bounds: 3072, 2048
 		DecorationBounds: 3072, 2901, 0, -512
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Health:
 		HP: 20000
 	WithBuildingBib:
@@ -5244,7 +5246,7 @@ TMPL:
 		Sequence: smoke
 	GrantCondition@RenegadeOut:
 		Condition: renegadeout
-	FreeActor:
+	FreeActorSafe:
 		Actor: renegate
 		SpawnOffset: 1,2
 		AllowRespawn: True
@@ -5365,7 +5367,7 @@ ATWR:
 	Selectable:
 		Bounds: 1024, 1024
 		DecorationBounds: 938, 2048, 0, -512
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Health:
 		HP: 7000
 	RevealsShroud:
@@ -5413,7 +5415,7 @@ OBLI:
 	Selectable:
 		Bounds: 1024, 1024
 		DecorationBounds: 938, 1877, 0, -426
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Health:
 		HP: 7500
 	RevealsShroud:
@@ -5959,7 +5961,7 @@ TGD:
 	GivesBounty:
 		RequiresCondition: !build-incomplete && global-bounty
 		Percentage: 5
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 
 ^TGD_AFTER_DEATH_BASE:
 	FireWarheadsOnDeath:
@@ -5982,7 +5984,7 @@ TGD:
 		InitialDelay: 1500
 	RenderSprites:
 		Image: spike
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 
 TGDRED:
 	Inherits@1: TGD
@@ -6104,7 +6106,7 @@ MCV:
 	SpawnActorOnDeath:
 		Actor: MCV.Husk
 	-ProducibleWithLevel:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Targetable:
 		TargetTypes: Ground, Tank, Repair, AItagCONS
 	#GrantConditionOnBotOwner:
@@ -6156,7 +6158,7 @@ MOV:
 	SpawnActorOnDeath:
 		Actor: MOV.Husk
 	-ProducibleWithLevel:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Targetable:
 		TargetTypes: Ground, Tank, Repair, AItagCONS
 MOV.Husk:
@@ -6282,7 +6284,7 @@ HARV:
 	#	Explodes@Red:
 	#		Weapon: TiberiumExplosionRed
 	#		RequiresCondition: tibred
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Targetable:
 		TargetTypes: Ground, Tank, Repair, AItagHarv
 		RequiresCondition: !HarvesterTruce
@@ -6590,7 +6592,7 @@ MTNK:
 	WithSpriteTurret:
 	SpawnActorOnDeath:
 		Actor: MTNK.Husk
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		DecorationBounds: 1194, 1194
 MTNK.Husk:
@@ -6652,7 +6654,7 @@ HTNK:
 		DamageCooldown: 200
 	SpawnActorOnDeath:
 		Actor: HTNK.Husk
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	-Carryable:
 	Selectable:
 		DecorationBounds: 1450, 1450, 0, -128
@@ -6713,7 +6715,7 @@ HARTY:
 		DamageCooldown: 200
 	SpawnActorOnDeath:
 		Actor: HARTY.Husk
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	-Carryable:
 	Selectable:
 		DecorationBounds: 1450, 1450, 0, -128
@@ -7228,7 +7230,7 @@ CTNK:
 	WithSpriteTurret:
 	SpawnActorOnDeath:
 		Actor: 3TNK.Husk
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	ProducibleWithLevel:
 		Prerequisites: vehicles.upgraded
 	Selectable:
@@ -7454,7 +7456,7 @@ C17D:
 		TargetTypes: Air
 	Cargo:
 		MaxWeight: 10
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Tooltip:
 		Name: C17
 	Contrail@1:
@@ -7783,7 +7785,7 @@ HELI:
 	FireWarheadsOnDeath:
 		Weapon: HeliExplode
 		EmptyWeapon: HeliExplode
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		DecorationBounds: 1280, 1024
 	WithAmmoPipsDecoration:
@@ -7862,7 +7864,7 @@ ORCA:
 		EmptyWeapon: HeliExplode
 	WithMoveAnimation:
 		MoveSequence: move
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		DecorationBounds: 1280, 1024
 	WithAmmoPipsDecoration:
@@ -8007,7 +8009,7 @@ TRAN:
 	FireWarheadsOnDeath:
 		Weapon: HeliExplode
 		EmptyWeapon: HeliExplode
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	-ProducibleWithLevel:
 	Selectable:
 		DecorationBounds: 1749, 1749
@@ -8102,7 +8104,7 @@ OSPREY:
 	FireWarheadsOnDeath:
 		Weapon: HeliExplode
 		EmptyWeapon: HeliExplode
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	-ProducibleWithLevel:
 	RenderSprites:
 		PlayerPalette: playerRA
@@ -8192,7 +8194,7 @@ C130:
 		MaximumPitch: 56
 	Cargo:
 		MaxWeight: 10
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Tooltip:
 		Name: C-130
 	SpawnActorOnDeath:
@@ -8303,7 +8305,7 @@ SS:
 		FireDelay: 2
 	AttackFrontal:
 		FacingTolerance: 0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	AutoTarget:
 		InitialStance: HoldFire
 	AutoTargetPriority@DEFAULT:
@@ -8377,7 +8379,7 @@ MSUB:
 		TargetFrozenActors: True
 		ForceFireIgnoresActors: True
 		FacingTolerance: 0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	AutoTarget:
 		InitialStance: HoldFire
 	DetectCloaked:
@@ -8432,7 +8434,7 @@ PT:
 		MuzzleSequence: muzzle
 	AttackTurreted:
 	WithMuzzleOverlay:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithSpriteTurret:
 	DetectCloaked:
 		DetectionTypes: Underwater
@@ -8478,7 +8480,7 @@ GUNBOATX:
 		LocalOffset: 0,-100,0, 0,100,0
 		LocalYaw: 64, -64
 	AttackTurreted:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithSpriteTurret@PRIMARY:
 		Turret: primary
 		Sequence: primary
@@ -8547,7 +8549,7 @@ CA:
 		TargetFrozenActors: True
 		ForceFireIgnoresActors: True
 	WithMuzzleOverlay:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithSpriteTurret@PRIMARY:
 		Turret: primary
 	WithSpriteTurret@SECONDARY:
@@ -8634,7 +8636,7 @@ LSTRA:
 		RevealGeneratedShroud: False
 	RevealsShroud@GAPGEN:
 		Range: 5c0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	WithLandingCraftAnimation:
 		OpenTerrainTypes: Clear, Rough, Road, Ore, Gems, Beach
 	Cargo:
@@ -8691,7 +8693,7 @@ BOAT:
 	AutoTarget:
 		AllowMovement: false
 	RejectsOrders:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	GrantConditionOnDamageState@HEAVY:
 		Condition: heavy-damage
 		ValidDamageStates: Heavy
@@ -8733,7 +8735,7 @@ GUNBOAT:
 		MuzzleSequence: muzzle
 	AttackTurreted:
 	WithMuzzleOverlay:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		Bounds: 1024, 1024
 	WithSpriteTurret:
@@ -9514,7 +9516,7 @@ TREX:
 	Selectable:
 		Bounds: 2048, 1536, 85, 42
 		DecorationBounds: 2218, 1621
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Buildable:
 		Description: Bipedal carnivore with a massive skull
 
@@ -9524,7 +9526,7 @@ TRIC:
 		Name: Triceratops
 	Armament:
 		Weapon: horn
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Buildable:
 		Description: Quadruped with large bony frill and three horns
 	Selectable:
@@ -9562,7 +9564,7 @@ VICE:
 		Voice: Move
 		Locomotor: chem
 		Speed: 71
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		Bounds: 1024, 1024
 	Targetable:
@@ -9865,7 +9867,7 @@ BARR:
 	Power:
 		Amount: 0
 	ProvidesPrerequisite@buildingname:
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		Bounds: 2048, 1792, 0, -213
 		DecorationBounds: 2048, 1792, 0, -213
@@ -9891,7 +9893,7 @@ FIXN:
 		Range: 5c0
 	Power:
 		Amount: 0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	Selectable:
 		Bounds: 3072, 2048
 		DecorationBounds: 3072, 3072, 0, 0
@@ -10064,7 +10066,7 @@ BARR_DES:
 		HP: 20
 	RevealsShroud:
 		Range: 5c0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	TransformOnCapture:
 		IntoActor: barr
 		ForceHealthPercentage: 10
@@ -10091,7 +10093,7 @@ FIXN_DES:
 		Range: 5c0
 	Power:
 		Amount: 0
-	SelectionDecorations:
+	RelationshipSelectionDecorations:
 	TransformOnCapture:
 		IntoActor: fixn
 		ForceHealthPercentage: 10
